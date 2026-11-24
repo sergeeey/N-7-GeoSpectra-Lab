@@ -1,0 +1,35 @@
+PASS Killing R1
+PASS Killing R2
+PASS Killing R3
+PASS Killing L1
+PASS Killing L2
+PASS Killing L3
+PASS [J1,J2] = iJ3 (R)
+PASS [J2,J3] = iJ1 (R)
+PASS [J3,J1] = iJ2 (R)
+PASS [J1,J2] = iJ3 (L)
+PASS [J2,J3] = iJ1 (L)
+PASS [J3,J1] = iJ2 (L)
+PASS [J1R, J1L] = 0
+PASS [J1R, J2L] = 0
+PASS [J1R, J3L] = 0
+PASS [J2R, J1L] = 0
+PASS [J2R, J2L] = 0
+PASS [J2R, J3L] = 0
+PASS [J3R, J1L] = 0
+PASS [J3R, J2L] = 0
+PASS [J3R, J3L] = 0
+PASS J_R^2 = J_L^2 on the separable scalar (forces j_L = j_R)
+PASS -4 (J^2 - j(j+1)) phi / chi = A'' + (cot a - tan a) A' - V A
+PASS V equals the squared-bracket form, symbolic in mR, mL, j (t = tan(a/2))
+PASS cot a - tan a = 2 cot 2a (symbolic, t = tan(a/2))
+PASS positive control: J_R^2 x4 = (3/4) x4
+PASS positive control: full alpha-equation holds for A = cos a
+PASS negative control: without the A' term the equation fails for A = cos a
+residual without A' term, A = cos a: cos(2*alpha)/cos(alpha)
+PASS Liouville form: no B' term
+PASS Liouville form: B'' = [V - 1 - 1/sin^2(2a)] B (symbolic, t = tan(a/2))
+extra potential subtracted from V in the B-equation: (2*cos(2*alpha)**2 - 4)/(cos(4*alpha) - 1)
+checks that passed only by the three-point numeric fallback: ["negative control: without the A' term the equation fails for A = cos a"]
+30 checks passed
+ALL_PASS
