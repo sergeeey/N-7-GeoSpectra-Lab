@@ -4545,6 +4545,27 @@ claims:
       - "novelty: the index formula is Baum-van Erp's; physics use not searched beyond a short inline search (ceiling closely related)"
       - "independence beyond a same-model context-blind skeptic, no human review"
 
+  - id: C254_SINGLE_14D_WEYL_ON_S3_S1_S6_ANOMALOUS_INDEX_MECHANISM_REPRODUCED
+    statement: "Candidate B of C253 (M4 x S^3 x S^1 x S^6, 14D). (1) Index mechanism: for the S^3 Dirac family D(tau) with connection tau rho(g^-1 dg), g the tautological SU(2) map, exact Peter-Weyl blocks give |spectral flow| = 0, 0, 1, 4, 10, 2 for coupling off, gauge spin 0, 1/2, 1, 3/2, and 1/2+1/2, as pre-registered (author's assertion, no external timestamp; the Dynkin index); its identification with the index on S^3 x S^1 is a textbook theorem used from memory. (2) Minimal parent fails: the minimal model with one 14D Weyl spin-1/2 field (any gauge representation) and no compensating sector has a pure gravitational anomaly (d = 4k+2, Bilal arXiv:0802.0634 section 11.2; degree-16 A-roof coefficient on one root 127/154828800), so without further fields or mechanisms it is not a consistent parent when 14D diffeomorphism invariance is required. Inferred, not computed: adding the same representation with the opposite chirality gives a 14D Dirac field and a vectorlike spectrum."
+    truth_status: SUPPORTED
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261125-c254-chirality-candidate-b-extra-circle/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- tests candidate B named in C253; C252 and C253 are unchanged."
+    convention: "Invariant frame, block of spin k: D(tau) = 4 s.K + 3/2 + 4 tau s.t, multiplicity 2k+1; flow = signature of the coupling on the null space at each crossing, summed; the sign is a convention."
+    does_not_imply:
+      - "that candidate B is a viable architecture: the verdict is SCAFFOLD_ONLY"
+      - "that no anomaly-free chiral completion exists: other representation contents, Green-Schwarz terms, spin-3/2, self-dual form fields and anomaly inflow were not examined; candidate B as a whole is not closed"
+      - "three generations: the winding number and the S^6 twist are free inputs; the product with S^6 was not computed and C1_S6_INDEX_1 was not rechecked"
+      - "that the zero modes are protected from a Majorana mass: this needs a surviving charge, not examined"
+      - "an on-shell or stable winding background"
+      - "novelty: instanton zero modes and the 4k+2 anomaly are textbook results"
+      - "independence beyond one same-model context-blind skeptic pass (fixes not re-reviewed), no human review"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

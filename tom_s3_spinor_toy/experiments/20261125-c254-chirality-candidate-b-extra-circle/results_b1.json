@@ -1,0 +1,152 @@
+{
+ "Z0": {
+  "2t": [
+   1
+  ],
+  "coupling": 0.0,
+  "flow": 0,
+  "predicted_abs": 0,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": false,
+  "eigenvalues_compared": 2912,
+  "window": 13,
+  "crossings": [],
+  "within_bound": true,
+  "degenerate": false
+ },
+ "T0": {
+  "2t": [
+   0
+  ],
+  "coupling": 1.0,
+  "flow": 0,
+  "predicted_abs": 0,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": null,
+  "eigenvalues_compared": 2240,
+  "window": 15,
+  "crossings": [],
+  "within_bound": true,
+  "degenerate": false
+ },
+ "T1": {
+  "2t": [
+   1
+  ],
+  "coupling": 1.0,
+  "flow": -1,
+  "predicted_abs": 1,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": false,
+  "eigenvalues_compared": 2912,
+  "window": 13,
+  "crossings": [
+   {
+    "k": 0.0,
+    "tau": 0.5,
+    "null_dim": 1,
+    "signature": -1,
+    "multiplicity": 1
+   }
+  ],
+  "within_bound": true,
+  "degenerate": false
+ },
+ "T2": {
+  "2t": [
+   2
+  ],
+  "coupling": 1.0,
+  "flow": -4,
+  "predicted_abs": 4,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": false,
+  "eigenvalues_compared": 2640,
+  "window": 11,
+  "crossings": [
+   {
+    "k": 0.0,
+    "tau": 0.375,
+    "null_dim": 2,
+    "signature": -2,
+    "multiplicity": 1
+   },
+   {
+    "k": 0.5,
+    "tau": 0.625,
+    "null_dim": 1,
+    "signature": -1,
+    "multiplicity": 2
+   }
+  ],
+  "within_bound": true,
+  "degenerate": false
+ },
+ "T3": {
+  "2t": [
+   3
+  ],
+  "coupling": 1.0,
+  "flow": -10,
+  "predicted_abs": 10,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": false,
+  "eigenvalues_compared": 1920,
+  "window": 9,
+  "crossings": [
+   {
+    "k": 0.0,
+    "tau": 0.3,
+    "null_dim": 3,
+    "signature": -3,
+    "multiplicity": 1
+   },
+   {
+    "k": 0.5,
+    "tau": 0.5,
+    "null_dim": 2,
+    "signature": -2,
+    "multiplicity": 2
+   },
+   {
+    "k": 1.0,
+    "tau": 0.7,
+    "null_dim": 1,
+    "signature": -1,
+    "multiplicity": 3
+   }
+  ],
+  "within_bound": true,
+  "degenerate": false
+ },
+ "R2": {
+  "2t": [
+   1,
+   1
+  ],
+  "coupling": 1.0,
+  "flow": -2,
+  "predicted_abs": 2,
+  "H1": true,
+  "H2": true,
+  "H2_with_minus_t": false,
+  "eigenvalues_compared": 5824,
+  "window": 13,
+  "crossings": [
+   {
+    "k": 0.0,
+    "tau": 0.5,
+    "null_dim": 2,
+    "signature": -2,
+    "multiplicity": 1
+   }
+  ],
+  "within_bound": true,
+  "degenerate": false
+ }
+}

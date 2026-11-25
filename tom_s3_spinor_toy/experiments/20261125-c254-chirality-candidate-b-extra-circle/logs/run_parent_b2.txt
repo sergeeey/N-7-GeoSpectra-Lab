@@ -1,0 +1,5 @@
+D=4: intertwiners (eta, action on chirality) = [(1, 'flips'), (-1, 'flips')] expected flips -> PASS
+D=10: intertwiners (eta, action on chirality) = [(-1, 'preserves'), (1, 'preserves')] expected preserves -> PASS
+D=12: intertwiners (eta, action on chirality) = [(1, 'flips'), (-1, 'flips')] expected flips -> PASS
+D=14: intertwiners (eta, action on chirality) = [(-1, 'preserves'), (1, 'preserves')] expected preserves -> PASS
+A-roof, degree 16, one curvature root (x^8): 127/154828800 -> nonzero

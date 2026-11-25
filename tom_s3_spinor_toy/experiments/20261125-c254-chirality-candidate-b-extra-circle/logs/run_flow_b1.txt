@@ -1,0 +1,14 @@
+Z0: 2t=[1] coupling=0.0 H1=True H2=True H2(-t)=False n=2912 flow=+0 predicted |0| local=True degenerate=False -> PASS
+T0: 2t=[0] coupling=1.0 H1=True H2=True H2(-t)=None n=2240 flow=+0 predicted |0| local=True degenerate=False -> PASS
+T1: 2t=[1] coupling=1.0 H1=True H2=True H2(-t)=False n=2912 flow=-1 predicted |1| local=True degenerate=False -> PASS
+    {'k': 0.0, 'tau': 0.5, 'null_dim': 1, 'signature': -1, 'multiplicity': 1}
+T2: 2t=[2] coupling=1.0 H1=True H2=True H2(-t)=False n=2640 flow=-4 predicted |4| local=True degenerate=False -> PASS
+    {'k': 0.0, 'tau': 0.375, 'null_dim': 2, 'signature': -2, 'multiplicity': 1}
+    {'k': 0.5, 'tau': 0.625, 'null_dim': 1, 'signature': -1, 'multiplicity': 2}
+T3: 2t=[3] coupling=1.0 H1=True H2=True H2(-t)=False n=1920 flow=-10 predicted |10| local=True degenerate=False -> PASS
+    {'k': 0.0, 'tau': 0.3, 'null_dim': 3, 'signature': -3, 'multiplicity': 1}
+    {'k': 0.5, 'tau': 0.5, 'null_dim': 2, 'signature': -2, 'multiplicity': 2}
+    {'k': 1.0, 'tau': 0.7, 'null_dim': 1, 'signature': -1, 'multiplicity': 3}
+R2: 2t=[1, 1] coupling=1.0 H1=True H2=True H2(-t)=False n=5824 flow=-2 predicted |2| local=True degenerate=False -> PASS
+    {'k': 0.0, 'tau': 0.5, 'null_dim': 2, 'signature': -2, 'multiplicity': 1}
+harness valid: True; predictions met: True; signs seen: [-1]

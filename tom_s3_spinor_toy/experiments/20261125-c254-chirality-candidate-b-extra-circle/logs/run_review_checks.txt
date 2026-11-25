@@ -1,0 +1,6 @@
+coupling factor 1.0 H2 = [True, True, True]
+coupling factor 0.9 H2 = [False, False, False]
+coupling factor 0.5 H2 = [False, False, False]
+coupling factor -1.0 H2 = [False, False, False]
+sizes 256 256 shared absolute charges 0
+power-sum difference (R+ minus R-), degrees 0..9 is zero: [True, False, True, False, True, False, True, False, True, False]
