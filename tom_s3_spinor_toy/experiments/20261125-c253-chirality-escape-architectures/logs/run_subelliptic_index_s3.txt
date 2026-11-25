@@ -1,0 +1,42 @@
+harness: isometry error of multiplication by g and g^dagger = 6.66e-16 -> PASS  (sectors: 70)
+N0: beta=+0.0 alpha=0.0 dagger=False elliptic=False | ker P=2 ker P+=2 index=+0 conclusive=True by J {8: [2, 2], 12: [2, 2], 16: [2, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 | J=12: 0.0e+00 0.0e+00 | J=16: 0.0e+00 0.0e+00
+    smallest_Pdag: J=8: 0.0e+00 0.0e+00 | J=12: 0.0e+00 0.0e+00 | J=16: 0.0e+00 0.0e+00
+N1: beta=+0.5 alpha=0.0 dagger=False elliptic=False | ker P=2 ker P+=2 index=+0 conclusive=True by J {8: [2, 2], 12: [2, 2], 16: [2, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 2.5e-01 2.5e-01 | J=12: 0.0e+00 0.0e+00 2.5e-01 2.5e-01 | J=16: 0.0e+00 0.0e+00 2.5e-01 2.5e-01
+    smallest_Pdag: J=8: 0.0e+00 0.0e+00 2.5e-01 2.5e-01 | J=12: 0.0e+00 0.0e+00 2.5e-01 2.5e-01 | J=16: 0.0e+00 0.0e+00 2.5e-01 2.5e-01
+N2: beta=+0.0 alpha=0.5 dagger=False elliptic=False | ker P=2 ker P+=2 index=+0 conclusive=True by J {8: [2, 2], 12: [2, 2], 16: [2, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 4.5e-01 4.5e-01 | J=12: 0.0e+00 0.0e+00 4.5e-01 4.5e-01 | J=16: 0.0e+00 0.0e+00 4.5e-01 4.5e-01
+    smallest_Pdag: J=8: 1.1e-05 1.1e-05 4.5e-01 4.5e-01 | J=12: 5.0e-08 5.0e-08 4.5e-01 4.5e-01 | J=16: 2.2e-10 2.2e-10 4.5e-01 4.5e-01
+P3: beta=+1.0 alpha=0.5 dagger=False elliptic=False | ker P=2 ker P+=1 index=+1 conclusive=True by J {8: [2, 1], 12: [2, 1], 16: [2, 1]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 1.7e-01 1.7e-01 | J=12: 0.0e+00 0.0e+00 1.7e-01 1.7e-01 | J=16: 0.0e+00 0.0e+00 1.7e-01 1.7e-01
+    smallest_Pdag: J=8: 5.4e-15 1.7e-01 1.7e-01 2.5e-01 | J=12: 1.6e-15 1.7e-01 1.7e-01 2.5e-01 | J=16: 3.0e-15 1.7e-01 1.7e-01 2.5e-01
+P4: beta=-1.0 alpha=0.5 dagger=False elliptic=False | ker P=2 ker P+=1 index=+1 conclusive=True by J {8: [2, 1], 12: [2, 1], 16: [2, 1]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 1.7e-01 1.7e-01 | J=12: 0.0e+00 0.0e+00 1.7e-01 1.7e-01 | J=16: 0.0e+00 0.0e+00 1.7e-01 1.7e-01
+    smallest_Pdag: J=8: 1.4e-15 1.7e-01 1.7e-01 2.5e-01 | J=12: 2.5e-15 1.7e-01 1.7e-01 2.5e-01 | J=16: 5.7e-15 1.7e-01 1.7e-01 2.5e-01
+P5: beta=+0.0 alpha=2.0 dagger=False elliptic=False | ker P=2 ker P+=0 index=+2 conclusive=True by J {8: [2, 0], 12: [2, 0], 16: [2, 0]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 2.2e-01 2.2e-01 | J=12: 0.0e+00 0.0e+00 2.2e-01 2.2e-01 | J=16: 0.0e+00 0.0e+00 2.2e-01 2.2e-01
+    smallest_Pdag: J=8: 2.2e-01 2.2e-01 | J=12: 2.2e-01 2.2e-01 | J=16: 2.2e-01 2.2e-01
+P6: beta=+3.0 alpha=0.5 dagger=False elliptic=False | ker P=3 ker P+=2 index=+1 conclusive=True by J {8: [2, 2], 12: [3, 2], 16: [3, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 1.8e-01 | J=12: 0.0e+00 0.0e+00 8.5e-04 | J=16: 0.0e+00 0.0e+00 2.5e-07
+    smallest_Pdag: J=8: 1.1e-08 6.2e-08 | J=12: 1.5e-11 1.2e-10 | J=16: 1.1e-15 1.0e-14
+P7: beta=+1.0 alpha=0.5 dagger=True elliptic=False | ker P=2 ker P+=3 index=-1 conclusive=True by J {8: [2, 3], 12: [2, 3], 16: [2, 3]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 2.0e-01 2.0e-01 | J=12: 0.0e+00 0.0e+00 2.0e-01 2.0e-01 | J=16: 0.0e+00 0.0e+00 2.0e-01 2.0e-01
+    smallest_Pdag: J=8: 0.0e+00 2.1e-15 2.0e-10 2.0e-01 | J=12: 0.0e+00 3.5e-15 6.4e-15 2.0e-01 | J=16: 0.0e+00 8.1e-18 7.3e-15 2.0e-01
+E8: beta=+1.0 alpha=0.5 dagger=False elliptic=True | ker P=2 ker P+=2 index=+0 conclusive=True by J {8: [2, 2], 12: [2, 2], 16: [2, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 2.7e-01 2.9e-01 | J=12: 0.0e+00 0.0e+00 2.7e-01 2.9e-01 | J=16: 0.0e+00 0.0e+00 2.7e-01 2.9e-01
+    smallest_Pdag: J=8: 7.7e-15 3.8e-14 2.7e-01 2.9e-01 | J=12: 1.4e-17 8.9e-17 2.7e-01 2.9e-01 | J=16: 3.3e-16 3.9e-16 2.7e-01 2.9e-01
+E9: beta=+0.0 alpha=2.0 dagger=False elliptic=True | ker P=2 ker P+=2 index=+0 conclusive=True by J {8: [2, 2], 12: [2, 2], 16: [2, 2]}
+    smallest_P: J=8: 0.0e+00 0.0e+00 | J=12: 0.0e+00 0.0e+00 | J=16: 0.0e+00 0.0e+00
+    smallest_Pdag: J=8: 2.2e-06 2.2e-06 | J=12: 2.8e-12 2.8e-12 | J=16: 4.5e-16 1.9e-15
+PASS N0: index +0, predicted +0
+PASS N1: index +0, predicted +0
+PASS N2: index +0, predicted +0
+PASS P3: index +1, predicted +1
+PASS P4: index +1, predicted +1
+PASS P5: index +2, predicted +2
+PASS P6: index +1, predicted +1
+PASS P7: index -1, predicted -1
+PASS E8: index +0, predicted +0
+PASS E9: index +0, predicted +0
+ALL_PASS

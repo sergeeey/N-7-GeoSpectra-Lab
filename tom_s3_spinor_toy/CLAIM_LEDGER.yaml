@@ -4525,6 +4525,26 @@ claims:
       - "independence beyond two same-model context-blind skeptic passes: no human review, novelty search not run (ceiling closely related)"
     notes: "OPEN QUESTION (recorded, nothing run): is the single unconstrained complex 13D Dirac field a necessary consequence of the parent theory or an additional architectural assumption? Related: C132, PARENT_ACTION_GATE.md, C137 section 5b and W3 (symplectic-Majorana doubling not computed), OB1 PARKED. SCOPED_NO_GO is carried in the id, in this statement and in scope_status; it is not a value of any lint enum."
 
+  - id: C253_SUBELLIPTIC_S3_OPERATOR_HAS_NONZERO_INDEX_OUTSIDE_ELLIPTIC_VANISHING_ALTERNATIVE_MODEL
+    statement: "Chirality scout beyond the C252 premises. (1) Applying the classical fact that an elliptic differential operator on a closed odd-dimensional manifold has index zero: no strict continuation (13D, closed S^3 x S^6, elliptic differential internal operator, any bundles) gives a net integer number of chiral zero modes (source seen as an excerpt only; equivariant version inferred). (2) Alternative model: P = Delta_H + (beta + alpha g)(i T) on S^3, Hopf contact structure, g the tautological SU(2) matrix, is Heisenberg-elliptic and its index, |number of odd integers inside the disc of centre beta and radius |alpha||, as given by Baum-van Erp (arXiv:1107.1741 Ex. 2.7.2), is reproduced numerically in the higher-cutoff study (J up to 72, charge sectors |Q| <= 11/2, others assumed empty): (1,0.5) 1; (0,2) with g^2 4; (2,1.5) 2; (1.6,0.5) 0; (2,0.5) 0; (0,3.5) 4 (only at J = 80 and 96, cutoffs chosen after J = 72). From the pre-registered run only (J <= 16, not re-converged): (-1,0.5) 1; (0,2) 2; (3,0.5) 1; g-dagger -1; 0 for constant or non-enclosing gamma and for the elliptic controls. The pre-registered 10/10 pass at J <= 16 is not discriminating: its rule certifies wrong indices for other cases. For (1,0.5) and (2,1.5) the zero modes of P alone carry a nonzero sum of Q and Q^3, which would have to be cancelled elsewhere if that U(1) were gauged; for (0,3.5) and (0,2) with g^2 the charges are symmetric, so this U(1), the only symmetry identified, does not protect the index."
+    truth_status: SUPPORTED
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261125-c253-chirality-escape-architectures/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- extends the C252 balance in the integer-index direction by a textbook theorem; C252 is unchanged."
+    convention: "Peter-Weyl basis of L^2(SU(2)); Delta_H = j(j+1) - m^2, i T = m on e^j_(a m); P maps one chirality, P-dagger the other; index = dim ker P - dim ker P-dagger; U(1) charge Q = q + m - a."
+    does_not_imply:
+      - "three generations: the index is a free topological input, any non-negative integer is reachable"
+      - "a physically consistent theory: P is second order, not 13D Lorentz covariant, needs a new mass scale, and the field g has no equation of motion; anomalies are not resolved"
+      - "the formula for complex beta or alpha (unresolved), or the product with the twisted S^6 operator (not computed)"
+      - "anything about candidates B (extra circle) or C (boundary or quotient): not tested; the screen of C is inferred"
+      - "novelty: the index formula is Baum-van Erp's; physics use not searched beyond a short inline search (ceiling closely related)"
+      - "independence beyond a same-model context-blind skeptic, no human review"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY
