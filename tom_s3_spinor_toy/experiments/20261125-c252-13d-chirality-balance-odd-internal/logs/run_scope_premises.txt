@@ -1,0 +1,34 @@
+--- algebraic kernel of one product term B (x) A, B in {1, g5} (any A)
+PASS B=1, hermitian A: N_L=6 N_R=6, both 2*dim ker = 6
+PASS B=1, non-normal A: N_L=6 N_R=6, both 2*dim ker = 6
+PASS B=g5, hermitian A: N_L=6 N_R=6, both 2*dim ker = 6
+PASS B=g5, non-normal A: N_L=6 N_R=6, both 2*dim ker = 6
+--- limit: a sum 1 (x) A1 + g5 (x) A2 is not covered (hermiticity dropped in this control)
+PASS unrestricted sum: algebraic kernel is unbalanced, N_L=2 N_R=6
+NOTE not a test: if the action is hermitian (M_R = M_L^dagger) a finite-dimensional sum is balanced by rank(M) = rank(M^dagger); the control above drops that; infinite dimension not examined
+--- premise: D_int self-adjoint (massless states on shell, Minkowski 4D gammas)
+PASS Minkowski gammas satisfy the Clifford relation and anticommute with g5
+PASS mass term 1 (x) A, A self-adjoint, dim ker 3: massless states 6 = 2 * 3
+PASS mass term i g5 (x) A, A self-adjoint, dim ker 3: massless states 6 = 2 * 3
+PASS control mass term 1 (x) J, dim ker 1: massless states 4 != 2 * 1
+PASS control mass term i g5 (x) J, dim ker 1: massless states 4 != 2 * 1
+--- premise: residual gauge generator acts identically on L and R (1 (x) T)
+PASS 1 (x) T is a symmetry of the quadratic action
+PASS 1 (x) T: same charges on L and R zero modes
+PASS A T1 = T2 A
+PASS control P_L (x) T1 + P_R (x) T2 is also a symmetry of the quadratic action
+PASS control: counts equal (6, 6) but zero-mode charges differ
+--- premise: no projection correlating g5 with internal degrees of freedom
+PASS projection 1 (x) pi: N_L=4 N_R=4
+PASS control projection commutes with kinetic and mass forms
+PASS control P_L (x) pi_L + P_R (x) pi_R: N_L=6 N_R=2
+--- vertex classification (premise of the H1 verdict)
+PASS product of all 13 gammas is proportional to 1 (13D rank r and 13-r are one matrix)
+PASS terms with no 4D gamma connect L with R only (mass type, not gauge currents)
+PASS self-adjoint, distinct |ev|: ||[W, mass]|| = 3.9e-14
+PASS self-adjoint, distinct |ev|: |g_L| = |g_R| for every pair
+PASS self-adjoint, +-ev pairs: ||[W, mass]|| = 1.8e-14
+PASS self-adjoint, +-ev pairs: elementwise moduli depend on the basis inside a degenerate pair
+PASS same case, eigenbasis of D_int: (U = E sign, V = E) is a mass basis with mass |ev| and there |g_L| = |g_R| for every pair
+PASS control non-normal M_L: ||[W, mass]|| = 16.20, max ||g_L|-|g_R|| = 4.345
+ALL_PASS

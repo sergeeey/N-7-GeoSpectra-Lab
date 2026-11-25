@@ -4504,6 +4504,27 @@ claims:
       - "an identification of 8_s and 8_c as complex-linear modules under so(6) or su(3): isomorphism is over R, the fixed complex structure was not checked"
       - "independence beyond the blind skeptic: same model family, no human review"
 
+  - id: C252_SCOPED_NO_GO_13D_SINGLE_DIRAC_FACTORISED_LR_BALANCE
+    statement: "SCOPED_NO_GO (conditional, elementary linear algebra; premises sufficient, not claimed necessary). P1 one complex Dirac spinor in 13D without reality condition, C^4 (x) C^16; P2 factorised reduction on M4 x K, K compact without boundary, Gamma^mu = gamma^mu (x) 1, Gamma^a = gamma5 (x) g^a; P3 the zero-mode operator is one product term c B (x) A with B in {1, gamma5} and A = D_int self-adjoint (for the internal Dirac operator: i gamma5 (x) D_int); P4 the residual gauge group acts as 1 (x) rho on both chiralities; P5 no projection or boundary condition correlating gamma5 with internal degrees of freedom. Under P1-P3 and P5 the massless states lie in C^4 (x) ker A, so N_L = N_R = dim ker D_int; with P4 the spectrum is vectorlike. Controls show load-bearing: self-adjointness (Jordan block: 4 massless states against 2), P4 for vectorlike (equal counts, unequal zero-mode charges) and P5 (6 against 2). The one-term restriction is the limit of what was shown: a sum without hermiticity can be unbalanced, a hermitian finite-dimensional sum is balanced by the rank theorem, infinite dimension not examined. Repair hypotheses rejected for the tested implementations only: H1 (random 16x16 hermitian D9 with 3-dim kernel, vertices gamma^0 (x) X and rank-1/rank-3 terms, couplings on the kernel: A_LR = 0, rank-2 control 0.089); H2 (finite toy: random D6 of index 1, diagonal toy D3: the Weyl projection switches the result, not the placement of S^3). The coupling statement |g_L| = |g_R| needs a normal mass operator and, inside +-lambda pairs, holds in the eigenbasis of D_int."
+    truth_status: CONDITIONAL
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    scope_status: SCOPED_NO_GO
+    evidence_file: "tom_s3_spinor_toy/experiments/20261125-c252-13d-chirality-balance-odd-internal/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first record of the 13D L/R balance with its premises; Round81 (no grading on S^3) and C134 are related records."
+    convention: "Counting checks use hermitian Euclidean-style gammas for the 4D and 9D factors, the on-shell massless check uses Minkowski (+,-,-,-) 4D gammas built from them; Gamma^mu = gamma^mu (x) 1, Gamma^a = gamma5 (x) g^a; chirality gamma5 (x) 1. Counts are in components of the 64-dim spinor; one internal zero mode gives one 4D Dirac field, i.e. one L and one R Weyl field."
+    does_not_imply:
+      - "a no-go for the parent theory, for S^3 x S^6 as a background, or for any model that drops one of P1-P5"
+      - "that P1 (a single standard 13D Dirac field) is forced: OPEN, not examined"
+      - "that the full operator on S^3 x S^6 has three zero modes or any zero mode (KT-8)"
+      - "the failure of H1 or H2 beyond the tested implementations: actual non-Killing vector fields, non-normal mass operators, even-dimensional K and the actual S^3 and S^6 operators were not tested"
+      - "independence beyond two same-model context-blind skeptic passes: no human review, novelty search not run (ceiling closely related)"
+    notes: "OPEN QUESTION (recorded, nothing run): is the single unconstrained complex 13D Dirac field a necessary consequence of the parent theory or an additional architectural assumption? Related: C132, PARENT_ACTION_GATE.md, C137 section 5b and W3 (symplectic-Majorana doubling not computed), OB1 PARKED. SCOPED_NO_GO is carried in the id, in this statement and in scope_status; it is not a value of any lint enum."
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

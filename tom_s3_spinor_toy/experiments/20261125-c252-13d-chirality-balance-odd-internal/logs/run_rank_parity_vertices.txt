@@ -1,0 +1,6 @@
+vertex rank 1 (k=0 internal gammas): vector (gL = gR)
+vertex rank 2 (k=1 internal gammas): axial (gL = -gR)
+vertex rank 3 (k=2 internal gammas): vector (gL = gR)
+vertex rank 4 (k=3 internal gammas): axial (gL = -gR)
+vertex rank 5 (k=4 internal gammas): vector (gL = gR)
+vertex rank 6 (k=5 internal gammas): axial (gL = -gR)
