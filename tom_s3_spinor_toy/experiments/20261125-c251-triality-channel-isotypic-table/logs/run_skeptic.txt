@@ -1,0 +1,26 @@
+=== indep.py
+CD: alternativity resid 1.4e-14, norm-mult resid 2.7e-15, max associator 49.21 (nonzero => not quaternionic), e0 unit: True
+Fano: alt 2.8e-14 norm 3.6e-15
+Clifford: True
+hom S+: True hom S-: True
+so8: dim 28 Killing eig range [-12.00,-12.00] rank 4 #roots 24 | Hom vs=0 vc=0 sc=0 self=1/1/1
+so7v: dim 21 Killing eig range [-10.00,-10.00] rank 3 #roots 18 | Hom vs=0 vc=0 sc=1 self=2/1/1
+so7s: dim 21 Killing eig range [-10.00,-10.00] rank 3 #roots 18 | Hom vs=0 vc=1 sc=0 self=1/2/1
+so7c: dim 21 Killing eig range [-10.00,-10.00] rank 3 #roots 18 | Hom vs=1 vc=0 sc=0 self=1/1/2
+g2: dim 14 Killing eig range [-8.00,-8.00] rank 2 #roots 12 | Hom vs=2 vc=2 sc=2 self=2/2/2
+su3: dim 8 Killing eig range [-6.00,-6.00] rank 2 #roots 6 | Hom vs=6 vc=6 sc=6 self=6/6/6
+so6: dim 15 Killing eig range [-8.00,-8.00] rank 3 #roots 12 | Hom vs=0 vc=0 sc=2 self=5/2/2
+exit 0
+=== etests.py
+[PASS] Clifford relations from octonion left multiplications
+adjoint antisym: True
+recon ok: True
+E1 adjoint su(3): {'vv': 1, 'ss': 1, 'cc': 1, 'vs': 1, 'vc': 1, 'sc': 1}
+E2 tol 0.0001 g2 {'vv': 2, 'ss': 2, 'cc': 2, 'vs': 2, 'vc': 2, 'sc': 2} su3 {'vv': 6, 'ss': 6, 'cc': 6, 'vs': 6, 'vc': 6, 'sc': 6}
+E2 tol 1e-07 g2 {'vv': 2, 'ss': 2, 'cc': 2, 'vs': 2, 'vc': 2, 'sc': 2} su3 {'vv': 6, 'ss': 6, 'cc': 6, 'vs': 6, 'vc': 6, 'sc': 6}
+E2 tol 1e-12 g2 {'vv': 2, 'ss': 2, 'cc': 2, 'vs': 2, 'vc': 2, 'sc': 2} su3 {'vv': 6, 'ss': 6, 'cc': 6, 'vs': 6, 'vc': 6, 'sc': 6}
+E3 dims so7s/g2/su3: 21 14 8
+E3 so7_s(w): {'vv': 1, 'ss': 2, 'cc': 1, 'vs': 0, 'vc': 1, 'sc': 0}
+E3 g2(u,w): {'vv': 2, 'ss': 2, 'cc': 2, 'vs': 2, 'vc': 2, 'sc': 2}
+E3 su3(u,w,y): {'vv': 6, 'ss': 6, 'cc': 6, 'vs': 6, 'vc': 6, 'sc': 6}
+exit 0

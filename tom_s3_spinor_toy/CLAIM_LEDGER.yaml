@@ -4485,6 +4485,25 @@ claims:
     caveat: "Same author and model family, no independent reimplementation, no human review. A first draft gave false negatives from plain simplify on cot - tan = 2 cot 2a. Context-blind skeptic 2026-11-24: CONFIRMED-REAL; its three wording concerns fixed."
     notes: "Reference for reading alpha-equations of a separable scalar ansatz; not for sending (rules 5, 17, 20)."
 
+  - id: C251_TRIALITY_CHANNEL_ISOTYPIC_TABLE_BY_DECLARED_SUBALGEBRA_IS_INPUT_NOT_MULTIPLICITY
+    statement: "For the three 8-dim so(8) modules V_v, V_s, V_c (real 8x8, one Cl(8,0) model from octonion left multiplications), dim Hom_g(V_i, V_j) and the isomorphism classes for declared subalgebras g (null space, singular-value gaps about 1e-15 vs 1.6-2.6; reproduced by the blind skeptic with a different octonion model and the Weyl integration formula, code in scripts/skeptic/): so(8): 0,0,0 and classes {v},{s},{c}; so(7)_v: Hom(s,c)=1, classes {v},{s,c} (so(7)_s, so(7)_c by triality); g2 (stabilizer of 1 in all three modules): Hom=2 on every pair, one class; su(3) in g2 (isotropy of S^6): Hom=6, one class; so(6): Hom(s,c)=2, classes {v},{s,c}. All rows match the table written in claim.md before the run (author's assertion, no timestamped copy). Controls: Schur, conjugated copy, random non-representation (Hom=0), closure and dimensions of the declared subalgebras. The table is an INPUT: it says which declared subgroups identify channels as G-modules. A chat criterion 'distinct iff Hom=0' is withdrawn: SM generations are isomorphic gauge modules. The physical quantity would be m(R) = dim Hom_G(R, K) with K the low-energy fermion space, blocked by KT-8, plus the list of gauged symmetries. Side check: Friedrich bound 81/8 <= 45/4 on round S^3 x S^6 (sphere Dirac spectrum from memory)."
+    truth_status: SUPPORTED
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261125-c251-triality-channel-isotypic-table/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first tracked table over so(7)_v/s/c and so(6); the so(8), g2 and su(3) rows reproduce the Hom numbers of C63, G44-B1 and G102. It does not endorse the closing wording of C63, N_gen=3 is not triple-counting, whose physical premise the does_not_imply of C63 leaves open; C63 is not edited here."
+    convention: "Cl(8,0) from octonion left multiplications gamma_a = [[0, L_a],[L_a^T, 0]], vector E_ab, half-spinors as blocks of 1/2 gamma_a gamma_b; g2 = common stabilizer of the first basis vector in all three modules; su(3) = stabilizer in g2 of a second basis vector; so(6) on coordinates 2..7. Isomorphism over R."
+    does_not_imply:
+      - "that the channels are or are not physically distinct, or that three zero modes exist: the table is representation-theoretic input and says nothing about KT-8"
+      - "that Z3 triality or Spin(8) acts physically on the S^3 x S^6 construction (repository status UNDECIDED)"
+      - "the su(3) row for other embeddings: the adjoint embedding gives Hom = 1 (skeptic)"
+      - "an identification of 8_s and 8_c as complex-linear modules under so(6) or su(3): isomorphism is over R, the fixed complex structure was not checked"
+      - "independence beyond the blind skeptic: same model family, no human review"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

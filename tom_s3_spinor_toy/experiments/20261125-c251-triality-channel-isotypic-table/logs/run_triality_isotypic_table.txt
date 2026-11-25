@@ -1,0 +1,82 @@
+[PASS] Clifford relations from octonion left multiplications
+[PASS] 28 generators
+[PASS] closure residuals small (v 2.2e-16, s 5.0e-16, c 3.9e-16)
+[PASS] half-spinor S+ structure constants equal +/- vector ones
+[PASS] half-spinor S- structure constants equal +/- vector ones
+convention signs used: S+ +1, S- +1
+[PASS] dim so(8) = 28 (got 28)
+[PASS] dim so(7)_v = 21 (got 21)
+[PASS] dim so(7)_s = 21 (got 21)
+[PASS] dim so(7)_c = 21 (got 21)
+[PASS] dim g2 = 14 (got 14)
+[PASS] dim su(3) = 8 (got 8)
+[PASS] dim so(6) = 15 (got 15)
+[PASS] so(8) closed under bracket (residual 2.2e-16)
+[PASS] so(7)_v closed under bracket (residual 2.2e-16)
+[PASS] so(7)_s closed under bracket (residual 6.7e-16)
+[PASS] so(7)_c closed under bracket (residual 6.7e-16)
+[PASS] g2 closed under bracket (residual 6.7e-16)
+[PASS] su(3) closed under bracket (residual 3.9e-16)
+[PASS] so(6) closed under bracket (residual 2.2e-16)
+so(8)    Hom: vs=0 vc=0 sc=0  self v/s/c=1/1/1  classes=[['c'], ['s'], ['v']]
+[PASS] so(8) vs: singular-value gap clear (0.0e+00 vs 2.6e+00)
+[PASS] so(8) vc: singular-value gap clear (0.0e+00 vs 2.6e+00)
+[PASS] so(8) sc: singular-value gap clear (0.0e+00 vs 2.6e+00)
+[PASS] so(8) Hom(vs) = 0 (got 0)
+[PASS] so(8) Hom(vc) = 0 (got 0)
+[PASS] so(8) Hom(sc) = 0 (got 0)
+[PASS] so(8) number of iso classes = 3 (got 3)
+so(7)_v  Hom: vs=0 vc=0 sc=1  self v/s/c=2/1/1  classes=[['s', 'c'], ['v']]
+[PASS] so(7)_v vs: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_v vc: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_v sc: singular-value gap clear (7.2e-16 vs 2.4e+00)
+[PASS] so(7)_v Hom(vs) = 0 (got 0)
+[PASS] so(7)_v Hom(vc) = 0 (got 0)
+[PASS] so(7)_v Hom(sc) = 1 (got 1)
+[PASS] so(7)_v number of iso classes = 2 (got 2)
+so(7)_s  Hom: vs=0 vc=1 sc=0  self v/s/c=1/2/1  classes=[['s'], ['v', 'c']]
+[PASS] so(7)_s vs: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_s vc: singular-value gap clear (1.3e-15 vs 2.4e+00)
+[PASS] so(7)_s sc: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_s Hom(vs) = 0 (got 0)
+[PASS] so(7)_s Hom(vc) = 1 (got 1)
+[PASS] so(7)_s Hom(sc) = 0 (got 0)
+[PASS] so(7)_s number of iso classes = 2 (got 2)
+so(7)_c  Hom: vs=1 vc=0 sc=0  self v/s/c=1/1/2  classes=[['c'], ['v', 's']]
+[PASS] so(7)_c vs: singular-value gap clear (1.1e-15 vs 2.4e+00)
+[PASS] so(7)_c vc: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_c sc: singular-value gap clear (0.0e+00 vs 2.3e+00)
+[PASS] so(7)_c Hom(vs) = 1 (got 1)
+[PASS] so(7)_c Hom(vc) = 0 (got 0)
+[PASS] so(7)_c Hom(sc) = 0 (got 0)
+[PASS] so(7)_c number of iso classes = 2 (got 2)
+g2       Hom: vs=2 vc=2 sc=2  self v/s/c=2/2/2  classes=[['v', 's', 'c']]
+[PASS] g2 vs: singular-value gap clear (1.3e-15 vs 2.0e+00)
+[PASS] g2 vc: singular-value gap clear (1.3e-15 vs 2.0e+00)
+[PASS] g2 sc: singular-value gap clear (1.1e-15 vs 2.0e+00)
+[PASS] g2 Hom(vs) = 2 (got 2)
+[PASS] g2 Hom(vc) = 2 (got 2)
+[PASS] g2 Hom(sc) = 2 (got 2)
+[PASS] g2 number of iso classes = 1 (got 1)
+su(3)    Hom: vs=6 vc=6 sc=6  self v/s/c=6/6/6  classes=[['v', 's', 'c']]
+[PASS] su(3) vs: singular-value gap clear (1.2e-15 vs 1.6e+00)
+[PASS] su(3) vc: singular-value gap clear (1.2e-15 vs 1.6e+00)
+[PASS] su(3) sc: singular-value gap clear (1.4e-15 vs 1.6e+00)
+[PASS] su(3) Hom(vs) = 6 (got 6)
+[PASS] su(3) Hom(vc) = 6 (got 6)
+[PASS] su(3) Hom(sc) = 6 (got 6)
+[PASS] su(3) number of iso classes = 1 (got 1)
+so(6)    Hom: vs=0 vc=0 sc=2  self v/s/c=5/2/2  classes=[['s', 'c'], ['v']]
+[PASS] so(6) vs: singular-value gap clear (0.0e+00 vs 1.9e+00)
+[PASS] so(6) vc: singular-value gap clear (0.0e+00 vs 1.9e+00)
+[PASS] so(6) sc: singular-value gap clear (7.9e-16 vs 2.2e+00)
+[PASS] so(6) Hom(vs) = 0 (got 0)
+[PASS] so(6) Hom(vc) = 0 (got 0)
+[PASS] so(6) Hom(sc) = 2 (got 2)
+[PASS] so(6) number of iso classes = 2 (got 2)
+[PASS] Schur positive control: Hom_so8(V_i, V_i) = 1 for i = v, s, c
+[PASS] conjugated-copy control: Hom(V, Q V Q^T) = Hom(V, V) = 2 (got 2)
+[PASS] negative control: Hom(vector rep, random antisymmetric non-rep) = 0 (got 0)
+[PASS] Lichnerowicz/Friedrich bound 81/8 <= min D^2 45/4 on round S^3 x S^6, both positive
+
+ALL_PASS
