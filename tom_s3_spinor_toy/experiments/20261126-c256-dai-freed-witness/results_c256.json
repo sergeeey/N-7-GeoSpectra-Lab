@@ -1,0 +1,54 @@
+{
+ "checks": {
+  "K1_identity": true,
+  "K1_c_is_105": true,
+  "K1_p0_p1_zero": true,
+  "K1_V_equals_C255_content": true,
+  "K2_t1_low_ch_zero": true,
+  "K2_t2_low_ch_zero": true,
+  "K2_t1_nonzero_at_9": true,
+  "K2_t3_anti_self_conjugate": true,
+  "V_even_ch_zero": true,
+  "K3_dim15_anticommuting_intertwiner": true,
+  "K3_control_dim13_only_plus": true,
+  "Cbad_filtration_fails": true,
+  "Cwitten_doublet_not_certified": true
+ },
+ "p": [
+  0,
+  0,
+  105,
+  350,
+  441,
+  274,
+  90,
+  15,
+  1
+ ],
+ "intertwiners": {
+  "9": [
+   [
+    1,
+    1
+   ]
+  ],
+  "11": [
+   [
+    -1,
+    -1
+   ]
+  ],
+  "13": [
+   [
+    1,
+    -1
+   ]
+  ],
+  "15": [
+   [
+    -1,
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+K1_identity: True
+K1_c_is_105: True
+K1_p0_p1_zero: True
+K1_V_equals_C255_content: True
+K2_t1_low_ch_zero: True
+K2_t2_low_ch_zero: True
+K2_t1_nonzero_at_9: True
+K2_t3_anti_self_conjugate: True
+V_even_ch_zero: True
+K3_dim15_anticommuting_intertwiner: True
+K3_control_dim13_only_plus: True
+Cbad_filtration_fails: True
+Cwitten_doublet_not_certified: True
+w = v * sum p_k s^k, p = [0, 0, 105, 350, 441, 274, 90, 15, 1]
+bad charges p = [-1, -36, -105, -112, -54, -12, -1]
+intertwiner signs (e, B conj B) by dimension: {9: [(1, 1)], 11: [(-1, -1)], 13: [(1, -1)], 15: [(-1, 1)]}
+ALL_PASS

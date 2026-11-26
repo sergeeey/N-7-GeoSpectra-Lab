@@ -4587,6 +4587,31 @@ claims:
       - "novelty: known tools, no literature search for this statement"
       - "independence beyond one same-model context-blind skeptic pass (wording fixes not re-reviewed), no human review"
 
+  - id: C256_DAI_FREED_TRIVIAL_FOR_C255_WITNESS_SPIN_TIMES_PRODUCT_GROUP_ANALYTIC
+    statement: "Scope: closed spin 15-manifolds with bundles of exactly SU(2) x SU(3) x U(1) (structure Spin x G, product global form, H = U(1)), full complex Weyl fields, local anomalies already cancelled (C255). For the C255 witness V = a . 3 . (B - Bbar), a = [2] - 2, the Dai-Freed invariant alpha_V = exp(-2 pi i etabar_V) equals 1. Analytic argument: V = a (3 - 3[1]) w + 3 a (w - 105 v s^2) + 315 a v s^2 with v = L - L^-1, s = L + L^-1 - 2; the first two terms have vanishing Chern-character polynomials up to degree 8 and are trivial by reduction to the even-cell 14-skeleton of BG; the third is anti-self-conjugate and is trivial by charge conjugation in dimension 15. The script checks the algebraic inputs (13 checks, exact arithmetic), not the analytic steps. The same steps apply to any U(1) charges with sum q = sum q^3 = 0 in this form. The test restricts nothing about B, k4 or k6."
+    truth_status: SUPPORTED
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261126-c256-dai-freed-witness/decision.md"
+    depends_on: [C255_14D_LOCAL_ANOMALY_CANCELLATION_COMPATIBLE_WITH_NONZERO_CHIRAL_INDEX_ONE_ARCHITECTURE]
+    supersedes: "no prior claim -- adds the global-anomaly test that the C255 entry excludes; C255 is unchanged."
+    caveat:
+      - "ANALYTIC PREMISE not independently verified: APS variation formula for etabar under a change of connection or metric, mod Z (used from memory)"
+      - "ANALYTIC PREMISE not independently verified: BSU(3) has a CW structure with even cells only (Hatcher Prop. 4C.1 named from memory, not opened)"
+      - "ANALYTIC PREMISE seen as a search excerpt only: with local anomalies cancelled etabar is a bordism invariant (arXiv:1808.00009 section 3); the conclusion alpha = 1 does not rest on it"
+      - "ANALYTIC PREMISE argued, not machine-checked: the antiunitary intertwiner gives equal spectra including kernels (only the matrix sign in dimension 15 is checked numerically)"
+      - "ANALYTIC PREMISE argued, not machine-checked: every anti-self-conjugate virtual representation is y - ybar"
+      - "ANALYTIC PREMISE argued, not machine-checked: reduction to the 14-skeleton, injectivity of ch on K^0 of it, and the transgression argument on a thickening"
+      - "review: one same-model context-blind skeptic pass could not break the result (wording fixes not re-reviewed); no human review, no literature search for this statement"
+    does_not_imply:
+      - "other global forms of the group, Spin-G structures, unoriented backgrounds, or half-fields under a symplectic reality condition"
+      - "a consistent quantum theory: no equations of motion, no stability, a non-renormalisable 14D gauge theory"
+      - "any prediction or selection of fields or flux integers"
+      - "the same statement for a non-abelian H of C255"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY
