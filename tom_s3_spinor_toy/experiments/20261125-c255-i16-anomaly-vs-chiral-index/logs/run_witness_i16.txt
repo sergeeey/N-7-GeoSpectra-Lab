@@ -1,0 +1,16 @@
+P1_i16_zero: True
+P1_even_ch_zero: True
+P2_VplusVbar_zero_below_10: True
+P2_VplusVbar_degree10_nonzero: True
+P2_chi_equals_2k4k6_on_B: True
+P2_moments_0_1_3_zero_5_nonzero: True
+P3_no_bare_mass: True
+Cplus_single_weyl_anomalous: True
+C1_bad_charges_anomalous: True
+C2_no_singlets_anomalous: True
+C3_relabel_invariant: True
+C4_flip_changes_chi: True
+chi (k4=k6=1) per |q|, sign relative to +|q|: {1: 2, 5: 2, 7: -2, 8: -2, 9: 2}
+moments of n_q: {0: 0, 1: 0, 3: 0, 5: 25200}
+Weyl components by chirality: {1: 60, -1: 60}
+ALL_PASS

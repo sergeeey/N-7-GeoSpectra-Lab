@@ -4566,6 +4566,27 @@ claims:
       - "novelty: instanton zero modes and the 4k+2 anomaly are textbook results"
       - "independence beyond one same-model context-blind skeptic pass (fixes not re-reviewed), no human review"
 
+  - id: C255_14D_LOCAL_ANOMALY_CANCELLATION_COMPATIBLE_WITH_NONZERO_CHIRAL_INDEX_ONE_ARCHITECTURE
+    statement: "Compatibility of local 14D anomaly cancellation with a nonzero protected 4D chiral index is demonstrated on one specific architecture: M4 x S^3 x S^1 x S^6, G = SU(2) x SU(3) x U(1), spin-1/2 content V = (2 - 1 - 1) x 3 x (B - Bbar) with B = (1, 5, -7, -8, 9) (60 + 60 Weyl components), instanton number k4 on S^3 x S^1 in SU(2) and k6 on S^6 in SU(3). The degree-16 anomaly polynomial vanishes (exact rational check at random integer Chern roots, with controls), no gauge-invariant bare mass exists, and the index rule (an input, not derived) gives 2 k4 k6 copies of B. Hence the candidate no-go 'I16 = 0 forces the protected index to vanish' is false under these premises: spin-1/2 fields only, local perturbative anomalies only, no counterterm mechanism, this K. Inferred on paper: every perturbatively anomaly-free 4D representation of H appears in this class, with multiplicity 2 k4 k6 only."
+    truth_status: SUPPORTED
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261125-c255-i16-anomaly-vs-chiral-index/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- extends C254 (single Weyl field anomalous) with an anomaly-free spin-1/2 content; C254 is unchanged."
+    convention: "chi_r = n_r - n_rbar, invariant under relabelling a 14D Weyl summand R as Rbar (d = 4k+2)."
+    does_not_imply:
+      - "a consistent quantum theory: global anomalies are not part of this entry; no equations of motion or stability; 14D gauge theory is non-renormalisable"
+      - "any prediction: B, k4 and k6 are inputs; not three generations, not the Standard Model"
+      - "a geometric origin: the 14D gauge fields are added by hand"
+      - "minimality of the content, or that the factor 2 is necessary"
+      - "anything with Green-Schwarz terms, spin-3/2 or self-dual fields, or inflow (considered in prose only)"
+      - "novelty: known tools, no literature search for this statement"
+      - "independence beyond one same-model context-blind skeptic pass (wording fixes not re-reviewed), no human review"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY
