@@ -1,0 +1,205 @@
+"""Independent implementation (not importing the repo): samplers, kNN heat-kernel Laplacian, spectra, fingerprints, distances, AUC.
+Definitions are those of claim.md. One worker task = one pair of samples; it computes all distances for all noise levels."""
+
+import os
+
+for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
+
+import hashlib  # noqa: E402
+
+import numpy as np  # noqa: E402
+from scipy.spatial import cKDTree  # noqa: E402
+
+GEOMS = {
+    "A": [3, 1],  # S3 x S1
+    "B": [2, 2],  # S2 x S2
+    "C": [1, 1, 1, 1],  # T4 as four circles
+    "D": [2, 1],  # S2 x S1
+}
+KIND = {"between": 0, "sameA": 1, "sameB": 2}
+HEAT_T = (0.5, 1, 2, 4, 8, 16, 32, 64)
+
+
+# ----------------------------------------------------------------------------- sampling
+def sample_sphere(rng, d, n):
+    g = rng.standard_normal((n, d + 1))
+    return g / np.linalg.norm(g, axis=1, keepdims=True)
+
+
+def sample_factors(rng, dims, n):
+    return np.hstack([sample_sphere(rng, d, n) for d in dims])
+
+
+def sample_geometry(rng, name, N, scheme):
+    dims = GEOMS[name]
+    if scheme == "iid":
+        return sample_factors(rng, dims, N)
+    if scheme == "prod":
+        r = int(round(np.sqrt(N)))
+        assert r * r == N, "prod scheme needs a perfect square N"
+        h = len(dims) // 2 if len(dims) > 2 else 1
+        p1 = sample_factors(rng, dims[:h], r)
+        p2 = sample_factors(rng, dims[h:], r)
+        return np.array([np.concatenate([x, y]) for x in p1 for y in p2])
+    raise ValueError(scheme)
+
+
+# ----------------------------------------------------------------------------- Laplacian
+def knn_laplacian(points, k=12, normalized=True):
+    n = len(points)
+    tree = cKDTree(points)
+    dist, idx = tree.query(points, k=k + 1)
+    dist, idx = dist[:, 1:], idx[:, 1:]
+    eps = max(float(np.median(dist[:, min(k - 1, max(0, k // 2))]) ** 2), 1e-12)
+    W = np.zeros((n, n))
+    rows = np.repeat(np.arange(n), k)
+    W[rows, idx.ravel()] = np.exp(-(dist.ravel() ** 2) / (4.0 * eps))
+    W = np.maximum(W, W.T)
+    deg = W.sum(axis=1)
+    if normalized:
+        s = 1.0 / np.sqrt(deg)
+        return np.eye(n) - (s[:, None] * W * s[None, :]), eps
+    return np.diag(deg) - W, eps
+
+
+def spectrum(L):
+    return np.linalg.eigvalsh(L)
+
+
+# ----------------------------------------------------------------------------- fingerprints and distances
+def fp(ev, m, n0=1):
+    return ev[n0 : n0 + m]
+
+
+def legacy_window(ev):
+    """Emulates legacy eigsh(k=15, which='SM') + 'ev > 1e-10' with an exact solver: 15 smallest |lambda|, keep positives."""
+    idx = np.argsort(np.abs(ev))[:15]
+    x = np.sort(ev[idx])
+    return x[x > 1e-10]
+
+
+def tv_common(a, b, nb=15):
+    a, b = np.asarray(a), np.asarray(b)
+    lo, hi = min(a.min(), b.min()), max(a.max(), b.max())
+    if hi <= lo:
+        return 0.0
+    bins = np.linspace(lo, hi, nb + 1)
+    pa = np.histogram(a, bins=bins)[0] / len(a)
+    pb = np.histogram(b, bins=bins)[0] / len(b)
+    return float(0.5 * np.abs(pa - pb).sum())
+
+
+def zscore(x):
+    sd = x.std()
+    return (x - x.mean()) / sd if sd > 0 else x - x.mean()
+
+
+def deff_legacy(x):
+    if len(x) < 5:
+        return 0.0
+    th = np.linspace(x[len(x) // 10], x[-1], min(12, len(x) // 2))
+    c = np.array([np.sum(x <= t) for t in th])
+    mask = (th > 0) & (c > 0)
+    if mask.sum() < 4:
+        return 0.0
+    A = np.vstack([np.log(th[mask]), np.ones(mask.sum())]).T
+    return float(2.0 * np.linalg.lstsq(A, np.log(c[mask]), rcond=None)[0][0])
+
+
+def heat(ev):
+    return np.array([np.mean(np.exp(-t * ev)) for t in HEAT_T])
+
+
+def all_distances(ea, eb, ms=(6, 10, 14), n0a=1, n0b=1):
+    out = {"raw": [], "shape": [], "tv15": []}
+    for m in ms:
+        xa, xb = fp(ea, m, n0a), fp(eb, m, n0b)
+        out["raw"].append(float(np.mean(np.abs(xa - xb))))
+        out["shape"].append(float(np.mean(np.abs(zscore(xa) - zscore(xb)))))
+        out["tv15"].append(tv_common(xa, xb))
+    x14a, x14b = fp(ea, 14, n0a), fp(eb, 14, n0b)
+    out["deff14"] = abs(deff_legacy(x14a) - deff_legacy(x14b))
+    out["w1"] = float(np.mean(np.abs(ea - eb)))
+    out["heat"] = float(np.mean(np.abs(heat(ea) - heat(eb))))
+    la, lb = legacy_window(ea), legacy_window(eb)
+    if len(la) >= 3 and len(lb) >= 3:
+        n = min(len(la), len(lb))
+        out["leg_tv15"] = tv_common(la, lb)
+        out["leg_shape"] = float(np.mean(np.abs(zscore(la[:n]) - zscore(lb[:n]))))
+    else:
+        out["leg_tv15"] = np.nan
+        out["leg_shape"] = np.nan
+    return out
+
+
+# ----------------------------------------------------------------------------- AUC
+def auc(pos, neg):
+    pos, neg = np.asarray(pos, float), np.asarray(neg, float)
+    ok_p, ok_n = ~np.isnan(pos), ~np.isnan(neg)
+    pos, neg = pos[ok_p], neg[ok_n]
+    if len(pos) == 0 or len(neg) == 0:
+        return np.nan
+    gt = (pos[:, None] > neg[None, :]).sum()
+    eq = (pos[:, None] == neg[None, :]).sum()
+    return float((gt + 0.5 * eq) / (len(pos) * len(neg)))
+
+
+def auc_ci(pos, neg, n_boot=2000, seed=0):
+    rng = np.random.default_rng(seed)
+    pos, neg = np.asarray(pos, float), np.asarray(neg, float)
+    pos, neg = pos[~np.isnan(pos)], neg[~np.isnan(neg)]
+    if len(pos) < 2 or len(neg) < 2:
+        return np.nan, np.nan, np.nan
+    a = auc(pos, neg)
+    bs = [auc(rng.choice(pos, len(pos)), rng.choice(neg, len(neg))) for _ in range(n_boot)]
+    return a, float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))
+
+
+# ----------------------------------------------------------------------------- one pair task
+def _seed(*parts):
+    h = hashlib.sha256("|".join(map(str, parts)).encode()).digest()
+    return int.from_bytes(h[:8], "little")
+
+
+def n_zero(ev_clean):
+    return max(1, int(np.sum(np.abs(ev_clean) < 1e-10)))
+
+
+def noisy_spectrum(L, ev_clean, w, rng):
+    if w == 0:
+        return ev_clean
+    s = ev_clean[n_zero(ev_clean) + 4]
+    V = rng.uniform(-w * s, w * s, size=L.shape[0])
+    return spectrum(L + np.diag(V))
+
+
+def run_pair(task):
+    """task: dict(geomA, geomB, kind, idx, scheme, N, k, ws, seedbase, ms, tag). Returns distances per w and per-sample scales."""
+    ga, gb = task["geomA"], task["geomB"]
+    kind = task["kind"]
+    g1, g2 = (ga, gb) if kind == "between" else ((ga, ga) if kind == "sameA" else (gb, gb))
+    base = (task["seedbase"], task["tag"], task["scheme"], task["N"], task["k"], kind, task["idx"])
+    rng1 = np.random.default_rng(_seed(*base, "pts1"))
+    rng2 = np.random.default_rng(_seed(*base, "pts2"))
+    p1 = sample_geometry(rng1, g1, task["N"], task["scheme"])
+    p2 = sample_geometry(rng2, g2, task["N"], task["scheme"])
+    L1, eps1 = knn_laplacian(p1, task["k"])
+    L2, eps2 = knn_laplacian(p2, task["k"])
+    e1, e2 = spectrum(L1), spectrum(L2)
+    z1, z2 = n_zero(e1), n_zero(e2)
+    res = {}
+    for w in task["ws"]:
+        r1 = np.random.default_rng(_seed(*base, "noise1", w))
+        r2 = np.random.default_rng(_seed(*base, "noise2", w))
+        n1 = noisy_spectrum(L1, e1, w, r1)
+        n2 = noisy_spectrum(L2, e2, w, r2)
+        res[w] = all_distances(n1, n2, task["ms"], z1, z2)
+    return {
+        "kind": kind,
+        "idx": task["idx"],
+        "res": res,
+        "s": (float(e1[z1 + 4]), float(e2[z2 + 4])),
+        "n0": (z1, z2),
+        "eps": (eps1, eps2),
+    }

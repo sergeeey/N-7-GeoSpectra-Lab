@@ -4829,17 +4829,40 @@ claims:
     test_outcome: NOT_RUN
     execution_status: READY
     evidence_status: PARTIAL
-    lifecycle_status: ACTIVE
+    lifecycle_status: SUPERSEDED
     finding_status: OPEN
     evidence_file: "tom_s3_spinor_toy/experiments/20261128-c267-r9-protocol/decision.md"
     depends_on: []
     supersedes: "the experiment design of the C265 pre-assessment."
     caveat:
+      - "superseded 2026-11-28 by C267_R9_BLOCK_STAGE_A_1156_GATE_OPEN_STAGE_B_NOT_RUN: calibration and stage A were then run"
       - "three review rounds by context-blind agents of the same model family: WEAKENED, pass with required fixes, PASS with minor open points"
       - "bounded literature search; no novelty claimed for subspace approximations"
       - "a run needs the owner's approval"
     does_not_imply:
       - "any result about the hypothesis"
+
+  - id: C267_R9_BLOCK_STAGE_A_1156_GATE_OPEN_STAGE_B_NOT_RUN
+    statement: "Stage A (N = 1156, 180 pairs of each kind) of the frozen block protocol for the large-N error of approximations to the noisy-graph half-point: the diagonal-only model (+78.5%) and the isotropic model (+34.5%) do not reproduce the exact half-point within 10%; coupled blocks of 40, 60, 120 lowest modes and both energy windows do; 20 modes and the near-mode block are undetermined. Gate result only: stage B (N = 2304) not run, hypothesis not decided."
+    truth_status: OPEN
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: PARKED
+    finding_status: OPEN
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c267-r9-protocol/decision.md"
+    depends_on: []
+    supersedes: "C267_R9_BLOCK_PROTOCOL_PASSED_THIRD_REVIEW_NOT_RUN; the experiment design of the C265 pre-assessment."
+    caveat:
+      - "stage A gives a gate, not a verdict; one size, one design"
+      - "no block model shown to beat the two-point power-law extrapolation fitted at smaller sizes"
+      - "smallest sufficient block not determined: 40 fixed modes is an upper bound on the tested ladder"
+      - "exploratory: block route not cheaper than one exact solve on the same graph; per-graph agreement not supported"
+      - "protocol: three context-blind reviews; results: one context-blind review, verdict WEAKENED, corrections applied and not reviewed again"
+      - "research reserve (owner, 2026-11-28): revival conditions in tom_s3_spinor_toy/parked/C267-r9-block-perturbation.md; stage B not to be run without a new approval"
+    does_not_imply:
+      - "anything about N = 2304, other manifolds, k or noise laws"
+      - "a new result in perturbation theory or any physical reading"
 
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim

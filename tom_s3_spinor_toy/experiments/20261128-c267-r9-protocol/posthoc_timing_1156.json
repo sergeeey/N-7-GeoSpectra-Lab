@@ -1,0 +1,19 @@
+{
+ "label": "exploratory",
+ "N": 1156,
+ "graphs_timed": 3,
+ "noise_levels": 16,
+ "seconds_per_graph_for_the_whole_grid": {
+  "clean_eigendecomposition": 0.326707333336041,
+  "M3_exact_per_graph": 2.4939458000008017,
+  "K20": 0.004184733324412567,
+  "K40": 0.0063213333099459606,
+  "K60": 0.009848399975453503,
+  "K120": 0.038489300015498884,
+  "Wa2": 0.016178533357257645,
+  "Wa": 0.6886361333405754,
+  "M2e": 0.0028186999940468618,
+  "M1": 0.029575299966381863
+ },
+ "note": "every block model and M1 also need the clean eigendecomposition of the same graph"
+}

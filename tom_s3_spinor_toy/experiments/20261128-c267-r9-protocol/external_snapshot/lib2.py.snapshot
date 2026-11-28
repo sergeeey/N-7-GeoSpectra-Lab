@@ -1,0 +1,102 @@
+"""v2 additions (lib.py is left untouched): common-scale noise with a frozen s_ref(N, k), one noise draw U per sample reused for every w,
+both noise modes on the same clouds, and a single-sample mechanism worker (displacement, intrusion, IPR). See claim.md Amendment 2."""
+
+import os
+
+for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")
+
+import json  # noqa: E402
+
+import numpy as np  # noqa: E402
+
+import lib  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+_SREF = None
+
+
+def s_ref(N, k):
+    global _SREF
+    if _SREF is None:
+        _SREF = json.load(open(os.path.join(HERE, "s_ref.json"), encoding="utf-8"))
+    return float(_SREF[f"{N},{k}"])
+
+
+def _seed2(*parts):
+    return lib._seed("v2", *parts)
+
+
+def run_pair2(task):
+    """task: geomA, geomB, kind, idx, scheme, N, k, ws, seedbase, ms, tag, modes (subset of ('own','common'))."""
+    ga, gb, kind = task["geomA"], task["geomB"], task["kind"]
+    g1, g2 = (ga, gb) if kind == "between" else ((ga, ga) if kind == "sameA" else (gb, gb))
+    base = (
+        task["seedbase"],
+        task["tag"],
+        ga,
+        gb,
+        task["scheme"],
+        task["N"],
+        task["k"],
+        kind,
+        task["idx"],
+    )
+    spec = []
+    for j, g in enumerate((g1, g2)):
+        rng = np.random.default_rng(_seed2(*base, "pts", j))
+        pts = lib.sample_geometry(rng, g, task["N"], task["scheme"])
+        L, eps = lib.knn_laplacian(pts, task["k"])
+        ev = lib.spectrum(L)
+        z = lib.n_zero(ev)
+        U = np.random.default_rng(_seed2(*base, "U", j)).uniform(-1, 1, L.shape[0])
+        spec.append((L, ev, z, U, float(ev[z + 4])))
+    sref = s_ref(task["N"], task["k"]) if "common" in task["modes"] else None
+    out = {m: {} for m in task["modes"]}
+    nonfinite = {m: {} for m in task["modes"]}
+    for w in task["ws"]:
+        for mode in task["modes"]:
+            nz = []
+            for L, ev, z, U, s_own in spec:
+                if w == 0:
+                    nz.append(ev)
+                else:
+                    scale = s_own if mode == "own" else sref
+                    nz.append(np.linalg.eigvalsh(L + np.diag(w * scale * U)))
+            out[mode][w] = lib.all_distances(nz[0], nz[1], task["ms"], spec[0][2], spec[1][2])
+            nonfinite[mode][w] = int(sum(~np.isfinite(x).all() for x in nz))
+    return {
+        "kind": kind,
+        "idx": task["idx"],
+        "res": out,
+        "s": (spec[0][4], spec[1][4]),
+        "n0": (spec[0][2], spec[1][2]),
+        "nonfinite": nonfinite,
+    }
+
+
+def run_mech(task):
+    """Single-sample mechanism measurements for geometry task['geom'] at common-scale noise. Returns per-w delta, iota, ipr."""
+    N, k, m = task["N"], task["k"], task["m"]
+    base = (task["seedbase"], task["tag"], task["geom"], task["scheme"], N, k, task["idx"])
+    rng = np.random.default_rng(_seed2(*base, "pts"))
+    pts = lib.sample_geometry(rng, task["geom"], N, task["scheme"])
+    L, _ = lib.knn_laplacian(pts, k)
+    ev, V = np.linalg.eigh(L)
+    z = lib.n_zero(ev)
+    Q = V[:, z : z + m]
+    xc = lib.zscore(ev[z : z + m])
+    U = np.random.default_rng(_seed2(*base, "U")).uniform(-1, 1, N)
+    sref = s_ref(N, k)
+    rows = {}
+    for w in task["ws"]:
+        if w == 0:
+            rows[w] = (0.0, 0.0, float(np.mean(N * np.sum(Q**4, axis=0))))
+            continue
+        vals, vecs = np.linalg.eigh(L + np.diag(w * sref * U))
+        psi = vecs[:, z : z + m]
+        delta = float(np.mean(np.abs(lib.zscore(vals[z : z + m]) - xc)))
+        iota = float(1.0 - np.mean(np.sum((Q.T @ psi) ** 2, axis=0)))
+        ipr = float(np.mean(N * np.sum(psi**4, axis=0)))
+        rows[w] = (delta, iota, ipr)
+    return {"idx": task["idx"], "rows": rows, "s_own": float(ev[z + 4])}
