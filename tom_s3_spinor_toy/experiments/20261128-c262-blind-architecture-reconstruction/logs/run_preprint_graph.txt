@@ -1,0 +1,66 @@
+nodes 51, statements 21, acyclic
+S_gauge       TARGET-SELECTED                            <- H_kk, T_gauge
+S_content     EXPLICIT                                   <- C_blname, C_s3four, C_ycoef, T_charges, T_content, T_gauge
+S_anomaly     EXPLICIT                                   <- C_blname, C_s3four, C_ycoef, T_charges, T_content, T_gauge
+S_algebra     EXPLICIT                                   <- C_algebra, C_blname, C_s3four, C_ycoef, T_algebra, T_charges, T_content, T_gauge
+S_higgs       EXPLICIT                                   <- C_algebra, C_blname, C_s3four, C_ycoef, T_algebra, T_charges, T_content, T_gauge
+S_bl          TARGET-SELECTED                            <- C_blname, H_kk, T_charges, T_gauge
+S_index       NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content
+S_three       EXPLICIT                                   <- R_three, R_twist, T_chirality, T_content, T_three
+S_unique      EXPLICIT                                   <- R_nthree, R_three, R_twist, T_chirality, T_content, T_three
+S_kernel      NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content
+S_chirality   EXPLICIT                                   <- C_orient, R_twist, T_chirality, T_content
+S_yukawa      NO-ASSERTED-TARGET (target-selected premises) <- R_three, R_twist, T_chirality, T_content, T_three
+S_nozeromode  NO-ASSERTED-TARGET (target-selected premises) <- T_gauge
+S_singlet     NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content, T_gauge
+S_coupling    NO-PATH-TO-ASSERTED-TARGET                 <- C_trace, C_units, T_gauge
+S_weinberg    NO-PATH-TO-ASSERTED-TARGET                 <- C_blname, C_trace, C_units, C_ycoef, H_kk, T_charges, T_gauge
+S_path        NO-ASSERTED-TARGET (target-selected premises) <- C_trace, C_unify, C_units, T_gauge
+S_lambda      NO-ASSERTED-TARGET (target-selected premises) <- C_trace, C_unify, C_units, R_potential, T_gauge
+S_kappa       NO-ASSERTED-TARGET (target-selected premises) <- R_potential, T_gauge
+S_radius      NO-ASSERTED-TARGET (target-selected premises) <- R_potential, R_rhostar, T_gauge
+S_mmod        NO-ASSERTED-TARGET (target-selected premises) <- C_smratio, R_potential, R_rhostar, T_coupling, T_gauge
+
+incompatible premise values:
+- relation between the two radii
+    rho3 = rho6 = 1, headline coupling (preprint 380-387): S_coupling
+    rho3^3 = (16 pi/15) rho6^6, called physical (preprint 1102-1105): S_path, S_lambda
+- meaning of the symbol C
+    C = g2^2/g3^2 (preprint 1002): S_radius
+    C = rho3^3/rho6^6 (preprint 1028): S_kappa
+    C = 1 at equal radii, C_SM = 0.986, i.e. rho3/rho6^2 (preprint 1064-1068): S_mmod
+- which volume sets g2
+    g2^2 proportional to 1/Vol(S3) (preprint 376-379): S_coupling
+    g2^2 proportional to 1/Vol(S6) (G28; preprint eq. 385): S_coupling, S_path
+- hypercharge coupling used for the Weinberg angle
+    SU(5) normalisation, sin^2 = 3/8 (preprint 328-334): S_coupling
+    mixing formula, sin^2 = 0.455 (preprint 420-428): S_weinberg
+- origin of the gauge fields
+    isometry Kaluza-Klein fields (preprint 262-279): S_gauge
+    fluctuations of the internal Dirac operator (preprint 375-379; G28): S_coupling
+- spinor components counted on the S3 factor
+    4 (G6, content table): S_content
+    2 (G28 script line 31, coupling ratio): S_coupling
+- status of B-L among the symmetries
+    isometry group SO(4) x SO(7) is the gauge source (preprint 278-279): S_gauge
+    B-L is not an isometry generator (preprint 282-285): S_bl
+- object counted as one generation
+    32-state fibre table with colour triplets (preprint 292-299): S_content
+    index-one zero mode, an SU(4) singlet (rounds 92, 107): S_three, S_singlet
+
+statements with no target among their ancestors: none
+
+sensitivity: every 'chosen' edge dropped
+  free S_gauge       <- H_kk
+  free S_bl          <- C_blname, H_kk
+  free S_index       <- R_twist
+  free S_three       <- R_three, R_twist  (premise contains a target: R_three)
+  free S_kernel      <- R_twist
+  free S_yukawa      <- R_three, R_twist  (premise contains a target: R_three)
+  free S_nozeromode  <- -
+  free S_singlet     <- R_twist
+  free S_coupling    <- C_trace, C_units
+  free S_path        <- C_trace, C_unify, C_units
+  free S_lambda      <- C_trace, C_unify, C_units, R_potential
+  free S_kappa       <- R_potential
+  free S_radius      <- R_potential, R_rhostar

@@ -1,0 +1,6 @@
+PASS Q1 dimensions: g2 14, su3 8
+PASS Q2 centraliser in so(7): dim 1, fixes e0: True, preserves phi: False
+PASS Q4 complex structure at e0: square = -0.3333 * 1 on the tangent space, commutator with su(3) 8.1e-16
+PASS control centraliser in g2: dim 0
+PASS Q3 spinor weights: (weight/max, multiplicity, su3 singlet) = [(-1.0, 1, True), (-0.333333, 3, False), (0.333333, 3, False), (1.0, 1, True)]
+5/5 PASS

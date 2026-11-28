@@ -1,0 +1,7 @@
+PASS C1 units: pi*ratio = 15/16 at unit radii; at radius 2 it is 15/128 (factor s^-3)
+PASS C2 spinor count: N_s3 = 4 gives pi*ratio = 15/8
+PASS C3 formula with SU(2) values: 7/7 fields satisfy it
+PASS C4 G97 column: G97 entries fail for ['u_R', 'd_R', 'e_R']; their entered T3R equals Y
+PASS C5 two Weinberg values: SU(5) normalisation gives 3/8; mixing formula gives 0.4548 at r = 0.2984 and 3/8 at r = 1
+PASS C6 coefficient not fixed by anomalies: all four vanish for c in ['0', '1/2', '1', '7/3', '-5']; only c = 1/2 gives the u conjugate -2/3
+6/6 PASS

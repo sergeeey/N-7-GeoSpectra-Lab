@@ -4720,6 +4720,29 @@ claims:
     does_not_imply:
       - "anything about effective field theories or the full spectral action"
 
+  - id: C262_ARCHITECTURE_AUDIT_NO_POSITIVE_INDEPENDENT_PREDICTION
+    statement: "Dependency audit of 21 headline statements (descriptive): under the definitions fixed before the run none is an independent prediction; with the selections treated as postulates and a reading of 'could have come out otherwise' fixed after review, one passes all conditions and it is adverse (no massless fermion on the round product). Explicit circularity: hypercharge coefficient (content table and what rests on it), finite algebra, three channels, uniqueness of S^6, chirality; B-L itself is reached through a selection. The index-one zero mode (SU(4) singlet) is not the object whose charges are tabulated."
+    truth_status: PARTIALLY_SUPPORTED
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c262-blind-architecture-reconstruction/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first dependency audit of the headline statements; Round102 and Round107 are cited and unchanged."
+    caveat:
+      - "not pre-registered; graph data edited after the first run, which changes which statements have no target ancestor"
+      - "graph classes follow mechanically from reading judgements of one reader; preprint read by section"
+      - "one blind reconstruction run of the same model family, premises only"
+      - "review: context-blind same-model skeptic (WEAKENED), findings applied, final edits not re-reviewed"
+      - "scripts check algebra and arithmetic only"
+    does_not_imply:
+      - "falsity of any conclusion whose derivation is circular"
+      - "absence of an independent prediction outside the listed statements"
+      - "any correction of the preprint or choice of a parent action"
+      - "any novelty"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

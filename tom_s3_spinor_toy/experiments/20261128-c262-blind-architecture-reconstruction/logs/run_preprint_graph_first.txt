@@ -1,0 +1,34 @@
+nodes 46, statements 20, acyclic
+S_gauge       TARGET-SELECTED                            <- T_gauge
+S_content     EXPLICIT                                   <- C_blname, C_s3four, T_charges, T_content, T_gauge
+S_anomaly     EXPLICIT                                   <- C_blname, C_s3four, T_charges, T_content, T_gauge
+S_algebra     EXPLICIT                                   <- C_algebra, C_blname, C_s3four, T_algebra, T_charges, T_content, T_gauge
+S_higgs       EXPLICIT                                   <- C_algebra, C_blname, C_s3four, T_algebra, T_charges, T_content, T_gauge
+S_bl          EXPLICIT                                   <- C_blname, T_charges, T_gauge
+S_index       NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content
+S_three       EXPLICIT                                   <- R_three, R_twist, T_chirality, T_content, T_three
+S_unique      EXPLICIT                                   <- R_nthree, R_three, R_twist, T_chirality, T_content, T_three
+S_kernel      NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content
+S_chirality   EXPLICIT                                   <- C_orient, R_twist, T_chirality, T_content
+S_yukawa      NO-ASSERTED-TARGET (target-selected premises) <- R_three, R_twist, T_chirality, T_content, T_three
+S_nozeromode  NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_gauge
+S_singlet     NO-ASSERTED-TARGET (target-selected premises) <- R_twist, T_chirality, T_content, T_gauge
+S_coupling    TARGET-SELECTED                            <- C_trace, C_units, T_coupling, T_gauge
+S_weinberg    TARGET-SELECTED                            <- C_blname, C_trace, C_units, T_charges, T_coupling, T_gauge
+S_path        TARGET-SELECTED                            <- C_trace, C_units, T_coupling, T_gauge
+S_lambda      NO-ASSERTED-TARGET (target-selected premises) <- C_trace, C_units, R_potential, T_coupling, T_gauge
+S_kappa       NO-ASSERTED-TARGET                         <- R_potential
+S_radius      NO-ASSERTED-TARGET                         <- R_potential, R_rhostar
+
+incompatible premise values:
+- spinor components counted on the S3 factor
+    4 (G6, content table): S_content
+    2 (G28 script line 31, coupling ratio): S_coupling
+- status of B-L among the symmetries
+    isometry group SO(4) x SO(7) is the gauge source (preprint 278-279): S_gauge
+    B-L is not an isometry generator (preprint 282-285): S_bl
+- object counted as one generation
+    32-state fibre table with colour triplets (preprint 292-299): S_content
+    index-one zero mode, an SU(4) singlet (rounds 92, 107): S_three, S_singlet
+
+statements with no target among their ancestors: S_kappa, S_radius

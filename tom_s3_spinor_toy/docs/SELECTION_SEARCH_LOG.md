@@ -47,3 +47,10 @@ statements, except where one is fixed explicitly as a control model.
 ## Theory-space audit (2026-11-28)
 
 `THEORY_SPACE_AUDIT_2026-11-28.md`: axioms separated from hypotheses, consequences, desired results and repairs; four classes of parent action; the negative results sorted by what they depend on. No action chosen.
+
+## Search paused; architecture audit (2026-11-28)
+
+The owner paused the search for new compactification and stabilisation mechanisms. C262
+(`BLIND_RECONSTRUCTION_AUDIT_2026-11-28.md`) is an audit of logical dependence, not a candidate: no
+positive independent prediction among 21 headline statements; section 5 of the document lists the
+additional condition each unreconstructed property would need.
