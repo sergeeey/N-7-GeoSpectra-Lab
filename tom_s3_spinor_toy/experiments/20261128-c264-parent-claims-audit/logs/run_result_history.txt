@@ -1,0 +1,61 @@
+commit order (result file and script):
+cb81e23 2026-07-02 20:45:50 +0500 fix(tests): replace vacuous assertion with meaningful r-stat guard
+7add795 2026-06-30 09:07:10 +0500 Update Phase 4B JSON: actual generated values from clean worktree
+1ff12d8 2026-06-29 21:12:25 +0500 Add Phase 4B: spectral recoverability phase diagram script
+cc5ed77 2026-06-29 21:10:40 +0500 Add Phase 4B phase diagram results: 35 cells, 3 regimes discovered
+
+cc5ed77: 35 cells, labels {'erased': 6, 'recoverable': 29}
+7add795: 35 cells, labels {'erased': 6, 'recoverable': 29}
+cb81e23: 36 cells, labels {'erased': 6, 'recoverable': 30}
+
+first version cc5ed77, curved pair:
+  W= 0 sd_acc=1.000 mean_sd=0.36  IMPOSSIBLE
+  W= 1 sd_acc=1.000 mean_sd=0.52  IMPOSSIBLE
+  W= 2 sd_acc=1.000 mean_sd=0.73  IMPOSSIBLE
+  W= 5 sd_acc=1.000 mean_sd=1.54  IMPOSSIBLE
+  W= 8 sd_acc=1.000 mean_sd=2.21  IMPOSSIBLE
+  W=10 sd_acc=1.000 mean_sd=2.72  IMPOSSIBLE
+  W=12 sd_acc=1.000 mean_sd=3.20  IMPOSSIBLE
+  W=15 sd_acc=0.667 mean_sd=3.93
+  W=18 sd_acc=1.000 mean_sd=4.46
+  W=20 sd_acc=0.333 mean_sd=4.89
+  W=25 sd_acc=0.000 mean_sd=5.89
+  W=30 sd_acc=0.000 mean_sd=6.98
+
+current version cb81e23, all cells:
+  T4_vs_S3xS1      W= 0 sd_acc=0.33 two=0.3333333333333333 mean_sd=3.68 erased      n=3
+  T4_vs_S3xS1      W= 1 sd_acc=1.00 two=1.0 mean_sd=8.08 recoverable n=3
+  T4_vs_S3xS1      W= 2 sd_acc=1.00 two=1.0 mean_sd=9.45 recoverable n=3
+  T4_vs_S3xS1      W= 5 sd_acc=1.00 two=1.0 mean_sd=23.41 recoverable n=3
+  T4_vs_S3xS1      W= 8 sd_acc=1.00 two=1.0 mean_sd=31.38 recoverable n=3
+  T4_vs_S3xS1      W=10 sd_acc=1.00 two=1.0 mean_sd=26.90 recoverable n=3
+  T4_vs_S3xS1      W=12 sd_acc=1.00 two=1.0 mean_sd=19.23 recoverable n=3
+  T4_vs_S3xS1      W=15 sd_acc=1.00 two=1.0 mean_sd=12.21 recoverable n=3
+  T4_vs_S3xS1      W=18 sd_acc=1.00 two=None mean_sd=7.24 recoverable n=1
+  T4_vs_S3xS1      W=20 sd_acc=1.00 two=None mean_sd=15.61 recoverable n=2
+  T4_vs_S3xS1      W=25 sd_acc=1.00 two=None mean_sd=15.86 recoverable n=2
+  T4_vs_S3xS1      W=30 sd_acc=1.00 two=1.0 mean_sd=8.29 recoverable n=3
+  T4_vs_S2xS2      W= 0 sd_acc=0.33 two=0.3333333333333333 mean_sd=3.67 erased      n=3
+  T4_vs_S2xS2      W= 1 sd_acc=1.00 two=1.0 mean_sd=8.06 recoverable n=3
+  T4_vs_S2xS2      W= 2 sd_acc=1.00 two=1.0 mean_sd=9.48 recoverable n=3
+  T4_vs_S2xS2      W= 5 sd_acc=1.00 two=1.0 mean_sd=28.09 recoverable n=3
+  T4_vs_S2xS2      W= 8 sd_acc=1.00 two=1.0 mean_sd=30.79 recoverable n=3
+  T4_vs_S2xS2      W=10 sd_acc=1.00 two=1.0 mean_sd=29.17 recoverable n=3
+  T4_vs_S2xS2      W=12 sd_acc=1.00 two=1.0 mean_sd=21.69 recoverable n=3
+  T4_vs_S2xS2      W=15 sd_acc=1.00 two=1.0 mean_sd=13.36 recoverable n=3
+  T4_vs_S2xS2      W=18 sd_acc=1.00 two=None mean_sd=8.99 recoverable n=2
+  T4_vs_S2xS2      W=20 sd_acc=1.00 two=None mean_sd=25.23 recoverable n=1
+  T4_vs_S2xS2      W=25 sd_acc=1.00 two=1.0 mean_sd=12.46 recoverable n=3
+  T4_vs_S2xS2      W=30 sd_acc=1.00 two=1.0 mean_sd=8.28 recoverable n=3
+  S3xS1_vs_S2xS2   W= 0 sd_acc=1.00 two=1.0 mean_sd=16.26 recoverable n=3
+  S3xS1_vs_S2xS2   W= 1 sd_acc=1.00 two=1.0 mean_sd=83.59 recoverable n=3
+  S3xS1_vs_S2xS2   W= 2 sd_acc=1.00 two=1.0 mean_sd=110.24 recoverable n=3
+  S3xS1_vs_S2xS2   W= 5 sd_acc=1.00 two=1.0 mean_sd=36.71 recoverable n=3
+  S3xS1_vs_S2xS2   W= 8 sd_acc=1.00 two=1.0 mean_sd=23.44 recoverable n=3
+  S3xS1_vs_S2xS2   W=10 sd_acc=1.00 two=1.0 mean_sd=18.72 recoverable n=3
+  S3xS1_vs_S2xS2   W=12 sd_acc=1.00 two=1.0 mean_sd=17.08 recoverable n=3
+  S3xS1_vs_S2xS2   W=15 sd_acc=0.67 two=0.6666666666666666 mean_sd=7.05 erased      n=3
+  S3xS1_vs_S2xS2   W=18 sd_acc=1.00 two=None mean_sd=6.58 recoverable n=2
+  S3xS1_vs_S2xS2   W=20 sd_acc=0.33 two=0.3333333333333333 mean_sd=7.72 erased      n=3
+  S3xS1_vs_S2xS2   W=25 sd_acc=0.00 two=0.0 mean_sd=2.24 erased      n=3
+  S3xS1_vs_S2xS2   W=30 sd_acc=0.00 two=0.0 mean_sd=0.50 erased      n=3

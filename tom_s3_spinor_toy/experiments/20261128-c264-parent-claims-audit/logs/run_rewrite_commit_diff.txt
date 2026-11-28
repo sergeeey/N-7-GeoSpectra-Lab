@@ -1,0 +1,45 @@
+experiments/hard_negatives_suite.py: 22 changed lines after normalising formatting
+    -import json, sys, warnings
+    +import json
+    +import sys
+    +import warnings
+    -    except:
+    +    except Exception as exc:
+    +        if isinstance(exc, (KeyboardInterrupt, SystemExit, MemoryError)):
+    +            raise
+    -same_test = collect([('T4', 'T4', 0), ('S3xS1', 'S3xS1', 0), ('S2xS2', 'S2xS2', 0)], [5], SEEDS[4:], K)
+    +same_test = collect([('T4', 'T4', 0), ('S3xS1', 'S3xS1', 0), ('S2xS2', 'S2xS2', 0)], [0, 5, 10, 15, 20], SEEDS[4:], K)
+    +Xs = None
+    -yp = clf.predict(Xs)
+    -fp_rate = float(np.mean(yp == 1))
+    -print(f"[T2] False positive rate: {fp_rate:.1%} {('PASS' if fp_rate < 0.3 else 'FAIL')}")
+    -res['t2_fp_rate'] = {'fp_rate': fp_rate, 'v': 'PASS' if fp_rate < 0.3 else 'FAIL'}
+    -print(f'[T3] Curved boundary (ML):')
+    +if Xs is not None:
+    +    yp = clf.predict(Xs)
+    +    fp_rate = float(np.mean(yp == 1))
+    +    print(f"[T2] False positive rate: {fp_rate:.1%} {('PASS' if fp_rate < 0.3 else 'FAIL')}")
+    +    res['t2_fp_rate'] = {'fp_rate': fp_rate, 'v': 'PASS' if fp_rate < 0.3 else 'FAIL'}
+    +print('[T3] Curved boundary (ML):')
+experiments/phase4b_phase_diagram.py: 21 changed lines after normalising formatting
+    -import json, sys, warnings
+    +import json
+    +import sys
+    +import warnings
+    -    except Exception:
+    +    except Exception as exc:
+    +        if isinstance(exc, (KeyboardInterrupt, SystemExit, MemoryError)):
+    +            raise
+    -            test_x = np.array([fe2s[i]])
+    -            test_y = lbs[i]
+    -            pred = 1 if test_x[0][0] > 4 else 0
+    -            if pred == test_y:
+    +            sd_d, deff_d = (fe2s[i][0], fe2s[i][1])
+    +            pred = 1 if sd_d > 4 or deff_d > 2.0 else 0
+    +            if pred == lbs[i]:
+    -    if sd_acc >= 0.95 or (two_acc and two_acc >= 0.95):
+    +    if sd_acc >= 0.95 or (two_acc is not None and two_acc >= 0.95):
+    -    elif sd_acc >= 0.7 or (two_acc and two_acc >= 0.7):
+    +    elif sd_acc >= 0.7 or (two_acc is not None and two_acc >= 0.7):
+    -                two_str = f"2f={cell['two_acc']:.1%}" if cell['two_acc'] else '2f=N/A'
+    +                two_str = f"2f={cell['two_acc']:.1%}" if cell['two_acc'] is not None else '2f=N/A'

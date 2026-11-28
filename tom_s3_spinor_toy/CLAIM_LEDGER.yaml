@@ -4765,6 +4765,26 @@ claims:
       - "verification of recorded computations"
       - "any correction of the preprint, registry or earlier decisions"
 
+  - id: C264_PARENT_RECOVERABILITY_CLAIMS_12_17_UNSUPPORTED_AUDIT_WEAKENED
+    statement: "COMPLETED AUDIT of parent registry claims 12 to 17 and the recoverability paper: 12 and 14 are numbers present in the committed files whose reading is unsupported (the test cannot tell two samples of one geometry from two geometries; shared noise seed; scale-dependent distance; non-repeatable solver); 13 likewise and its label 'degraded' is contradicted and unreachable by construction; 15 and 16 cannot be measured by the test used and the quoted values are not in the current file; 17 is not reproducible; the paper's three regimes are contradicted."
+    truth_status: SUPPORTED
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c264-parent-claims-audit/decision.md"
+    depends_on: []
+    supersedes: "parent CLAIMS_REGISTRY entries 12 to 17 (levels L1); original text preserved there."
+    caveat:
+      - "review verdict WEAKENED: one context-blind skeptic of the same model family; findings applied, corrected text not re-reviewed"
+      - "predictions Q1 to Q6 written after reading the code: confirmation of a diagnosis, not a blind test"
+      - "ten seeds per control cell; the committed solver is not repeatable, individual counts can change"
+      - "claims 2 to 11 not covered here"
+    does_not_imply:
+      - "that these geometries cannot be told apart under noise"
+      - "anything about the separate 2026-10-15 study beyond agreement on the listed defects"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

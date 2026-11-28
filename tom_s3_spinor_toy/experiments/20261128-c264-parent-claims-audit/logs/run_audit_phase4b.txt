@@ -1,0 +1,125 @@
+sizes {'T4': 1296, 'S3xS1': 289, 'S2xS2': 289}
+Q1 labels agree 36/36
+Q2 noise-only labels agree: W>=15 14/15, all W>0 26/33
+    ('T4_vs_S3xS1', 1, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 2, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 5, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 8, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 10, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 12, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 15, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 18, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 20, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 25, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S3xS1', 30, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 1, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 2, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 5, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 8, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 10, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 12, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 15, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 18, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 20, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 25, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('T4_vs_S2xS2', 30, 'recoverable', 'recoverable', 1.0, 1.0)
+    ('S3xS1_vs_S2xS2', 1, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 2, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 5, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 8, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 10, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 12, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 15, 'erased', 'erased', 0.6666666666666666, 0.0)
+    ('S3xS1_vs_S2xS2', 18, 'recoverable', 'erased', 1.0, 0.0)
+    ('S3xS1_vs_S2xS2', 20, 'erased', 'erased', 0.3333333333333333, 0.0)
+    ('S3xS1_vs_S2xS2', 25, 'erased', 'erased', 0.0, 0.0)
+    ('S3xS1_vs_S2xS2', 30, 'erased', 'erased', 0.0, 0.0)
+S3xS1_vs_S2xS2   W= 0 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W= 1 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W= 2 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W= 5 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W= 8 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=10 shared [10, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=12 shared [8, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=15 shared [8, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=18 shared [7, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=20 shared [6, 10] independent [10, 10]
+S3xS1_vs_S2xS2   W=25 shared [1, 10] independent [9, 10]
+S3xS1_vs_S2xS2   W=30 shared [1, 10] independent [10, 10]
+same_S3xS1       W= 0 shared [10, 10] independent [10, 10]
+same_S3xS1       W= 1 shared [10, 10] independent [10, 10]
+same_S3xS1       W= 2 shared [10, 10] independent [10, 10]
+same_S3xS1       W= 5 shared [10, 10] independent [10, 10]
+same_S3xS1       W= 8 shared [10, 10] independent [10, 10]
+same_S3xS1       W=10 shared [10, 10] independent [10, 10]
+same_S3xS1       W=12 shared [8, 10] independent [10, 10]
+same_S3xS1       W=15 shared [9, 10] independent [10, 10]
+same_S3xS1       W=18 shared [8, 10] independent [10, 10]
+same_S3xS1       W=20 shared [4, 10] independent [10, 10]
+same_S3xS1       W=25 shared [2, 10] independent [10, 10]
+same_S3xS1       W=30 shared [2, 10] independent [10, 10]
+same_S2xS2       W= 0 shared [10, 10] independent [10, 10]
+same_S2xS2       W= 1 shared [10, 10] independent [10, 10]
+same_S2xS2       W= 2 shared [10, 10] independent [10, 10]
+same_S2xS2       W= 5 shared [10, 10] independent [10, 10]
+same_S2xS2       W= 8 shared [10, 10] independent [10, 10]
+same_S2xS2       W=10 shared [8, 10] independent [10, 10]
+same_S2xS2       W=12 shared [8, 10] independent [10, 10]
+same_S2xS2       W=15 shared [6, 10] independent [10, 10]
+same_S2xS2       W=18 shared [5, 10] independent [9, 9]
+same_S2xS2       W=20 shared [6, 10] independent [10, 10]
+same_S2xS2       W=25 shared [2, 10] independent [10, 10]
+same_S2xS2       W=30 shared [3, 10] independent [10, 10]
+same_T4          W= 0 shared [0, 10] independent [0, 10]
+same_T4          W= 1 shared [0, 10] independent [1, 10]
+same_T4          W= 2 shared [0, 10] independent [5, 10]
+same_T4          W= 5 shared [0, 10] independent [10, 10]
+same_T4          W= 8 shared [7, 9] independent [9, 9]
+same_T4          W=10 shared [0, 10] independent [8, 8]
+same_T4          W=12 shared [5, 9] independent [10, 10]
+same_T4          W=15 shared [1, 10] independent [10, 10]
+same_T4          W=18 shared [4, 5] independent [7, 7]
+same_T4          W=20 shared [3, 4] independent [4, 4]
+same_T4          W=25 shared [3, 8] independent [10, 10]
+same_T4          W=30 shared [0, 10] independent [10, 10]
+Q5 T4     W= 0 used 14, among the 15 lowest  6
+Q5 T4     W= 1 used 14, among the 15 lowest 14
+Q5 T4     W= 2 used 14, among the 15 lowest 14
+Q5 T4     W= 5 used  8, among the 15 lowest  3
+Q5 T4     W= 8 used 13, among the 15 lowest  0
+Q5 T4     W=10 used  8, among the 15 lowest  0
+Q5 T4     W=12 used  7, among the 15 lowest  0
+Q5 T4     W=15 used  9, among the 15 lowest  0
+Q5 T4     W=18 used  8, among the 15 lowest  0
+Q5 T4     W=20 used  0, among the 15 lowest  0
+Q5 T4     W=25 used  9, among the 15 lowest  0
+Q5 T4     W=30 used  8, among the 15 lowest  0
+Q5 S3xS1  W= 0 used 14, among the 15 lowest 14
+Q5 S3xS1  W= 1 used  6, among the 15 lowest  0
+Q5 S3xS1  W= 2 used  9, among the 15 lowest  0
+Q5 S3xS1  W= 5 used  7, among the 15 lowest  0
+Q5 S3xS1  W= 8 used  9, among the 15 lowest  0
+Q5 S3xS1  W=10 used  7, among the 15 lowest  0
+Q5 S3xS1  W=12 used  8, among the 15 lowest  0
+Q5 S3xS1  W=15 used 10, among the 15 lowest  0
+Q5 S3xS1  W=18 used  7, among the 15 lowest  0
+Q5 S3xS1  W=20 used  7, among the 15 lowest  0
+Q5 S3xS1  W=25 used  7, among the 15 lowest  0
+Q5 S3xS1  W=30 used  7, among the 15 lowest  0
+Q5 S2xS2  W= 0 used 14, among the 15 lowest 14
+Q5 S2xS2  W= 1 used 10, among the 15 lowest  0
+Q5 S2xS2  W= 2 used  5, among the 15 lowest  0
+Q5 S2xS2  W= 5 used  8, among the 15 lowest  0
+Q5 S2xS2  W= 8 used  8, among the 15 lowest  0
+Q5 S2xS2  W=10 used  7, among the 15 lowest  0
+Q5 S2xS2  W=12 used  7, among the 15 lowest  0
+Q5 S2xS2  W=15 used  8, among the 15 lowest  0
+Q5 S2xS2  W=18 used  8, among the 15 lowest  0
+Q5 S2xS2  W=20 used  7, among the 15 lowest  0
+Q5 S2xS2  W=25 used  7, among the 15 lowest  0
+Q5 S2xS2  W=30 used  7, among the 15 lowest  0
+Q6 factor 0.25: sd = 65.021, called different: True
+Q6 factor 1.0: sd = 16.255, called different: True
+Q6 factor 4.0: sd = 4.064, called different: True
+Q6 factor 16.0: sd = 1.016, called different: False
+saved
