@@ -1,0 +1,18 @@
+{
+ "lmax": 40,
+ "checks": {
+  "derivative identity": true,
+  "flux is (1-x^2) w'": true,
+  "Legendre equation": true,
+  "J_l = (-1)^l 2 sqrt2/(2l+1)": true,
+  "-l(l+1) I = -3I/4 + J/2": true,
+  "I_l = -2 J/((2l-1)(2l+3))": true,
+  "norm Y_l0": true,
+  "c_l0 closed form": true,
+  "l = 0 values": true,
+  "norm Y_l1": true,
+  "Q_l = 2 l(l+1) I_l": true,
+  "c_l1 closed form": true,
+  "control: wrong sign rejected": true
+ }
+}

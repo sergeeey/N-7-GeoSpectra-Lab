@@ -4612,6 +4612,25 @@ claims:
       - "any prediction or selection of fields or flux integers"
       - "the same statement for a non-abelian H of C255"
 
+  - id: C257_HALF_ANGLE_LEGENDRE_COEFFICIENTS_CLOSED_FORM_AND_RELATION
+    statement: "On the unit S^2, with x = cos(theta) and harmonics carrying the Condon-Shortley phase (McMurry (4.45)), cos(theta/2) = sum_(l>=0) c_l0 Y_l0 and e^(i phi) sin(theta/2) = sum_(l>=1) c_l1 Y_l1 in L^2, with c_l0 = 4 (-1)^(l+1) sqrt(pi) / (sqrt(2l+1) (4l(l+1)-3)) and c_l1 = -2 sqrt(l(l+1)) c_l0. Derivation: with w = sqrt(1+x), int P_l / w = (-1)^l 2 sqrt(2)/(2l+1) (generating function, limit t -> -1+ by domination); int P_l w = -2 times that over (2l-1)(2l+3) (two integrations by parts and the Legendre equation, all l >= 0); c_l1 follows from one more integration by parts. Checked in exact arithmetic for l = 0..40 and against quadrature for l = 0..30; one context-blind same-model review re-derived the steps."
+    truth_status: PROVED
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261126-c257-half-angle-legendre-coefficients/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- records, with a derivation, closed forms used earlier without a ledger entry."
+    convention: "McMurry (4.44)-(4.45): associated function without sign, Y_lm carries (-1)^m; unit sphere, dOmega = dx dphi."
+    does_not_imply:
+      - "anything about the transformation of these functions under rotations, invariant subspaces, or any space of field states"
+      - "pointwise convergence: L^2 only, and the second function is discontinuous at theta = pi"
+      - "that the limit and the vanishing of end terms for general l are machine-checked: they rest on the analytic derivation"
+      - "novelty: standard Legendre analysis"
+      - "independence beyond one same-model context-blind review; no human re-derivation"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

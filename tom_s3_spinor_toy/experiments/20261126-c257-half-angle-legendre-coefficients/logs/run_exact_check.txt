@@ -1,0 +1,14 @@
+PASS  derivative identity
+PASS  flux is (1-x^2) w'
+PASS  Legendre equation
+PASS  J_l = (-1)^l 2 sqrt2/(2l+1)
+PASS  -l(l+1) I = -3I/4 + J/2
+PASS  I_l = -2 J/((2l-1)(2l+3))
+PASS  norm Y_l0
+PASS  c_l0 closed form
+PASS  l = 0 values
+PASS  norm Y_l1
+PASS  Q_l = 2 l(l+1) I_l
+PASS  c_l1 closed form
+PASS  control: wrong sign rejected
+l = 0..40: ALL_PASS

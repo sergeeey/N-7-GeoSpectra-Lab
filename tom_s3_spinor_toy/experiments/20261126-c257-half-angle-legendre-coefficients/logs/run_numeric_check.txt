@@ -1,0 +1,17 @@
+derivative identity                max error 2.07e-09
+product identity                   max error 2.22e-16
+B_l                                max error 1.74e-12
+parts: -l(l+1)A = -3A/4 + B/2      max error 1.15e-12
+A_l                                max error 1.13e-12
+norm Y_l0                          max error 2.14e-14
+half angles                        max error 1.72e-13
+c_l0 via A                         max error 4.44e-16
+c_l0 closed form                   max error 4.62e-14
+generating integral                max error 3.91e-14
+derivative of P_l                  max error 7.21e-15
+Y_l1 formula                       max error 2.44e-14
+norm Y_l1                          max error 2.33e-14
+J = 2 l(l+1) A                     max error 1.05e-12
+c_l1 via J                         max error 3.33e-16
+c_l1 = -2 sqrt(l(l+1)) c_l0        max error 3.37e-13
+ALL_PASS
