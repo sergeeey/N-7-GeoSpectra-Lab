@@ -36,15 +36,44 @@ decided by existing results. Two papers outside the report are worth a pointer.
 | source | read | content | limits and relation |
 |---|---|---|---|
 | Baptista, arXiv:2610.12548 (October 2026), not in the report | abstract and searched passages | triality rotation of a metric connection on SU(3) gives three natural Dirac-type operators, not isospectral away from the bi-invariant metric; in one example the lowest quoted eigenvalues are -3/(2a), -3(1+mu)/(4a), -3 mu/(2a) | manifold of dimension 8, not S^3 x S^6; all indices zero (Remark 6.1), so no chiral count; the operators coincide at the symmetric point, consistent with C263 item R5. The author calls the use for generations a possibility. The C262 condition "three operators separated by an invariant" is met in the spectrum only, on another space |
-| Baptista, arXiv:2601.08902 | abstract, remark 6.1, part of the proof of lemma 6.4 | for the plain Dirac operator, gauge representations are self-conjugate unless dim K = 1 mod 4 | dim 9 is the exception, but in the proof the conjugation preserves the zero level and swaps the levels m and -m, so the massless level stays self-conjugate [INFERRED]. For the 14-dimensional variant (dim K = 10) the route without extra gauge fields gives no complex set |
+| Baptista, arXiv:2601.08902 | abstract, remark 6.1, part of the proof of lemma 6.4 | for the plain Dirac operator, gauge representations are self-conjugate unless dim K = 1 mod 4 | dim 9 falls in the exceptional case; what the conjugation still implies for the kernel is stated with its premises in statement S1 below. For the 14-dimensional variant (dim K = 10) the paper's result is that the route without extra gauge fields gives no complex set |
 
-**Scope correction to the row on 2601.08902 (added after a second report).** The statement about the massless
-level holds as a statement about representations only for an isometric action: for a non-isometric action
-the paper builds the zeroth block from the averaged metric (proposition 6.2), and it need not be the kernel
-of the Dirac operator. For the plain Dirac operator one can still say [INFERRED, elementary, not reviewed]:
-in dimension 9 the conjugation anticommutes with the Dirac operator and commutes with the Kosmann derivative
-along every vector field (proposition 4.2), so it preserves the kernel and commutes with the couplings
-compressed to it. Nothing here covers a twisted operator.
+### Statement S1: the conjugation preserves the kernel (exact scope)
+
+This replaces the shorter scope correction added after the second report (commit 25408e8). The first wording
+of the row above ("the massless level stays self-conjugate") was wider than this. Not a registered claim.
+
+**Premises.**
+
+- P1. K is a closed Riemannian spin manifold of dimension n with n = 1 mod 4.
+- P2. The spinor bundle is the complex spinor bundle of K, with no auxiliary bundle.
+- P3. D is the Dirac operator of the Levi-Civita connection, with no torsion, mass or potential term.
+- P4. j is the conjugation of arXiv:2601.08902, propositions 4.1 to 4.3, in Riemannian signature (s = n,
+  t = 0), where only the sign sigma = -1 occurs: j is antilinear and preserves the L2 product up to complex
+  conjugation, j j = +1 for n = 1 mod 8 and -1 for n = 5 mod 8, j D = -D j (equation 4.7), and j commutes with
+  the Kosmann-Lichnerowicz derivative along every vector field (equation 4.6). These passages were read in a
+  local text copy of the paper on 2026-11-28; they are quoted, not re-derived.
+
+**Consequences** [INFERRED from P4, elementary; not independently reviewed].
+
+- K1. j maps ker D to ker D.
+- K2. j commutes with the orthogonal projector Q onto ker D.
+- K3. j commutes with Q L_V Q for every vector field V on K.
+- K4. If a connected compact Lie group (or its cover acting on spinors) acts on K by isometries, then j
+  intertwines the representation on ker D with itself, so that representation is equivalent to its complex
+  conjugate: an irreducible type and its conjugate occur with equal multiplicity.
+
+**Not covered. None of these follows from S1, and none is asserted here either way.**
+
+- A twisted operator on spinors with values in a bundle E. A conjugation of the same operator needs an
+  antilinear structure on E compatible with its connection; without one, conjugation relates the operator for
+  E to the operator for the conjugate bundle.
+- Connections with torsion, including the S^3 torsion family of this project: not examined here.
+- Non-isometric actions as representations: the compressed operators of K3 need not represent a Lie algebra,
+  and the zeroth block of the paper (proposition 6.2, built from an averaged metric) need not be ker D.
+- Physical four-dimensional gauge representations: they need an identification of the four-dimensional gauge
+  fields, which this project does not have (gap G3), and the premises of a reduction (C252).
+- Reality or chirality conditions in thirteen Lorentzian dimensions, and non-zero mass levels.
 
 ## 4. Proposals, none applied
 
@@ -60,7 +89,7 @@ A follow-up report supplied the same day. Reading only; its proposed check was n
 
 | item | reading |
 |---|---|
-| in 2601.08902 the zeroth block is preserved by the conjugation, but equals the physical kernel only for an isometric action | correct, checked against proposition 6.2; used for the scope correction above |
+| in 2601.08902 the zeroth block is preserved by the conjugation, but equals the physical kernel only for an isometric action | correct, checked against proposition 6.2; used for the first correction, now statement S1 |
 | a 13-dimensional single complex Dirac field has no internal grading that fixes a 4D chirality; no Weyl or Majorana condition in 13D | restates C252 and its premise of no reality condition; the symplectic-Majorana variant, recorded as not computed (C137), is not addressed |
 | the standard way out is an even total dimension with a higher-dimensional Weyl condition | already tried: C254 (the minimal 14D Weyl model is anomalous), C255 and C256 (anomaly-free content exists, content and flux integers are inputs); reserve C253-B. The report does not mention that for pure metric Kaluza-Klein the same source excludes even internal dimensions by the isometry argument (2506.09126, introduction and proposition 1.1) |
 | proposed next step: test the reality type of the actual twist on S^6 and see where conjugation sends the kernel | nothing to decide in the recorded architecture: for the round S^3 the full product operator has an empty kernel (KT-8), and the kernel on the S^6 factor is one invariant mode (C1, C2; C262), a self-conjugate representation whatever the type of the bundle; where the S^3 torsion family gives zero modes (C38: dimensions (1,2) or (2,1) under SO(4)) they are a doublet of SU(2), also self-conjugate [INFERRED] |

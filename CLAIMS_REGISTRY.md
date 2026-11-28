@@ -4,18 +4,15 @@
 **Method:** Reproduction audit + Strong Inference + Hard Negatives + Hypothesis Arbiter  
 **Status:** **ALL_SUBSETS_VERIFIED — Zero L3 items remaining**
 
-> **Status update 2026-11-28 (audits C264 and C266).** Claims 2 to 17 are not supported at the level
-> recorded on 2026-06-30. Claims 2 to 9 and 12 to 17 are marked **U**; claim 10 is kept as a weaker negative
-> observation (L2); claim 11 has no script (L3). The status line above, the one at the end of this file, the
-> Hard Negatives and Phase 4B rows of the "Reproduction Log Summary" table and the section "Zero L3 Items"
-> predate the audits and do not hold. Original rows and reasons: [Status history](#status-history).
-> Evidence: [C264](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (claims 12 to 17), [C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (claims 2 to 11).
+> **Status update 2026-11-28 (audits C264 and C266, and re-assessments of claims 24 and 25).** Claims 2 to 17,
+> 24 and 25 are not supported at the level recorded on 2026-06-30. Claims 2 to 9, 12 to 17, 24 and 25 are
+> marked **U**; claim 10 is kept as a weaker negative observation (L2); claim 11 has no script (L3). The status
+> line above, the one at the end of this file, the Hard Negatives, Phase 4B, Phase 4C and Phase 4D rows of the
+> "Reproduction Log Summary" table and the section "Zero L3 Items" predate this correction and do not hold.
+> Original rows and reasons: [Status history](#status-history).
+> Evidence: [C264](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (claims 12 to 17; 15 to 17 by reading, without registered predictions), [C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (claims 2 to 11); claims 24 and 25: [Status history](#status-history).
 > "Unsupported" does not mean that these geometries cannot be told apart. Claims 1, 18 to 23 and 26 were
-> not audited; the current results file differs from the value shown for claim 18 (see Status history). For
-> claims 24 and 25 C264 records a shared solver call; their rows are unchanged. Claim 25 was not audited,
-> but its design has one sample per geometry, no pair of the same geometry and histograms with separate
-> bins, defects of the kind that leave claim 2 unsupported; C264 records that a later unpublished study keeps
-> its 3 of 3 verdict under a corrected distance, with the torus fingerprint spurious.
+> not audited; the current results file differs from the value shown for claim 18 (see Status history).
 
 ---
 
@@ -48,7 +45,7 @@
 | # | Claim | Value | Level | Script | Status |
 |---|-------|-------|-------|--------|--------|
 | 1 | Phase 3: 4 geometries distinct | GEOMETRY_DISTINCT | **L1** | `geometry_fingerprint_core.py` | REPRODUCED |
-| 2 | Spectral density | **99.2%** | **U** | `phase4a_ensemble_full.py` | NUMBER RECOMPUTED (130 of 131; the 2026-06-30 record has 131 of 132); READING UNSUPPORTED (C266, 2026-11-28) |
+| 2 | Spectral density | **99.2%** | **U** | `phase4a_ensemble_full.py` | NUMBER RECOMPUTED (130 of 131; `PHASE4_REPRODUCTION_AUDIT.md`, 2026-06-29, has 131 of 132); READING UNSUPPORTED (C266, 2026-11-28) |
 | 3 | Ensemble overall | **76.5%** | **U** | `phase4a_ensemble_full.py` | RECOMPUTED WITHIN 1 POINT (75.6%); READING UNSUPPORTED (C266, 2026-11-28) |
 | 4 | Validation | **6/7 + 1 NOTE** | **U** | `phase4a_validation_minimal.py` | NOT MEASURED BY THE TEST (C266, 2026-11-28) |
 | 5 | ML OOD W≤10 | **98-100%** | **U** | `phase4a_ml_classifier_ood.py` | NOT MEASURED BY THE TEST; recomputed 98.3 / 91.7 / 88.9% at W = 1, 5, 10 (C266, 2026-11-28) |
@@ -70,8 +67,8 @@
 | 21 | H3 orbifold killed | **χ=0** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
 | 22 | H4 NCG killed | **KO-dim=1** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
 | 23 | Physics: S³×S⁶ → SM | — | **L4** | — | **KILLED** (H0 wins)¹ |
-| **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **L1** | **`phase4c_t4_baseline.py`** | **VERIFIED** |
-| **25** | **Phase 4D cross-geometry** | **3/3 DISTINCT** | **L1** | **`phase4d_cross_geometry.py`** | **VERIFIED** |
+| **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **U** | **`phase4c_t4_baseline.py`** | NOT MEASURED BY THE TEST; VERDICT NOT RECOMPUTED HERE; NAMED RESULT FILE IN NO COMMIT (2026-11-28) |
+| **25** | **Phase 4D cross-geometry** | **3/3 DISTINCT** | **U** | **`phase4d_cross_geometry.py`** | NOT MEASURED BY THE TEST; VERDICT NOT RECOMPUTED HERE; NAMED RESULT FILE IN NO COMMIT (2026-11-28) |
 | 26 | Tom theory implications | — | **L4** | — | SPECULATIVE |
 
 ---
@@ -164,9 +161,75 @@ Evidence: [tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md](tom_s3
 
 ---
 
+### 2026-11-28 — claim 25 (re-assessment after C266; reading of the script, no new run)
+
+Row as it stood from 2026-06-30:
+
+| # | Claim | Value | Level | Script | Status |
+|---|-------|-------|-------|--------|--------|
+| **25** | **Phase 4D cross-geometry** | **3/3 DISTINCT** | **L1** | **`phase4d_cross_geometry.py`** | **VERIFIED** |
+
+L1 means "confirmed, reproduced, multiple checks". No independent ground for that level was found.
+"Unsupported" is weaker than "false": nothing here shows that these geometries can or cannot be told apart.
+
+- The script builds one operator for each of three geometries and compares only different geometries. It
+  has no pair of two samples of one geometry, so nothing shows that its rule can answer "similar" when the
+  geometry is the same.
+- Each spectrum is binned on its own bin edges, as a density, and half the sum of absolute differences of
+  the two lists is compared with 0.3. This is not a distance between two distributions: it does not change
+  when a whole spectrum is shifted, it changes with the width of each spectrum, and it is not bounded by 1.
+- The result file named for the claim, `experiments/20260629-phase4d/phase4d_results.json`, is in no commit
+  of this repository. `experiments/verify_artifacts.py` expects the keys `results` and `pairs_tested` in it,
+  while the script writes `pairs` and `total` (found, not changed).
+
+Context from a local study of 2026-10-15, which is not published and cannot be checked from here. It took 16
+pairs of two samples of one curved geometry (8 for each, every group of 8 against one reference sample). The
+rule above called all 16 "distinct". A distance on common bins kept the 3 of 3 verdict; its values for 9
+resamples of the two curved geometries all lay above its values for the 16 pairs (area under the ROC curve
+1.00), yet it called 5 of the 16 distinct at the same threshold. The torus fingerprint was found spurious.
+The study treats these runs as exploratory. They do not restore the claim and do not show that it is false.
+
+---
+
+### 2026-11-28 — claim 24 (re-assessment after claim 25; reading of the script, no new run)
+
+Row as it stood from 2026-06-30:
+
+| # | Claim | Value | Level | Script | Status |
+|---|-------|-------|-------|--------|--------|
+| **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **L1** | **`phase4c_t4_baseline.py`** | **VERIFIED** |
+
+No independent ground for level L1 was found. "Unsupported" is weaker than "false": the eigenvalues of these
+lattices do change with N (in one dimension they are 2 - 2 cos(2 pi k / N)). What is not supported is that
+this test measures how a spectral fingerprint depends on the lattice size.
+
+- The script requests the 15 eigenvalues nearest zero of the torus lattice at N = 4, 5, 6 and 8
+  (`eigsh(which="SM")`), keeps the positive ones, bins each set on its own edges as a density and compares half
+  the sum of absolute differences with 0.5. The statistic does not change when a whole spectrum is shifted and
+  changes with its width, which here changes with N. The verdict cannot separate a change of scale from a
+  change of shape.
+- With the exact lowest eigenvalues (derived from the lattice formula and checked by arithmetic; the script was
+  not run): for each of the four N the 14 positive values are eight copies of a = 2 - 2 cos(2 pi / N) and six
+  copies of 2a. The four
+  spectra then differ only by the factor a, the statistic equals |5/a1 - 5/a2| / 2, between 0.56 and 3.02 over
+  the six pairs, and the verdict "N-dependent" would come from the scale alone.
+- The script's description speaks of comparison with the exact continuous spectrum, and section 3.4 of the
+  preprint of convergence toward it. The script computes only the four lattices; it computes no continuous
+  spectrum.
+- The result file named for the claim, `experiments/20260629-phase4c/phase4c_results.json`, is in no commit of
+  this repository.
+
+Context from the same unpublished study of 2026-10-15, which cannot be checked from here. In its run the same
+solver call did not return the 15 lowest eigenvalues at N = 4 and N = 8: the largest values returned were 8
+and 1.76, where the lowest 15 end at 4 and 1.17. Its comparisons of the four lattices use the returned values,
+so they are not quoted here as properties of the lattices. These runs do not restore the claim and do not show
+that it is false.
+
+---
+
 ## Zero L3 Items
 
-> 2026-11-28: no longer true. Claim 11 is L3 (audit C266, see Status history).
+> 2026-11-28: no longer true. Claim 11 is L3 (audit C266) and claims 24 and 25 are U (see Status history).
 
 All previously pending items now verified:
 - ~~Phase 4C~~ → ✅ **L1** (#24) — Finite-lattice baseline N-DEPENDENT (honest)

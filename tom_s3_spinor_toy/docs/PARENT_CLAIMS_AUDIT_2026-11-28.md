@@ -7,9 +7,11 @@
 > changed", the words "nothing applied" and "needs the owner's approval" in section 6 and the limit on claims
 > 2 to 11 in section 7 describe the state at the time of the audit. Not every action proposed in sections 5
 > and 6 was taken: the preprint was neither withdrawn nor rewritten, and
-> `experiments/verify_artifacts.py` and the registry rows of claims 24 and 25 are unchanged. Pointers in the
+> `experiments/verify_artifacts.py` is unchanged. The registry rows of claims 24 and 25 were changed to U
+> later the same day (registry, status history), on grounds read from their scripts; the table of section 5
+> shows the state at the time of the audit. Pointers in the
 > subproject's `CLAIM_LEDGER.yaml`, `CURRENT_STATE_ROUND111.md` and results digest are not part of the public
-> correction. Step 6 (sharing outside the repository) was carried out afterwards; its record is not part of
+> correction, and the whole-repository report named in section 5 is not on `main`. Step 6 (sharing outside the repository) was carried out afterwards; its record is not part of
 > this change. The 2026-10-15 study cited here is a local study that is not published in this repository.
 > Line numbers in section 5 refer to the files before the correction (for the ledger and state files: to the
 > working branch).
@@ -32,7 +34,7 @@ files; the test that produced them cannot tell whether two spectra come from the
 | 14: curved pair erased, 0% | CONFIRMED-AS-NUMBER-ONLY (W = 25, 30); reading unsupported |
 | paper, method description | NEEDS CORRECTION: wrong on which eigenvalues are used (all scripts) and on the sample sizes behind the phase table |
 | paper, results table | NEEDS CORRECTION: one row omitted, two regime labels wrong |
-| paper, three regimes | CONTRADICTED |
+| paper, three regimes | CONTRADICTED as a set of three: the middle regime is contradicted, the other two are unsupported |
 | registry 15, 16 and paper: same-geometry 100%, false positives 0% | quoted values are not in the current committed file; the test cannot measure them |
 | registry 17: curved pair degrades | NOT REPRODUCIBLE: the same test code has produced both outcomes |
 
@@ -80,7 +82,7 @@ the dimension estimate).
 ## 2. New controls
 
 `audit_phase4b.py` takes the functions from the committed script without running its main block; the
-committed result file is unchanged (same SHA-1 before and after). Ten seeds per control cell.
+committed result file is unchanged (same SHA-1 before and after; the hashes are not recorded in the logs). Ten seeds per control cell.
 
 | id | prediction | observed | held |
 |---|---|---|---|
@@ -139,8 +141,8 @@ S^3 x S^1 from S^2 x S^2 without noise by a different design. That result does n
 | `experiments/verify_artifacts.py` | checks structure only; passes with any labels | state its scope or extend |
 | `experiments/20260708-phase4e/PHASE4E_MVP_REPORT.md` and `phase4e_*` | reuse the three-phase pipeline | not audited |
 | scripts of claims 2 to 11 (`phase4a_*`) | same solver call, distance and seeding pattern | share the defect pattern; not audited |
-| claim 25 (`phase4d`) | same solver call; the study reports the 3 of 3 verdict survives a corrected distance, torus fingerprint spurious | restate |
-| claim 24 (`phase4c`) | same operator; the study reports the verdict unchanged | note |
+| claim 25 (`phase4d`) | same solver call; the study reports the 3 of 3 verdict survives a corrected distance, torus fingerprint spurious | restate (done later: marked U, see the note at the top) |
+| claim 24 (`phase4c`) | same operator; the study reports the verdict unchanged | note (later marked U, see the note at the top) |
 | `reports/RESEARCH_AUDIT_WHOLE_REPO_2026-08-30.md` (line 117), `reports/PROJECT_CLAIM_LEDGER_360_ROUND1.md` (lines 5, 86) | record the track as closed | pointer to this audit |
 | this subproject: `CLAIM_LEDGER.yaml` (note near line 4982: the track has "closed, non-controversial verdicts"), `CURRENT_STATE_ROUND111.md` (line 24), `docs/RESULTS_DIGEST_2026-11-17.md` (line 37) | repeat the closed status | pointer to this audit |
 | mathematical core document, archive catalogue, pearl registry row (this subproject) | mention it | pointer only |

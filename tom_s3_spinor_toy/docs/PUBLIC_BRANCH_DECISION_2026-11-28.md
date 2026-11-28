@@ -45,11 +45,11 @@ not on the remote (`git ls-remote --tags`).
 
 Suggested notice (file `NOTICE_RECOVERABILITY_2026-11-28.md` at the root of the branch):
 
-> The recoverability results on this branch (registry claims 2 to 17 and the preprint "When geometry becomes
-> unrecoverable") were audited: claims 2 to 9 and 12 to 17 are not supported by the tests that produced them,
-> claim 10 remains as a weaker negative observation and claim 11 has no script. "Unsupported" does not mean
-> that these geometries cannot be told apart. See `CLAIMS_REGISTRY.md` and its status history on the `main`
-> branch.
+> The recoverability results on this branch (registry claims 2 to 17, 24 and 25, and the preprint "When geometry
+> becomes unrecoverable") were re-examined: claims 2 to 9, 12 to 17, 24 and 25 are not supported by the tests that
+> produced them, claim 10 remains as a weaker negative observation and claim 11 has no script. "Unsupported"
+> does not mean that these geometries cannot be told apart. See `CLAIMS_REGISTRY.md` and its status history
+> on the `main` branch.
 
 The notice must be pushed only after the correction is on `main`; until then it would point to an uncorrected
 registry.
@@ -61,6 +61,8 @@ registry.
 | `experiments/verify_artifacts.py` | prints that all subsets are verified (it checks structure only) | a code change, not part of the audit record |
 | `tom_s3_spinor_toy/CLAIM_LEDGER.yaml` | a note that the track has closed verdicts | copying the local ledger would publish every later row |
 | `tom_s3_spinor_toy/CURRENT_STATE_ROUND111.md` | repeats the closed status | the local version differs by much more than the note |
+| `tom_s3_spinor_toy/pearl_registry/INDEX.md` (a row on information erasure at W >= 15) | builds on the readings of claims 13 and 14, with no pointer to the audit | not part of the audit record; found by the review of 2026-11-28 |
+| `docs/ROADMAP.md` | names a cross-geometry transfer protocol "established (Phase 4D)" as a precondition | a planning text; the same review's question |
 
 A one-line note edited against `main`'s own version of each is a separate small decision. History, existing
 clones and releases are not changed by any option.

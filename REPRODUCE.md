@@ -6,12 +6,18 @@
 > not repeatable; the current hard-negative file reports 2 of 4 tests passed, not 3 of 4. The three
 > regimes of the phase diagram are not supported, and no committed cell is `degraded`. Claims 2 to 11 were
 > checked separately ([C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9 do not support their readings; the exact value
-> of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. None
-> of this shows that the geometries cannot be told apart.
+> of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. Claim 24
+> (phase 4C, "N-DEPENDENT") and claim 25 (phase 4D, "3/3 DISTINCT") are not supported either
+> ([registry](CLAIMS_REGISTRY.md), status history): their statistic changes with the width of each spectrum,
+> the script of claim 25 compares no two samples of one geometry, and the result files named for both are in
+> no commit. None of this shows that the geometries cannot be told apart.
 >
 > Also superseded below: "Deterministic (JSON identical)" (the solver is not repeatable); "35 cells" (the
-> current phase 4B file has 36); "ALL_SUBSETS_VERIFIED" (`verify_artifacts.py` checks file structure only);
-> "26 claims, 0 L3" and "L3 claims: 0" (claim 11 is L3); "Verified subsets: 7".
+> current phase 4B file has 36); "26 claims, 0 L3" and "L3 claims: 0" (claim 11 is L3); "JSON artifacts: 6"
+> (two of the six are in no commit); "Verified subsets: 7"; and "Expected: `ALL_SUBSETS_VERIFIED`". The
+> committed files cannot produce that output: run on 2026-11-28, `verify_artifacts.py` reports the phase 4C
+> and 4D result files as missing and ends with `SOME ARTIFACTS MISSING OR INVALID`. It also expects keys that
+> the phase 4D script does not write, and it checks file structure only.
 
 
 **Status:** `PUBLICATION_FREEZE / REPRODUCIBILITY_LOCK_PENDING`  

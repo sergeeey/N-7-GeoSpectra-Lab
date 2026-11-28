@@ -6,12 +6,16 @@
 > not repeatable; the current hard-negative file reports 2 of 4 tests passed, not 3 of 4. The three
 > regimes of the phase diagram are not supported, and no committed cell is `degraded`. Claims 2 to 11 were
 > checked separately ([C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9 do not support their readings; the exact value
-> of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. None
-> of this shows that the geometries cannot be told apart.
+> of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. Claim 24
+> (phase 4C, "N-DEPENDENT") and claim 25 (phase 4D, "3/3 DISTINCT") are not supported either
+> ([registry](CLAIMS_REGISTRY.md), status history): their statistic changes with the width of each spectrum,
+> the script of claim 25 compares no two samples of one geometry, and the result files named for both are in
+> no commit. None of this shows that the geometries cannot be told apart.
 >
 > Also superseded below: "REPRODUCED" for the phase 4A rows (claims 2 to 9 are unsupported, claims 7 and 9
-> are not reproducible, the result files of claims 2, 3, 5 and 6 are in no commit, claim 11 has no script)
-> and "VERIFIED-SYNTHETIC" for claims 15 to 17.
+> are not reproducible, the result files of claims 2, 3, 5 and 6 are in no commit, claim 11 has no script),
+> "VERIFIED-SYNTHETIC" for claims 15 to 18 (for claim 18 the current file reports an ablation drop of 0.042
+> and a failed test, not 0%) and "VERIFIED" for claims 24 and 25.
 
 
 **Version:** v0.4a-paper-complete  

@@ -9,7 +9,7 @@ Question: can the wrong public statements be updated without pushing the accumul
 |---|---|
 | the default branch is `main`, at `40ae3f4` | `git ls-remote --symref origin HEAD` |
 | the ten corrected files that exist on `main` are identical there to their versions before the correction, so copying the corrected versions adds only the correction | blob comparison with `ef5cfee` |
-| a one-commit change of 29 files (10 modified, 19 added; 2953 lines added, 15 removed, in the version of step 3) on top of `main` can be assembled | built as a commit object without a branch, from a temporary index |
+| a one-commit change of 29 files (10 modified, 19 added) on top of `main` can be assembled; line counts and the tree of the current version are in `PUBLICATION_SET_2026-11-28.md` | built as a commit object without a branch, from a temporary index |
 | privacy scan of that change: 0 findings, 0 warnings | `pre_push_privacy_guard.py --check --range origin/main..<commit>` |
 | privacy scan of the 19 commits unpushed at that time (198 files; more since), for comparison: 0 findings, 1 warning, a false positive (a `@` operator in Python code read as an e-mail address) | `pre_push_privacy_guard.py --check` |
 | the only workflow on `main` (identity audit of the coupling symbol) passes on the changed tree, 5 of 5, as it does on `main` itself | both trees exported and the test run locally (Windows, not the CI runner) |
@@ -39,9 +39,9 @@ the repository check, C265, C267 and everything else in the unpushed commits.
 `reports/RESEARCH_AUDIT_WHOLE_REPO_2026-08-30.md` is not on `main`; including it would publish a whole new
 report, so it stays out.
 
-No Markdown link added by the change is broken. Four paths quoted as text are absent from `main`: two
-result files that exist in no commit (the audit says so), the whole-repository report above and
-`docs/RESULTS_DIGEST_2026-11-17.md` of the subproject.
+No Markdown link added by the change is broken. Six paths quoted as text are absent from `main`: four
+result files that exist in no commit (the audit and the registry say so), the whole-repository report above
+and `docs/RESULTS_DIGEST_2026-11-17.md` of the subproject.
 
 ## 2. Steps
 
@@ -63,20 +63,21 @@ git rev-parse origin/main
 git worktree add -b fix/recoverability-claims-correction E:/tmp/geospectra_claim_correction origin/main
 ```
 
-3. Copy the files from the source commit. Some of the 29 files were edited after `af684ea` (dated notes and
-   the findings of the pre-publication review). `docs/PUBLICATION_SET_2026-11-28.md` lists the exact
-   blob of every file and marks the edited ones. The edits are in the commit that added that file: take its
-   hash with the first command, put it in place of `SOURCE` in the second and compare the blobs with the list.
+3. Copy the files from the source commit. Some of the 29 files were edited after `af684ea` (dated notes, the
+   findings of the reviews and claims 24 and 25). `docs/PUBLICATION_SET_2026-11-28.md` lists the exact blob of every
+   file and marks the edited ones. The source is the latest commit that touched that list: take its hash with
+   the first command, put it in place of `SOURCE` in the second and compare the blobs with the list. **If the
+   blobs differ, stop:** the edits are then not committed yet.
 
 ```powershell
-git log --diff-filter=A --format=%H -1 -- tom_s3_spinor_toy/docs/PUBLICATION_SET_2026-11-28.md
+git log --format=%H -1 -- tom_s3_spinor_toy/docs/PUBLICATION_SET_2026-11-28.md
 ```
 
 ```powershell
 git -C E:/tmp/geospectra_claim_correction checkout SOURCE -- CLAIMS_REGISTRY.md PHASE4_GEOMETRY_RECOVERABILITY_SYNTHESIS.md PHASE4_REPRODUCTION_AUDIT.md REPRODUCE.md REPRODUCIBILITY_MANIFEST.md SPECTRAL_RECOVERABILITY_DISCOVERY_CANDIDATE.md experiments/20260708-phase4e/PHASE4E_MVP_REPORT.md experiments/README.md paper/WHEN_GEOMETRY_BECOMES_UNRECOVERABLE.md reports/PROJECT_CLAIM_LEDGER_360_ROUND1.md tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md tom_s3_spinor_toy/experiments/20261128-c264-parent-claims-audit tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit
 ```
 
-4. Commit. Message: `docs: mark parent recoverability claims 2-17 as unsupported or weakened (C264, C266)`.
+4. Commit. Message: `docs: mark parent recoverability claims 2-17, 24 and 25 as unsupported or weakened (C264, C266)`.
 
 5. Scan again; push only if there is no blocking finding.
 

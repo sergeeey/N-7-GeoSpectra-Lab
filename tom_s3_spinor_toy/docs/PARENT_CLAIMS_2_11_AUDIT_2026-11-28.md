@@ -82,7 +82,7 @@ being scored contains no pair of distinct samples with the label "same".
 `audit_phase4a.py` extracts functions and constants from the committed scripts without running their
 top-level code, and adds one comparison the committed designs lack: a second sample of the same manifold
 (sample seed shifted by 1000) with its own noise (noise seed shifted by 1000). The SHA-1 of two committed
-result files was recorded before the run (`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/logs/sha1_before.txt`); the committed files still match it. One process, two threads, 677 s. Output:
+result files was recorded before the run (`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/logs/sha1_before.txt`). The recorded values are those of the Windows working copies, which have CRLF line endings; the committed files have LF endings, so their SHA-1 differs, while the content matches the recorded values once line endings are converted. One process, two threads, 677 s. Output:
 `results_audit_phase4a.json`.
 
 Pair counts are below the nominal ones because the committed fingerprint function returns nothing when the
