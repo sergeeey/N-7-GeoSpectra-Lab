@@ -4631,6 +4631,31 @@ claims:
       - "novelty: standard Legendre analysis"
       - "independence beyond one same-model context-blind review; no human re-derivation"
 
+  - id: C258_ROUND_SPHERE_FACTOR_WEAK_STABILITY_EXCLUDES_FLUX_ONLY_FOR_METRIC_BUILT_QUADRATIC_GAUGE_ENERGY
+    statement: "Review verdict WEAKENED. Scope: M x S^n (M closed, S^n round, n >= 5, static, product), gauge energy quadratic in F with coefficient tensors built from the sphere metric and volume form only, no other field coupled to F at second order, no gravity fluctuations. Summing the second variation along i_V F over the n+1 conformal gradient fields V gives -2(n-2) int c_MS|F_MS|^2 - 4(n-4) int c_SS|F_SS|^2, so every weakly stable critical point has F_MS = F_SS = 0 and the Dirac index on S3 x S1 x S6 vanishes for such backgrounds. No statement about bosonic actions outside this class. Not a selection principle on its own: adding the nearly-Kahler coupling -*(omega ^ tr F^F) on S6, which weak stability does not forbid (covariantly it needs a background 3-form flux, not constructed), makes the canonical instanton (c3 = 2, cited) a global minimum (shown on the S6 factor only; no product completion constructed). Sphere instability itself is Bourguignon-Lawson-Simons (1979)."
+    truth_status: CONDITIONAL
+    test_outcome: PASS
+    execution_status: READY
+    evidence_status: INTERNALLY_CERTIFIED
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c258-sphere-factor-gauge-stability/decision.md"
+    depends_on: [C255_14D_LOCAL_ANOMALY_CANCELLATION_COMPATIBLE_WITH_NONZERO_CHIRAL_INDEX_ONE_ARCHITECTURE]
+    supersedes: "no prior claim -- first second-variation statement on the S6 gauge background (PARENT_ACTION_GATE F7 was 'not checked at all'); C255 is unchanged."
+    caveat:
+      - "not pre-registered: both derivations were worked out before claim.md; the 'metric-built coefficients' restriction was added knowing the omega coupling evades it"
+      - "product version argued twice by the same author; independent numeric check (context-blind skeptic, rerun) covers the SS weight on the Levi-Civita connection only"
+      - "sphere theorem verified from the abstract of the 1979 note only; the 1981 full proof not opened"
+      - "omega coupling shown stabilising only at coefficient ratio 1; large quartic terms can also reverse the sign for n < 8"
+      - "gravity-coupled, warped, squashed, orbifold cases not examined"
+      - "review: one same-model context-blind skeptic pass, verdict WEAKENED; wording changes not re-reviewed; no human review, no literature search for the product statement"
+    does_not_imply:
+      - "any selection of fields, group, flux integers or a number of generations"
+      - "exclusion of C255 or candidate B as such: only of their completion by this gauge sector"
+      - "anything about chirality produced by geometric or torsion couplings that are not an independent gauge field"
+      - "any restriction on bosonic actions outside the stated scope: no exclusion for G-structure couplings, higher powers of F, further fields, gravity fluctuations or other internal metrics"
+      - "any novelty"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

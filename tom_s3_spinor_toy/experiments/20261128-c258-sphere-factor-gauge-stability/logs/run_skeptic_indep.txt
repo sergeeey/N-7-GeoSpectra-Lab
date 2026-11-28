@@ -1,0 +1,11 @@
+n=3: pointwise sum_a Hess / |F|^2 vs -4(n-4)=4: max dev 4.00e-15
+n=4: pointwise sum_a Hess / |F|^2 vs -4(n-4)=0: max dev 2.66e-15
+n=5: pointwise sum_a Hess / |F|^2 vs -4(n-4)=-4: max dev 4.44e-15
+n=6: pointwise sum_a Hess / |F|^2 vs -4(n-4)=-8: max dev 5.33e-15
+n=7: pointwise sum_a Hess / |F|^2 vs -4(n-4)=-12: max dev 8.88e-15
+n=7 spectrum of *(phi^a^b): {2: 7, -1: 14}
+min eig of 1+op/c for c giving kernel: -1.5442009649442817e-15 -1.0000000000000002
+n=5: quadratic SS -4, quartic SS 24
+n=6: quadratic SS -8, quartic SS 16
+n=7: quadratic SS -12, quartic SS 8
+n=9: quadratic SS -20, quartic SS -8

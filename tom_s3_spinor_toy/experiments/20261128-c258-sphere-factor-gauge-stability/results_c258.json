@@ -1,0 +1,26 @@
+{
+ "T1_identity": {
+  "ok": true,
+  "detail": "sum = k*(k - n)"
+ },
+ "T1_signs": {
+  "ok": true,
+  "detail": "{\"n=3\": {\"MM\": 0, \"MS\": -2, \"SS\": 4}, \"n=4\": {\"MM\": 0, \"MS\": -4, \"SS\": 0}, \"n=5\": {\"MM\": 0, \"MS\": -6, \"SS\": -4}, \"n=6\": {\"MM\": 0, \"MS\": -8, \"SS\": -8}, \"n=7\": {\"MM\": 0, \"MS\": -10, \"SS\": -12}}"
+ },
+ "T2_conformal_factor": {
+  "ok": true,
+  "detail": "err h^-2 2.87e-10, h^-1 1.68e+00"
+ },
+ "T3_finite_deformation": {
+  "ok": true,
+  "detail": "n=6 {0.25: 0.9650180822011136, 0.5: 0.8683289524369554, 1.0: 0.5793026445481911, 2.0: 0.1434748801057184}; n=3 {0.25: 1.0314130998795734, 0.5: 1.1276259652063816, 1.0: 1.5430806348152437, 2.0: 3.762195691083631}; curvature -1.142857 (identity: -8/7)"
+ },
+ "T4_added_term": {
+  "ok": true,
+  "detail": "spectrum {-1: 8, 1: 6, 2: 1}; min(1+op) -7.52e-16; control min(1-op) -1.00"
+ },
+ "T5_instanton_equations": {
+  "ok": true,
+  "detail": "su(3) test 2.2e-16; Omega^beta on kernel 2.2e-16; generic 0.76"
+ }
+}
