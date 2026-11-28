@@ -4785,6 +4785,25 @@ claims:
       - "that these geometries cannot be told apart under noise"
       - "anything about the separate 2026-10-15 study beyond agreement on the listed defects"
 
+  - id: C265_R9_STATUS_UNDETERMINED_PROTOCOL_NOT_PASSED_WEAKENED
+    statement: "Pre-assessment of the noisy-graph-spectrum study (reading and design, nothing computed): it does not depend on the rejected phase diagram; no theorem found predicts the discrimination threshold; the threshold exponent is also explained by growth of the clean margin; whether R9 is an application of known perturbation theory is undetermined."
+    truth_status: OPEN
+    test_outcome: NOT_RUN
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: OPEN
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c265-r9-preassessment/decision.md"
+    depends_on: []
+    supersedes: "no prior claim."
+    caveat:
+      - "review verdict WEAKENED on the assessment and FALSIFIED on the first experiment design; the rewritten design was not re-reviewed at the time of this entry"
+      - "bounded literature search: one theorem paper read in part, two abstracts"
+      - "derivations in the document are hypotheses"
+    does_not_imply:
+      - "any novelty"
+      - "that no theorem in the literature predicts the threshold"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY
