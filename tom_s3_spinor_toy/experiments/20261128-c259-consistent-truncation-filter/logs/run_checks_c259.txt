@@ -1,0 +1,9 @@
+PASS T1 so(7) on S^6: max |lambda_min/lambda_max| = 4.4e-16, min traceless part = 0.219, min spread = 0.942
+PASS T2 two commuting su(2): closure 0.0e+00, [+,-] 0.0e+00
+PASS T3 one factor constant: max traceless part = 9.1e-17
+PASS T4 both factors not constant: min traceless part of (+,-) pair = 0.500, min spread of A+ + A- = 0.6378
+PASS T5 positive control: max spread for A in one factor = 1.5e-15
+PASS T6 negative control: min traceless part for generic so(4) = 1.14e-01
+PASS T7 diagonal generators: min spread with B != 0 = 0.780, max with B = 0 = 1.5e-15
+PASS T8 mass ratios: m^2/H^2 = 12 on S^3 and 42/5 on S^6
+8/8 PASS

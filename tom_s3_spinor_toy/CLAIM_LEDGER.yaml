@@ -4656,6 +4656,29 @@ claims:
       - "any restriction on bosonic actions outside the stated scope: no exclusion for G-structure couplings, higher powers of F, further fields, gravity fluctuations or other internal metrics"
       - "any novelty"
 
+  - id: C259_CONSISTENT_REDUCTION_RESTRICTS_TRUNCATIONS_NOT_ARCHITECTURES_CONTROL_MODEL
+    statement: "Hypothesis as worded (the demand of a consistent dynamical reduction can limit admissible field content independently of a target fermion spectrum): REJECTED as a selection principle. Recorded finding, control model 13D Einstein-Hilbert plus Lambda on M4 x S3 x S6 (not adopted), Dirac field zero, 4D metric block independent of y and of field strengths, gauge fields from vacuum isometries: consistency requires g(K_I, K_J) constant, so the projection onto so(7) vanishes and at most one su(2) on S3 is retained. This restricts truncations only: a singlet truncation always exists, exactness is not demanded by the action, and the sourced modes can be integrated out in amplitude and energy (m^2/H^2 = 12 and 42/5)."
+    truth_status: REFUTED
+    test_outcome: FAIL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c259-consistent-truncation-filter/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first consistency-of-reduction test in this project; C134 and C137 are cited for the fermion route and unchanged."
+    caveat:
+      - "not pre-registered; a post-hoc exactness assumption was considered after review and rejected"
+      - "linear algebra and mass ratios machine-checked; the field-equation step is a hand argument"
+      - "Duff-Pope and Duff-Nilsson-Pope used from abstracts only; Cvetic-Lu-Pope and Hohm-Samtleben read in part"
+      - "whether added fields lift the restriction is not shown for the control model with constant Lambda"
+      - "review: context-blind same-model skeptic pass (WEAKENED against the previous version), findings applied, final edits not re-reviewed"
+    does_not_imply:
+      - "inconsistency of S3 x S6 or of any Kaluza-Klein architecture"
+      - "any restriction on the 4D gauge group of an effective theory"
+      - "anything for non-isometry gauge fields, form fields, dilatons, condensates in the massive tower or warped vacua"
+      - "any novelty (known since 1984-2000)"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

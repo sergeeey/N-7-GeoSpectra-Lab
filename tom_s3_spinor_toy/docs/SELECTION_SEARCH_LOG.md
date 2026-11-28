@@ -26,6 +26,7 @@ A first screen asks only whether the candidate fixes a currently free input; it 
 | id | candidate | excludes a previously admissible variant? | status |
 |---|---|---|---|
 | C258 | weak stability of the gauge background on a round S^n factor, n >= 5 | yes, conditionally: gauge flux on round S^6 as a stable solution of a two-derivative, metric-only gauge energy with no further coupled fields and no gravity fluctuations; nothing outside that class | WEAKENED; not a selection principle on its own (removed by a G-structure coupling); parked |
+| C259 | consistency of a dimensional reduction (control model: 13D Einstein-Hilbert plus Lambda, not adopted) | no architecture; only exact unwarped truncations (isometry gauge fields: at most one su(2)) | rejected: not implied by the action; forcing content needs the fields to be named |
 
 ## What C258 shows about the search
 
