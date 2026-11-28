@@ -1,5 +1,12 @@
 # Project 360° Scientific Red Team — Round 1: Claim Ledger
 
+> **Note, 2026-11-28.** Written before audit C264, which found registry claims 12 to 17 of the
+> recoverability track unsupported ([report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)). Any "closed" or "inert" status given to that
+> track here is superseded for those claims.
+> Audit C266 ([report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)) found claims 2 to 9 unsupported, kept
+> claim 10 as a weaker negative observation (L2) and marked claim 11 as having no script (L3).
+
+
 **Date:** 2026-07-15
 **Scope:** Track B (`tom_s3_spinor_toy/`) primary; Track A (`cc_toy_lab/`) and the
 third track (`paper/WHEN_GEOMETRY_BECOMES_UNRECOVERABLE.md`) light cross-check only.

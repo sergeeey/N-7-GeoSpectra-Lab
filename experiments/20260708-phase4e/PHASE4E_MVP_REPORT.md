@@ -1,5 +1,10 @@
 # Phase 4E MVP Report: Minkowski/Kronecker Spectral Stress Test
 
+> **Note, 2026-11-28.** Not audited. This report uses the labels recoverable / degraded / erased; the
+> parent phase 4B diagram that used the same labels was found unsupported (audit C264,
+> [report](../../tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)). The thresholds here differ and were not checked.
+
+
 **Date:** 2026-07-08
 **Status:** MVP COMPLETE — proof of concept validated
 **Evidence:** [ANALYTIC-SPECTRUM] [REPRODUCED] [DETERMINISTIC] [PARTIAL]

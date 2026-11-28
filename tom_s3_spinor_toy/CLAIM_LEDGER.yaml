@@ -4800,9 +4800,46 @@ claims:
       - "review verdict WEAKENED on the assessment and FALSIFIED on the first experiment design; the rewritten design was not re-reviewed at the time of this entry"
       - "bounded literature search: one theorem paper read in part, two abstracts"
       - "derivations in the document are hypotheses"
+      - "correction 2026-11-28: the first version omitted that the 60-mode mixing model passed at N = 1156 and 2304 (-2.6 and +5.7 percent) and that a two-point power law did as well; the open question is narrower than stated"
     does_not_imply:
       - "any novelty"
       - "that no theorem in the literature predicts the threshold"
+
+  - id: C266_PARENT_RECOVERABILITY_CLAIMS_2_9_TESTS_DO_NOT_SUPPORT_READINGS_WEAKENED
+    statement: "COMPLETED CHECK of parent registry claims 2 to 11: claims 2 and 3 recompute as numbers (130 of 131 and 99 of 131) but no committed design has a pair of independent samples labelled same, and the density rule calls independent samples of one curved geometry distinct in 86 of 86 counted cases; claims 4 to 6 are not measured by the tests used; 7 and 9 differ between the first and the current results file with the same settings; the 1.000 of claim 8 comes from a test run at zero noise, contradicting the preprint's wording; 10 reads near chance with a different exact value; 11 has no script or artefact."
+    truth_status: SUPPORTED
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/decision.md"
+    depends_on: []
+    supersedes: "parent CLAIMS_REGISTRY entries 2 to 11 (levels L1 and L2), relabelled 2026-11-28 with the owner's approval; original rows preserved there."
+    caveat:
+      - "one same-family context-blind review: pass with required fixes, applied, corrected text not re-reviewed"
+      - "predictions written after reading the code; prediction P5 failed"
+      - "at most ten noise seeds per cell and one second sample per manifold; the committed solver is not repeatable"
+    does_not_imply:
+      - "that these geometries cannot be told apart"
+
+  - id: C267_R9_BLOCK_PROTOCOL_PASSED_THIRD_REVIEW_NOT_RUN
+    statement: "Protocol for testing whether coupling among low spectral modes explains the large-N error of the isotropic first-order model of the noisy-graph-spectrum study: nested blocks, interval statuses, gated stages. Passed the third independent review; no calibration or validation data generated. Earlier study data already show descriptively that coupled blocks of 20 to 60 modes remove most or all of that error."
+    truth_status: OPEN
+    test_outcome: NOT_RUN
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: OPEN
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c267-r9-protocol/decision.md"
+    depends_on: []
+    supersedes: "the experiment design of the C265 pre-assessment."
+    caveat:
+      - "three review rounds by context-blind agents of the same model family: WEAKENED, pass with required fixes, PASS with minor open points"
+      - "bounded literature search; no novelty claimed for subspace approximations"
+      - "a run needs the owner's approval"
+    does_not_imply:
+      - "any result about the hypothesis"
 
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
@@ -5019,3 +5056,4 @@ notes_on_this_ledger:
   - "22 entries as of round122 (2026-07-17) -- deliberately not exhaustive over the ~157 experiments. Prior '~15-20 target met with 16 entries' note was itself stale (miscounted); corrected here. NOTE: an earlier version of this same correction said '21 entries' -- also wrong (off-by-one, missed that C_G67C3_THIRD_CHANNEL has no numeric Cn prefix); verified by direct count (`grep -c \"^  - id:\" CLAIM_LEDGER.yaml` = 22) before finalizing this note."
   - "Every evidence_file reference above was Read/Grep-confirmed this session or the session that produced the file, per audit-verification-gate.md."
   - "Track A (cc_toy_lab) and Track C (WHEN_GEOMETRY_BECOMES_UNRECOVERABLE) claims deliberately excluded -- both already have closed, non-controversial verdicts (see CURRENT_STATE_ROUND111.md)."
+  - "2026-11-28: the note above that Track C has closed, non-controversial verdicts is superseded for parent registry claims 2 to 17 (docs/PARENT_CLAIMS_AUDIT_2026-11-28.md for 12 to 17, docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md for 2 to 11)."

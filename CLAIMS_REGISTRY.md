@@ -4,6 +4,14 @@
 **Method:** Reproduction audit + Strong Inference + Hard Negatives + Hypothesis Arbiter  
 **Status:** **ALL_SUBSETS_VERIFIED — Zero L3 items remaining**
 
+> **Status update 2026-11-28 (audits C264 and C266).** Claims 2 to 17 are not supported at the level
+> recorded on 2026-06-30. Claims 2 to 9 and 12 to 17 are marked **U**; claim 10 is kept as a weaker negative
+> observation (L2); claim 11 has no script (L3). The status line above, the one at the end of this file, the
+> "Reproduction Log Summary" table and the section "Zero L3 Items" predate the audits and do not hold. Original rows and reasons: [Status history](#status-history).
+> Evidence: [C264](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (claims 12 to 17), [C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (claims 2 to 11).
+> "Unsupported" does not mean that these geometries cannot be told apart. Claim 1 and claims 19 to 22 were
+> not audited. For 24 and 25 C264 records a shared solver call; their rows are unchanged.
+
 ---
 
 ## Reproduction Log Summary
@@ -26,6 +34,7 @@
 | **L2** | Reproduced but weaker — below original claim | 🟡 |
 | **L3** | Pending — script or data missing | 🟠 |
 | **L4** | Speculative — not directly tested | 🔴 |
+| **U** | Unsupported — added 2026-11-28: the test used does not support the claim's reading, or the value is not reproducible | ⚫ |
 
 ---
 
@@ -34,22 +43,22 @@
 | # | Claim | Value | Level | Script | Status |
 |---|-------|-------|-------|--------|--------|
 | 1 | Phase 3: 4 geometries distinct | GEOMETRY_DISTINCT | **L1** | `geometry_fingerprint_core.py` | REPRODUCED |
-| 2 | Spectral density | **99.2%** | **L1** | `phase4a_ensemble_full.py` | REPRODUCED |
-| 3 | Ensemble overall | **76.5%** | **L2** | `phase4a_ensemble_full.py` | REPRODUCED |
-| 4 | Validation | **6/7 + 1 NOTE** | **L1** | `phase4a_validation_minimal.py` | REPRODUCED |
-| 5 | ML OOD W≤10 | **98-100%** | **L2** | `phase4a_ml_classifier_ood.py` | REPRODUCED |
-| 6 | ML OOD W=20 baseline | **62.5%** | **L2** | `phase4a_ml_classifier_ood.py` | REPRODUCED |
-| 7 | ML OOD W=20 salvaged | **80.0%** | **L2** | `phase4a_crucial_experiments.py` | REPRODUCED |
-| 8 | 2-feature model | **100.0%** | **L1** | `phase4a_crucial_experiments.py` | REPRODUCED |
-| 9 | k=30 at W=20 | **86.7%** | **L2** | `phase4a_crucial_experiments.py` | REPRODUCED |
-| 10 | Threshold diff seeds | **48.3%** | **L1** | `phase4a_crucial_experiments.py` | REPRODUCED |
-| 11 | Multiclass | **15.8%** | **L2** | — | REPRODUCED |
-| 12 | Phase 4B flat-vs-curved | **100%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
-| 13 | Phase 4B curved degrades | **33-67%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
-| 14 | Phase 4B curved erased | **0%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
-| 15 | Hard negatives same-geometry | **100%** | **L1** | `hard_negatives_suite.py` | VERIFIED-SYNTHETIC |
-| 16 | Hard negatives FPR | **0%** | **L1** | `hard_negatives_suite.py` | VERIFIED-SYNTHETIC |
-| 17 | Hard negatives curved boundary | **Degrades** | **L1** | `hard_negatives_suite.py` | SUPPORTED |
+| 2 | Spectral density | **99.2%** | **U** | `phase4a_ensemble_full.py` | NUMBER RECOMPUTED (130 of 131); READING UNSUPPORTED (C266, 2026-11-28) |
+| 3 | Ensemble overall | **76.5%** | **U** | `phase4a_ensemble_full.py` | RECOMPUTED WITHIN 1 POINT (75.6%); READING UNSUPPORTED (C266, 2026-11-28) |
+| 4 | Validation | **6/7 + 1 NOTE** | **U** | `phase4a_validation_minimal.py` | NOT MEASURED BY THE TEST (C266, 2026-11-28) |
+| 5 | ML OOD W≤10 | **98-100%** | **U** | `phase4a_ml_classifier_ood.py` | NOT MEASURED BY THE TEST; recomputed 98.3 / 91.7 / 88.9% at W = 1, 5, 10 (C266, 2026-11-28) |
+| 6 | ML OOD W=20 baseline | **62.5%** | **U** | `phase4a_ml_classifier_ood.py` | NOT MEASURED BY THE TEST; recomputed 57.9% (C266, 2026-11-28) |
+| 7 | ML OOD W=20 salvaged | **80.0%** | **U** | `phase4a_crucial_experiments.py` | NOT REPRODUCIBLE; current results file 70.0% (C266, 2026-11-28) |
+| 8 | 2-feature model | **100.0%** | **U** | `phase4a_crucial_experiments.py` | VALUE MEASURED AT W = 0 ONLY; NOT MEASURED UNDER NOISE; current design 83.3% (C266, 2026-11-28) |
+| 9 | k=30 at W=20 | **86.7%** | **U** | `phase4a_crucial_experiments.py` | NOT REPRODUCIBLE; current results file 90.0% (C266, 2026-11-28) |
+| 10 | Threshold diff seeds | **48.3%** | **L2** | `phase4a_crucial_experiments.py` | EXACT VALUE NOT REPRODUCED (current file 46.4%); NEAR CHANCE ACROSS NOISE SEEDS, NOT CONTRADICTED (C266, 2026-11-28) |
+| 11 | Multiclass | **15.8%** | **L3** | — | NOT VERIFIABLE: no script or artefact in any commit (C266, 2026-11-28) |
+| 12 | Phase 4B flat-vs-curved | **100%** | **U** | `phase4b_phase_diagram.py` | NUMBER ONLY (W ≥ 1); READING UNSUPPORTED (C264, 2026-11-28) |
+| 13 | Phase 4B curved degrades | **33-67%** | **U** | `phase4b_phase_diagram.py` | NUMBERS IN FILE (W = 20, 15); LABEL "degrades" CONTRADICTED; READING UNSUPPORTED (C264, 2026-11-28) |
+| 14 | Phase 4B curved erased | **0%** | **U** | `phase4b_phase_diagram.py` | NUMBER ONLY (W = 25, 30); READING UNSUPPORTED (C264, 2026-11-28) |
+| 15 | Hard negatives same-geometry | **100%** | **U** | `hard_negatives_suite.py` | VALUE NOT IN CURRENT FILE (92.3%); NOT MEASURED BY THE TEST (C264, 2026-11-28) |
+| 16 | Hard negatives FPR | **0%** | **U** | `hard_negatives_suite.py` | VALUE NOT IN CURRENT FILE (7.7%); NOT MEASURED BY THE TEST (C264, 2026-11-28) |
+| 17 | Hard negatives curved boundary | **Degrades** | **U** | `hard_negatives_suite.py` | NOT REPRODUCIBLE (C264, 2026-11-28) |
 | 18 | Feature ablation criticality | **0% drop** | — | `hard_negatives_suite.py` | KILLED — redundancy |
 | 19 | H1 gauge bundle killed | **A-hat=0** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
 | 20 | H2 flux killed | **H²(S⁶)=0** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
@@ -62,7 +71,94 @@
 
 ---
 
+## Status history
+
+### 2026-11-28 — claims 12 to 17 (audit C264)
+
+Rows as they stood from 2026-06-30:
+
+| # | Claim | Value | Level | Script | Status |
+|---|-------|-------|-------|--------|--------|
+| 12 | Phase 4B flat-vs-curved | **100%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
+| 13 | Phase 4B curved degrades | **33-67%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
+| 14 | Phase 4B curved erased | **0%** | **L1** | `phase4b_phase_diagram.py` | STRUCTURE VERIFIED |
+| 15 | Hard negatives same-geometry | **100%** | **L1** | `hard_negatives_suite.py` | VERIFIED-SYNTHETIC |
+| 16 | Hard negatives FPR | **0%** | **L1** | `hard_negatives_suite.py` | VERIFIED-SYNTHETIC |
+| 17 | Hard negatives curved boundary | **Degrades** | **L1** | `hard_negatives_suite.py` | SUPPORTED |
+
+Reasons for the change ("reading unsupported" is weaker than "false": nothing here shows that these
+geometries can or cannot be told apart under noise):
+
+- **All six.** The scripts call `eigsh(which="SM")` and then keep positive values, which does not
+  return the lowest eigenvalues; the solver is not repeatable on these matrices; the distance used
+  depends on the scale of the spectrum; no test compares independent samples of one geometry.
+- **12.** With the graphs removed (noise on zero matrices of the same sizes) both flat-vs-curved pairs
+  are still labelled recoverable at every W > 0 (22 of 22 cells; the range below W = 15 was an
+  exploratory extension).
+- **13.** The three committed versions of the results file contain only `recoverable` and `erased`.
+  The cells with 67% (W = 15) and 33% (W = 20) are labelled `erased`, and `degraded` cannot occur with
+  at most three seeds. At W = 18 the same pair is `recoverable` (two samples).
+- **14, and the curved pair in 13.** Both curved operators received the same noise vector. With
+  independent noise the pair is called different in 9 of 10 and 10 of 10 trials at W = 25 and 30
+  (1 of 10 with shared noise). Two independent samples of one manifold are also called different.
+- **15, 16.** The quoted values come from an earlier version of the results file; the current one has
+  0.923 and 0.077. Each "same geometry" pair is one matrix with one noise seed used twice.
+- **17.** The same test code has produced both outcomes; the current file reports accuracy 1.0 for
+  W = 0 to 20 and `degrades: false`.
+
+Claim 18 was outside this change. For the record: the current results file reports an ablation drop of
+0.042 and marks that test failed, not the 0% shown in its row.
+
+Evidence: [tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) and the experiment folder
+`tom_s3_spinor_toy/experiments/20261128-c264-parent-claims-audit/`.
+
+---
+
+### 2026-11-28 — claims 2 to 11 (audit C266)
+
+Rows as they stood from 2026-06-30:
+
+| # | Claim | Value | Level | Script | Status |
+|---|-------|-------|-------|--------|--------|
+| 2 | Spectral density | **99.2%** | **L1** | `phase4a_ensemble_full.py` | REPRODUCED |
+| 3 | Ensemble overall | **76.5%** | **L2** | `phase4a_ensemble_full.py` | REPRODUCED |
+| 4 | Validation | **6/7 + 1 NOTE** | **L1** | `phase4a_validation_minimal.py` | REPRODUCED |
+| 5 | ML OOD W≤10 | **98-100%** | **L2** | `phase4a_ml_classifier_ood.py` | REPRODUCED |
+| 6 | ML OOD W=20 baseline | **62.5%** | **L2** | `phase4a_ml_classifier_ood.py` | REPRODUCED |
+| 7 | ML OOD W=20 salvaged | **80.0%** | **L2** | `phase4a_crucial_experiments.py` | REPRODUCED |
+| 8 | 2-feature model | **100.0%** | **L1** | `phase4a_crucial_experiments.py` | REPRODUCED |
+| 9 | k=30 at W=20 | **86.7%** | **L2** | `phase4a_crucial_experiments.py` | REPRODUCED |
+| 10 | Threshold diff seeds | **48.3%** | **L1** | `phase4a_crucial_experiments.py` | REPRODUCED |
+| 11 | Multiclass | **15.8%** | **L2** | — | REPRODUCED |
+
+Reasons ("unsupported" is weaker than "false"; nothing here shows that these geometries can or cannot be
+told apart):
+
+- **2 to 9.** Where two inputs are labelled "same" they are one operator with one noise seed, or the design
+  has no such pair. No committed test compares two independent samples of one geometry.
+- **2, 3.** The numbers recompute. Run on two independent samples of one curved geometry, the spectral
+  density rule calls them distinct in all 86 counted cases (at W = 0 one comparison per manifold is repeated
+  over ten noise seeds).
+- **4.** One check trains on a single class and cannot fail; one contains only "different" pairs; one repeats
+  another's number; the threshold check picks its threshold on the test set.
+- **5, 6.** "Same" pairs are identical matrices. Recomputed values are within the audit's 10-point
+  tolerance: 98.3% at W = 1 is inside the quoted range, 91.7% and 88.9% at W = 5 and 10 are below it,
+  and 57.9% stands against the quoted 62.5%.
+- **7, 9.** The same split and settings give different values in the first and the current results file.
+- **8.** The 100.0% comes from a test trained and scored at W = 0 only; the current design, scored at
+  W = 20, gives 83.3%.
+- **10.** The one test whose "same" pairs get different noise seeds reads near chance: 48.3% in the first
+  file, 46.4% in the current one, whose design differs (one sample per seed, shared by both members).
+- **11.** No script and no result file in any commit.
+
+Evidence: [tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) and the experiment folder
+`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/`.
+
+---
+
 ## Zero L3 Items
+
+> 2026-11-28: no longer true. Claim 11 is L3 (audit C266, see Status history).
 
 All previously pending items now verified:
 - ~~Phase 4C~~ → ✅ **L1** (#24) — Finite-lattice baseline N-DEPENDENT (honest)

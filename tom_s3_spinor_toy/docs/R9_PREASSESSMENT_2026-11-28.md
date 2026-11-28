@@ -6,6 +6,23 @@ made here and not tested; [MEMORY] a statement recalled and not checked against 
 context-blind review returned WEAKENED on the first version and rejected its experiment design; this
 version applies the findings and was not reviewed again.
 
+> **Correction, added 2026-11-28 after the commit of this document.** Sections 0, 3, 6 and 7 below omit
+> results of the study's stage 3 and stage 4 (folders `stage3_2026-10-15`, `stage4_k90_2026-10-15`):
+>
+> - the mixing model with 60 modes (`m2_60`) passed at **both** large sizes on fresh seeds, with frozen
+>   predictions: half-point error -2.6% at N = 1156 and +5.7% at N = 2304. The table in section 3 states
+>   a pass only up to N = 1156. The prediction uses clean spectra and eigenvectors of independent graphs
+>   of the same N;
+> - a power law fitted at N = 289 and 576 did as well (-4.4% and -3.2%; difference not resolved);
+> - stage 4: 90% of the weight of the noisy low modes lies in clean modes up to roughly one noise
+>   amplitude above the bottom (about 54 and 104 modes at N = 576 and 1156), and the model is not
+>   faithful graph by graph by its registered rule.
+>
+> So the statement that no tried model removes the large-N error is wrong for `m2_60`: mixing in a fixed
+> low subspace already accounts for the error of the isotropic model at the level of the half-point. What
+> is open is narrower: how large the mixing subspace must be, why a fixed size worked, and whether such a
+> model does better than extrapolation. The experiment in section 6 is replaced by the C267 protocol.
+
 ## 0. Preliminary result
 
 - R9 does **not** rest on the rejected phase diagram.

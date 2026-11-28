@@ -1,5 +1,15 @@
 # Reproduce GeoSpectra v0.4a
 
+> **Correction, 2026-11-28.** "Reproduced" and "verified" statements about phase 4B (claims 12 to 14)
+> and the hard negatives (claims 15 to 17) do not hold as validation (audit C264, [report](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)).
+> Running these scripts reproduces numbers from a test that cannot support the readings; the solver is
+> not repeatable; the current hard-negative file reports 2 of 4 tests passed, not 3 of 4. The three
+> regimes of the phase diagram are withdrawn. Claims 2 to 11 were checked separately
+> ([C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9 do not support their readings; the exact value
+> of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. None
+> of this shows that the geometries cannot be told apart.
+
+
 **Status:** `PUBLICATION_FREEZE / REPRODUCIBILITY_LOCK_PENDING`  
 **Tag:** `v0.4a-paper-complete`  
 **Paper:** `paper/WHEN_GEOMETRY_BECOMES_UNRECOVERABLE.md`

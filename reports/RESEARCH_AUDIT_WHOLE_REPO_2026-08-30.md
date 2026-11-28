@@ -1,5 +1,12 @@
 # Research Audit — Whole N-7-GeoSpectra-Lab Repo — 2026-08-30
 
+> **Note, 2026-11-28.** Written before audit C264, which found registry claims 12 to 17 of the
+> recoverability track unsupported ([report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)). Any "closed" or "inert" status given to that
+> track here is superseded for those claims.
+> Audit C266 ([report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)) found claims 2 to 9 unsupported, kept
+> claim 10 as a weaker negative observation (L2) and marked claim 11 as having no script (L3).
+
+
 **Scope:** all three tracks. **Scanners:** `research-audit` (synthesized directly by
 the main session after its own spawned sub-audit agent got stuck in a
 notification loop and was killed — see Provenance note below), `boyko-leverage-map`,

@@ -25,3 +25,10 @@ Document: `docs/R9_PREASSESSMENT_2026-11-28.md`. No computation was run for this
 ## Limits
 
 One reader; bounded literature search; the new design has no review; derivations are hypotheses.
+
+## Correction (2026-11-28, after commit ef5cfee)
+
+The pre-assessment omitted that the 60-mode mixing model passed at N = 1156 and N = 2304 on fresh seeds
+(-2.6%, +5.7%), that a two-point power law did as well, and the stage 4 result on the extent of mixing.
+See the correction block at the top of the document. Status stays undetermined; the open question is
+narrower than stated.

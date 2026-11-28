@@ -1,0 +1,12 @@
+ensemble W=0 done
+ensemble W=1 done
+ensemble W=5 done
+ensemble W=10 done
+ensemble W=20 done
+{"different_pairs_[distinct, total]": {"spec_dens": [130, 131], "all": [99, 131]}, "same_geometry": {"S3xS1": {"spec_dens": [43, 43], "all": [35, 43]}, "S2xS2": {"spec_dens": [43, 43], "all": [29, 43]}, "T4": {"spec_dens": [35, 35], "all": [18, 35]}}}
+classifier W=1: committed [0.9833333333333333, 60], independent 'same' {'S3xS1': [0, 10], 'S2xS2': [0, 10], 'T4': [10, 10]}
+classifier W=5: committed [0.9166666666666666, 60], independent 'same' {'S3xS1': [3, 10], 'S2xS2': [2, 10], 'T4': [0, 10]}
+classifier W=10: committed [0.8888888888888888, 54], independent 'same' {'S3xS1': [0, 10], 'S2xS2': [1, 9], 'T4': [0, 8]}
+classifier W=20: committed [0.5789473684210527, 38], independent 'same' {'S3xS1': [8, 10], 'S2xS2': [6, 10], 'T4': [0, 0]}
+identical matrices exactly when label is 'same': True
+saved, 677 s

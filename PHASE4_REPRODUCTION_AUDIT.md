@@ -1,5 +1,12 @@
 # Phase 4: Reproduction Audit
 
+> **Superseded, 2026-11-28.** The phase 4A verdicts below (registry claims 2 to 11) were issued before audit
+> C266 ([report](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)). For claims 2 to 9 the
+> tests do not support the readings: "same geometry" pairs are one operator with one noise seed, or no such
+> pair exists. Claim 1 (phase 3) was not audited. This does not mean that the geometries cannot be told
+> apart. The numbers are not edited. Kept for the record.
+
+
 **Status:** PARTIALLY_REPRODUCED — ML OOD W=20 = 62.5% (not 92%)  
 **Date:** 2026-06-29  
 **Scripts commit:** 06d0d48

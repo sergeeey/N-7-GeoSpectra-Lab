@@ -1,5 +1,32 @@
 # When Geometry Becomes Unrecoverable: A Spectral Phase Diagram under Disorder
 
+> **Notice, 2026-11-28: parts of this preprint have lost their evidential force.** The text below is
+> kept as written on 2026-06-30, for the record. An audit (C264, [report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)) found:
+>
+> - the three regimes (recoverable / degraded / erased) in the abstract and sections 1, 3.3, 4 and 5 are
+>   **not supported**: the test cannot tell two samples of one geometry from two geometries, the two
+>   curved operators received identical noise, and no `degraded` cell exists in any committed version of
+>   the results file;
+> - the table in section 3.3 omits the row W = 18, where the curved pair is `recoverable`;
+> - the hard-negative figures in the abstract and section 3.6 (100% and 0%) are not those of the current
+>   committed file (92.3% and 7.7%), which also marks the curved-boundary and ablation tests as failed;
+>   the "same geometry" test compares one matrix and noise seed with itself;
+> - section 2 does not describe the code behind section 3.3: the eigenvalues used are not the lowest 15,
+>   and the sample sizes differ;
+> - the statements "all claims verified via clean-clone reproduction" and "hard-negative verified
+>   results" are withdrawn.
+>
+> Section 3.2 and the related numbers in section 4 (registry claims 2 to 11) were checked separately
+> ([C266](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9
+> do not support their readings, and "100.0% at W = 20" for the two-feature model is contradicted by the
+> code that produced it; the exact value behind the threshold figure of claim 10 is not reproduced (its
+> negative reading is not contradicted); the multiclass figure has no script. The text is kept as written
+> and the affected places are marked. Sections 3.1, 3.4, 3.5 and 3.7 were not re-audited. The statement "0 pending
+> items" under "Data and Code" no longer holds (claim 11 has no script).
+> "Not supported" does not mean that these geometries cannot be told apart under noise; this work did not
+> test that.
+
+
 **GeoSpectra Lab**
 
 **Date:** 2026-06-30
@@ -82,6 +109,9 @@ All four geometries are spectrally distinct at W = 0 with GEOMETRY_DISTINCT conf
 
 ### 3.2 Phase 4A: Ensemble and ML
 
+> Not supported as results about recognising geometry (2026-11-28, see the notice at the top). In
+> particular "100.0% at W = 20" is contradicted by the code, which measured it at W = 0.
+
 - Ensemble overall distinctness: **76.5%** (bootstrap 95% CI)
 - Spectral density alone: **99.2%** — dominant discriminator
 - ML OOD W ≤ 10: **98–100%**
@@ -89,6 +119,8 @@ All four geometries are spectrally distinct at W = 0 with GEOMETRY_DISTINCT conf
 - 2-feature model (sd + d_eff): **100.0%** at W = 20
 
 ### 3.3 Phase 4B: Spectral Recoverability Phase Diagram
+
+> Not supported: see the notice of 2026-11-28 at the top.
 
 | W | T⁴ vs S³×S¹ | T⁴ vs S²×S² | S³×S¹ vs S²×S² | Regime |
 |---|-------------|-------------|------------------|--------|
@@ -111,6 +143,8 @@ N-dependent spectral density profiles across N ∈ {4, 5, 6, 8}. Finite-lattice 
 **3/3 (100%) DISTINCT** — all geometry pairs show distinct spectral density profiles (L₁ distance > 0.3 threshold).
 
 ### 3.6 Hard Negatives
+
+> Not supported, and the figures differ from the current results file: see the notice at the top.
 
 | Test | Result | Status |
 |------|--------|--------|
@@ -135,6 +169,11 @@ All four topologically blocked.
 ---
 
 ## 4. Discussion
+
+> 2026-11-28: "What works", "Honest boundary" and the curved-vs-curved entry under "What doesn't" rest on
+> sections 3.2 and 3.3, which are not supported (see the notice at the top). Under "What doesn't", the
+> multiclass figure has no script, and the threshold figure 48.3% is not reproduced exactly (current file
+> 46.4%), though its negative reading is not contradicted. The "Position" paragraph was not re-audited.
 
 **What works:** Spectral density (99.2%), flat-vs-curved to W = 30, ML with proper training (80% at W = 20).
 

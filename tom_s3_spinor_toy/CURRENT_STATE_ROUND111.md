@@ -23,6 +23,9 @@ version of the claims summarized here, and `OPEN_BLOCKERS.md` /
 - Track A (`cc_toy_lab/`) verdict: `DISCRETIZATION_SENSITIVE` (FINAL, closed,
   independent of Track B). Track C (`paper/WHEN_GEOMETRY_BECOMES_UNRECOVERABLE.md`)
   frozen 2026-06-30, H0 wins. Neither is touched by the round86-111 work below.
+  *(2026-11-28: for Track C registry claims 2 to 17 this status is superseded; see
+  [C264](docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (12 to 17) and
+  [C266](docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (2 to 11).)*
 
 ## The KT-8 escape-route search (rounds 62-111), current state
 

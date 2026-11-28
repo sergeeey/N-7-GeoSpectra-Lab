@@ -1,5 +1,11 @@
 # Spectral Recoverability Discovery Candidate
 
+> **Superseded, 2026-11-28.** The evidence cited here (`phase4b_results.json`) does not support the
+> claim: the test cannot tell two samples of one geometry from two geometries (audit C264,
+> [report](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)). The literature-gap statement was built on that evidence and was not re-checked.
+> Kept for the record.
+
+
 **Date:** 2026-07-03  
 **Status:** [VERIFIED-SYNTHETIC, n=3] · CANDIDATE — requires N-axis + AUC + more seeds  
 **Evidence:** `experiments/20260629-phase4b/phase4b_results.json`  
