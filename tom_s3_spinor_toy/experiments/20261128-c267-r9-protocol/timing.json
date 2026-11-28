@@ -1,0 +1,14 @@
+{
+ "1156": {
+  "seconds_per_graph": 3.4,
+  "graphs": 600,
+  "hours": 0.56,
+  "largest_block": 1156
+ },
+ "2304": {
+  "seconds_per_graph": 23.6,
+  "graphs": 480,
+  "hours": 3.15,
+  "largest_block": 2304
+ }
+}
