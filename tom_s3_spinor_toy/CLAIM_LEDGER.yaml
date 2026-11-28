@@ -4679,6 +4679,47 @@ claims:
       - "anything for non-isometry gauge fields, form fields, dilatons, condensates in the massive tower or warped vacua"
       - "any novelty (known since 1984-2000)"
 
+  - id: C260_SPIN32_COMPENSATOR_CLOSED_ONLY_INSIDE_LORENTZ_INVARIANT_CLASS_NOT_A_SELECTOR
+    statement: "Review verdict WEAKENED; the first wording FAILED (a 12D supergravity proposal without 12D Lorentz symmetry, arXiv:1504.00602, lies inside the first class). Amended, conditional: for D = 12-14, one time, an action with D-dimensional local Lorentz invariance, finitely many fields of spin at most two and a two-derivative linearisation, an interacting massless spin-3/2 field is not expected to exist (minimal gauge variation proportional to the Einstein tensor, hence local supersymmetry; more than 32 real supercharges force higher spin). This closes the spin-3/2 compensator route of C254/C255 inside these premises. Not a selection principle: the spin-1/2 content stays free."
+    truth_status: CONDITIONAL
+    test_outcome: PARTIAL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c260-massless-spin32-compatibility/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first treatment of the spin-3/2 completion left open by C254 and C255."
+    caveat:
+      - "not a theorem proved here: the Noether step above four dimensions is not re-derived; the multiplet step is quoted from a source introduction"
+      - "identity checked numerically for D = 4..7 only; non-minimal couplings not examined"
+      - "the amendment was made after the counterexample and was not re-reviewed or re-searched for further counterexamples"
+      - "the multiplet step assumes the theory can be linearised about a maximally symmetric D-dimensional vacuum; a Lorentz-invariant action without one is not covered"
+      - "absence of standard supergravity above eleven dimensions was already written in the preprint"
+      - "review: one same-model context-blind skeptic pass"
+    does_not_imply:
+      - "anything about theories without D-dimensional Lorentz invariance, with higher spins or infinite towers, higher-derivative, non-local, topological or Chern-Simons gravitino actions"
+      - "any restriction on the anomaly-free spin-1/2 content"
+      - "any novelty"
+
+  - id: C261_OSTROGRADSKY_NEEDS_FUNDAMENTAL_PREMISE_NOT_A_SELECTOR
+    statement: "Hypothesis as worded (Hamiltonian stability excludes a class of previously admissible higher-derivative parent actions on independent grounds): REJECTED as a selection principle, because the Ostrogradsky theorem needs the premise that the action is fundamental, which no document states and which is not to be chosen now. The full spectral action is not covered and degenerate higher-order actions escape."
+    truth_status: REFUTED
+    test_outcome: FAIL
+    execution_status: READY
+    evidence_status: PARTIAL
+    lifecycle_status: ACTIVE
+    finding_status: QUALIFIED
+    evidence_file: "tom_s3_spinor_toy/experiments/20261128-c261-higher-derivative-stability/decision.md"
+    depends_on: []
+    supersedes: "no prior claim -- first stability screen of higher-derivative parent actions."
+    caveat:
+      - "source used from its abstract; no computation"
+      - "REFUTED refers to the wording on independent grounds only; the conditional statement for a fundamental action is not refuted"
+      - "the outcome was fixed before the kill table: a premise screen, not a test"
+    does_not_imply:
+      - "anything about effective field theories or the full spectral action"
+
 schema:
   # Added 2026-08-10 after an external review named a machine-readable claim
   # registry as the highest-value next step. This ledger was ALREADY

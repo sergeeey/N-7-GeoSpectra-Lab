@@ -1,0 +1,7 @@
+FAIL T1 identity D=4: relative residual 2.0e+00
+FAIL T1 identity D=5: relative residual 2.0e+00
+FAIL T1 identity D=6: relative residual 2.0e+00
+PASS T2 negative control (Bianchi violated): relative residual 2.01e+00
+FAIL T3 maximally symmetric: G != 0 there; relative residual 2.0e+00
+PASS T4 supercharges: minimal real components {11: 32, 12: 64, 13: 128, 14: 128}
+2/6 PASS

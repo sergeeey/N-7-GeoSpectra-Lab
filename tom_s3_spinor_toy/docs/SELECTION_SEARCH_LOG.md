@@ -27,6 +27,8 @@ A first screen asks only whether the candidate fixes a currently free input; it 
 |---|---|---|---|
 | C258 | weak stability of the gauge background on a round S^n factor, n >= 5 | yes, conditionally: gauge flux on round S^6 as a stable solution of a two-derivative, metric-only gauge energy with no further coupled fields and no gravity fluctuations; nothing outside that class | WEAKENED; not a selection principle on its own (removed by a G-structure coupling); parked |
 | C259 | consistency of a dimensional reduction (control model: 13D Einstein-Hilbert plus Lambda, not adopted) | no architecture; only exact unwarped truncations (isometry gauge fields: at most one su(2)) | rejected: not implied by the action; forcing content needs the fields to be named |
+| C260 | compatibility of an interacting massless spin-3/2 field | conditionally: that compensator route for D = 12-14 with D-dimensional Lorentz invariance, spin <= 2, two derivatives | weakened after review; not a selection principle on its own; parked |
+| C261 | Hamiltonian stability of higher-derivative actions | no | rejected: needs the action to be fundamental |
 
 ## What C258 shows about the search
 
@@ -41,3 +43,7 @@ open after C258: no declared field supplies a 3-form along S^6, and the document
 nor exclude one, so the C258 revival condition is not met. It finds no declared class of actions and
 no chosen gauge connection (gaps G1-G6). Computations that depend on an action wait for those
 statements, except where one is fixed explicitly as a control model.
+
+## Theory-space audit (2026-11-28)
+
+`THEORY_SPACE_AUDIT_2026-11-28.md`: axioms separated from hypotheses, consequences, desired results and repairs; four classes of parent action; the negative results sorted by what they depend on. No action chosen.
