@@ -26,6 +26,6 @@ independent noise seeds not contradicted. 11: NOT VERIFIABLE FROM COMMITTED FILE
 ## Kill analysis
 
 Killed: the readings "geometry is recognised" attached to claims 2 to 9 by these tests.
-Not killed: that some method recognises these geometries; the 2026-10-15 study reports separation of
+Not killed: that some method recognises these geometries; the 2026-10-15 study (not published here) reports separation of
 S^3 x S^1 from S^2 x S^2 by a different design.
 Done on approval: the handling in section 5 of the report.

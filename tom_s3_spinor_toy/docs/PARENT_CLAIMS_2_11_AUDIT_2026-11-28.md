@@ -3,7 +3,7 @@
 The audit itself changed no row, number or text of claims 2 to 11 (corrections were applied afterwards,
 section 5). Paths are relative to the parent
 repository unless stated. Registration and predictions:
-`experiments/20261128-c266-claims-2-11-audit/claim.md` (not blind: the scripts and committed results were
+`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/claim.md` (not blind: the scripts and committed results were
 read first). One review by a context-blind agent of the same model family returned "pass with required
 fixes" (verdict for the ledger: weakened) on the first version; its findings are applied here and this
 version was not reviewed again.
@@ -23,7 +23,7 @@ of a "same" pair receive different noise seeds (claim 10) reads near chance.
 |---|---|---|---|
 | 2 spectral density 99.2% | L1 reproduced | recomputed 130 of 131 (99.2%); no "same" pair in the design; the rule calls independent samples of one curved geometry distinct in 86 of 86 counted cases | CONFIRMED-AS-NUMBER-ONLY; reading unsupported |
 | 3 ensemble overall 76.5% | L2 | recomputed 99 of 131 (75.6%); independent same-geometry samples called distinct in 81% (S^3 x S^1) and 67% (S^2 x S^2), torus pairs under noise only in 51%; the preprint attaches a bootstrap 95% interval, for which the script has no code | CONFIRMED-AS-NUMBER-ONLY (within 1 point); reading unsupported |
-| 4 validation 6/7 + 1 note | L1 | check 2 cannot fail (trains on one class); check 3 contains only "different" pairs, so it measures no false-positive rate and an always-"different" rule passes it; check 4 repeats the number of check 1; check 6 picks its threshold on the test set. In the script of 2026-06-29 (061ee03) checks 4 and 7 print PASS unconditionally and check 2 scores on its own training data | NOT MEASURED BY THE TEST |
+| 4 validation 6/7 + 1 note | L1 | check 2 cannot fail (trains on one class); check 3 contains only "different" pairs, so it measures no false-positive rate and an always-"different" rule passes it; check 4 repeats the number of check 1; check 6 picks its threshold on the test set. In the script of 2026-06-29 (061ee03; the same patch as 8c9c933 on `main`) checks 4 and 7 print PASS unconditionally and check 2 scores on its own training data | NOT MEASURED BY THE TEST |
 | 5 ML OOD W <= 10, 98 to 100% | L2 | recomputed 98.3, 91.7, 88.9% at W = 1, 5, 10: within the registered 10-point tolerance, below the quoted range at W = 5 and 10; "same" pairs are identical matrices | NOT MEASURED BY THE TEST (geometry recognition) |
 | 6 ML OOD W = 20, 62.5% | L2 | recomputed 57.9% (38 pairs against 40): within tolerance, exact value not matched | NOT MEASURED BY THE TEST |
 | 7 salvaged 80% | L2 | first committed results file 0.800; current file 0.700 with the same split and settings, and its stored verdict flipped | NOT REPRODUCIBLE |
@@ -81,8 +81,8 @@ being scored contains no pair of distinct samples with the label "same".
 
 `audit_phase4a.py` extracts functions and constants from the committed scripts without running their
 top-level code, and adds one comparison the committed designs lack: a second sample of the same manifold
-(sample seed shifted by 1000) with its own noise (noise seed shifted by 1000). Two committed result files
-have the same SHA-1 before and after. One process, two threads, 677 s. Output:
+(sample seed shifted by 1000) with its own noise (noise seed shifted by 1000). The SHA-1 of two committed
+result files was recorded before the run (`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/logs/sha1_before.txt`); the committed files still match it. One process, two threads, 677 s. Output:
 `results_audit_phase4a.json`.
 
 Pair counts are below the nominal ones because the committed fingerprint function returns nothing when the

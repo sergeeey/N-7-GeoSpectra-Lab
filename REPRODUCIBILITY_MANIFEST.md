@@ -4,10 +4,14 @@
 > and the hard negatives (claims 15 to 17) do not hold as validation (audit C264, [report](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)).
 > Running these scripts reproduces numbers from a test that cannot support the readings; the solver is
 > not repeatable; the current hard-negative file reports 2 of 4 tests passed, not 3 of 4. The three
-> regimes of the phase diagram are withdrawn. Claims 2 to 11 were checked separately
-> ([C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9 do not support their readings; the exact value
+> regimes of the phase diagram are not supported, and no committed cell is `degraded`. Claims 2 to 11 were
+> checked separately ([C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9 do not support their readings; the exact value
 > of claim 10 is not reproduced (its negative reading is not contradicted); claim 11 has no script. None
 > of this shows that the geometries cannot be told apart.
+>
+> Also superseded below: "REPRODUCED" for the phase 4A rows (claims 2 to 9 are unsupported, claims 7 and 9
+> are not reproducible, the result files of claims 2, 3, 5 and 6 are in no commit, claim 11 has no script)
+> and "VERIFIED-SYNTHETIC" for claims 15 to 17.
 
 
 **Version:** v0.4a-paper-complete  

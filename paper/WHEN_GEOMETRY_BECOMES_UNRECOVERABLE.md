@@ -4,15 +4,15 @@
 > kept as written on 2026-06-30, for the record. An audit (C264, [report](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md)) found:
 >
 > - the three regimes (recoverable / degraded / erased) in the abstract and sections 1, 3.3, 4 and 5 are
->   **not supported**: the test cannot tell two samples of one geometry from two geometries, the two
->   curved operators received identical noise, and no `degraded` cell exists in any committed version of
->   the results file;
+>   **not supported**, and the middle one is contradicted: the test cannot tell two samples of one geometry
+>   from two geometries, the two curved operators received identical noise, and no `degraded` cell exists in
+>   any committed version of the results file;
 > - the table in section 3.3 omits the row W = 18, where the curved pair is `recoverable`;
 > - the hard-negative figures in the abstract and section 3.6 (100% and 0%) are not those of the current
 >   committed file (92.3% and 7.7%), which also marks the curved-boundary and ablation tests as failed;
 >   the "same geometry" test compares one matrix and noise seed with itself;
-> - section 2 does not describe the code behind section 3.3: the eigenvalues used are not the lowest 15,
->   and the sample sizes differ;
+> - section 2 does not describe the code behind section 3.3: under noise the eigenvalues used are not the
+>   lowest 15, and the sample sizes differ;
 > - the statements "all claims verified via clean-clone reproduction" and "hard-negative verified
 >   results" are withdrawn.
 >
@@ -20,8 +20,11 @@
 > ([C266](../tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)): the tests of claims 2 to 9
 > do not support their readings, and "100.0% at W = 20" for the two-feature model is contradicted by the
 > code that produced it; the exact value behind the threshold figure of claim 10 is not reproduced (its
-> negative reading is not contradicted); the multiclass figure has no script. The text is kept as written
-> and the affected places are marked. Sections 3.1, 3.4, 3.5 and 3.7 were not re-audited. The statement "0 pending
+> negative reading is not contradicted); the multiclass figure has no script; the "bootstrap 95% CI" of
+> section 3.2 has no code in the script. The text is kept as written.
+> Markers stand in sections 3.2, 3.3, 3.6 and 4; the status line, the abstract and sections 1, 2 and 5 are
+> covered by this notice only. Sections 3.1, 3.4, 3.5 and 3.7 were not re-audited; section 3.5 (claim 25)
+> has no pair of the same geometry either. The statement "0 pending
 > items" under "Data and Code" no longer holds (claim 11 has no script).
 > "Not supported" does not mean that these geometries cannot be told apart under noise; this work did not
 > test that.

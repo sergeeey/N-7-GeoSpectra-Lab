@@ -1,8 +1,22 @@
 # Audit of parent registry claims 12 to 14 and of the recoverability paper (C264, 2026-11-28)
 
+> **Added 2026-11-28, after the audit.** Corrections were applied later the same day with the owner's
+> approval: the registry (see its status history), a notice and markers in the preprint, and notices in the
+> dependent summaries. Claims 2 to 11 were then audited as C266
+> ([report](PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md)). The sentence "no file of the parent repository was
+> changed", the words "nothing applied" and "needs the owner's approval" in section 6 and the limit on claims
+> 2 to 11 in section 7 describe the state at the time of the audit. Not every action proposed in sections 5
+> and 6 was taken: the preprint was neither withdrawn nor rewritten, and
+> `experiments/verify_artifacts.py` and the registry rows of claims 24 and 25 are unchanged. Pointers in the
+> subproject's `CLAIM_LEDGER.yaml`, `CURRENT_STATE_ROUND111.md` and results digest are not part of the public
+> correction. Step 6 (sharing outside the repository) was carried out afterwards; its record is not part of
+> this change. The 2026-10-15 study cited here is a local study that is not published in this repository.
+> Line numbers in section 5 refer to the files before the correction (for the ledger and state files: to the
+> working branch).
+
 Audit only: no file of the parent repository was changed. Paths are relative to the parent repository
 unless stated. Registration and predictions:
-`experiments/20261128-c264-parent-claims-audit/claim.md` (not blind: the code, the committed results
+`tom_s3_spinor_toy/experiments/20261128-c264-parent-claims-audit/claim.md` (not blind: the code, the committed results
 and the 2026-10-15 rerun were read first). One context-blind review returned WEAKENED on the first
 version; its findings are applied here.
 
@@ -50,7 +64,8 @@ the dimension estimate).
 6. **Wrong and unstable eigenvalues.** `eigsh(..., which="SM")` asks for values nearest zero, and the
    code keeps the positive ones. The solver is also not repeatable on these matrices: in this audit's
    control the torus matrix compared with itself (identical operator and noise) is called "different" in
-   7 of 9, 5 of 9, 4 of 5, 3 of 4 and 3 of 8 trials at W = 8, 12, 18, 20, 25. The reviewer reproduced
+   7 of 9, 5 of 9, 4 of 5, 3 of 4 and 3 of 8 trials at W = 8, 12, 18, 20, 25 (1 of 10 at W = 15, none at
+   the other levels). The reviewer reproduced
    different returned sets from repeated calls on one matrix.
 7. **Distance depends on scale.** `sd` sums histogram densities; its size is the inverse of the bin
    width, so the threshold 4 is not dimensionless.

@@ -7,10 +7,15 @@
 > **Status update 2026-11-28 (audits C264 and C266).** Claims 2 to 17 are not supported at the level
 > recorded on 2026-06-30. Claims 2 to 9 and 12 to 17 are marked **U**; claim 10 is kept as a weaker negative
 > observation (L2); claim 11 has no script (L3). The status line above, the one at the end of this file, the
-> "Reproduction Log Summary" table and the section "Zero L3 Items" predate the audits and do not hold. Original rows and reasons: [Status history](#status-history).
+> Hard Negatives and Phase 4B rows of the "Reproduction Log Summary" table and the section "Zero L3 Items"
+> predate the audits and do not hold. Original rows and reasons: [Status history](#status-history).
 > Evidence: [C264](tom_s3_spinor_toy/docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (claims 12 to 17), [C266](tom_s3_spinor_toy/docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (claims 2 to 11).
-> "Unsupported" does not mean that these geometries cannot be told apart. Claim 1 and claims 19 to 22 were
-> not audited. For 24 and 25 C264 records a shared solver call; their rows are unchanged.
+> "Unsupported" does not mean that these geometries cannot be told apart. Claims 1, 18 to 23 and 26 were
+> not audited; the current results file differs from the value shown for claim 18 (see Status history). For
+> claims 24 and 25 C264 records a shared solver call; their rows are unchanged. Claim 25 was not audited,
+> but its design has one sample per geometry, no pair of the same geometry and histograms with separate
+> bins, defects of the kind that leave claim 2 unsupported; C264 records that a later unpublished study keeps
+> its 3 of 3 verdict under a corrected distance, with the torus fingerprint spurious.
 
 ---
 
@@ -43,7 +48,7 @@
 | # | Claim | Value | Level | Script | Status |
 |---|-------|-------|-------|--------|--------|
 | 1 | Phase 3: 4 geometries distinct | GEOMETRY_DISTINCT | **L1** | `geometry_fingerprint_core.py` | REPRODUCED |
-| 2 | Spectral density | **99.2%** | **U** | `phase4a_ensemble_full.py` | NUMBER RECOMPUTED (130 of 131); READING UNSUPPORTED (C266, 2026-11-28) |
+| 2 | Spectral density | **99.2%** | **U** | `phase4a_ensemble_full.py` | NUMBER RECOMPUTED (130 of 131; the 2026-06-30 record has 131 of 132); READING UNSUPPORTED (C266, 2026-11-28) |
 | 3 | Ensemble overall | **76.5%** | **U** | `phase4a_ensemble_full.py` | RECOMPUTED WITHIN 1 POINT (75.6%); READING UNSUPPORTED (C266, 2026-11-28) |
 | 4 | Validation | **6/7 + 1 NOTE** | **U** | `phase4a_validation_minimal.py` | NOT MEASURED BY THE TEST (C266, 2026-11-28) |
 | 5 | ML OOD W≤10 | **98-100%** | **U** | `phase4a_ml_classifier_ood.py` | NOT MEASURED BY THE TEST; recomputed 98.3 / 91.7 / 88.9% at W = 1, 5, 10 (C266, 2026-11-28) |
@@ -103,7 +108,8 @@ geometries can or cannot be told apart under noise):
   (1 of 10 with shared noise). Two independent samples of one manifold are also called different.
 - **15, 16.** The quoted values come from an earlier version of the results file; the current one has
   0.923 and 0.077. Each "same geometry" pair is one matrix with one noise seed used twice.
-- **17.** The same test code has produced both outcomes; the current file reports accuracy 1.0 for
+- **17.** The two committed results files show both outcomes although the test code did not change in logic,
+  and the earlier file is not shown to be output of this code; the current file reports accuracy 1.0 for
   W = 0 to 20 and `degrades: false`.
 
 Claim 18 was outside this change. For the record: the current results file reports an ablation drop of
@@ -140,11 +146,13 @@ told apart):
   density rule calls them distinct in all 86 counted cases (at W = 0 one comparison per manifold is repeated
   over ten noise seeds).
 - **4.** One check trains on a single class and cannot fail; one contains only "different" pairs; one repeats
-  another's number; the threshold check picks its threshold on the test set.
+  another's number; the threshold check picks its threshold on the test set. Checks 1, 5 and 7 were not
+  re-run.
 - **5, 6.** "Same" pairs are identical matrices. Recomputed values are within the audit's 10-point
   tolerance: 98.3% at W = 1 is inside the quoted range, 91.7% and 88.9% at W = 5 and 10 are below it,
   and 57.9% stands against the quoted 62.5%.
-- **7, 9.** The same split and settings give different values in the first and the current results file.
+- **7, 9.** The first and the current results file differ under an unchanged split and settings; the first
+  file is not shown to be output of this code.
 - **8.** The 100.0% comes from a test trained and scored at W = 0 only; the current design, scored at
   W = 20, gives 83.3%.
 - **10.** The one test whose "same" pairs get different noise seeds reads near chance: 48.3% in the first

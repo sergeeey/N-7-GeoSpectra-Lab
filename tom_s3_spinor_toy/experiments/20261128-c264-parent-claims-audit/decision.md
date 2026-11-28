@@ -6,6 +6,11 @@ Ledger: C264_PARENT_RECOVERABILITY_CLAIMS_12_17_UNSUPPORTED_AUDIT_WEAKENED
 re-reviewed.** Document: `docs/PARENT_CLAIMS_AUDIT_2026-11-28.md`. Nothing in the parent repository was
 changed.
 
+> **Added 2026-11-28, after the audit.** Corrections were applied later the same day with the owner's
+> approval (see the status history of the parent registry), and claims 2 to 11 were audited as C266. "Nothing
+> in the parent repository was changed" and the limits below describe the state at the time of the audit.
+> The 2026-10-15 study and the ledger entry named here are not published with this record.
+
 ## Predictions
 
 Q1 to Q6 all held; they were written after reading the code and are confirmation of a diagnosis. Q2 is
