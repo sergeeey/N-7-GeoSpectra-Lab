@@ -63,7 +63,7 @@
 
 ### Controls Summary (сырые JSON `reports/RUNS/**`, W = 20)
 
-Ring-референс: IPR(W=20) = 0.326 (s1=16), 0.322 (s1=32), 0.320 (s1=64), 0.339 (s1=128); n = 12 на размер, `reports/RUNS/gate4_fss_v0.1.24/batches/batch_06/results.json`.
+Ring-референс: IPR(W=20) = 0.326 (s1=16), 0.322 (s1=32), 0.320 (s1=64), 0.339 (s1=128); n = 6 на размер (сначала было записано 12; исправлено 2026-11-29, среднее этих 6 при s1=16 равно 0.325), `reports/RUNS/gate4_fss_v0.1.24/batches/batch_06/results.json`.
 
 | Control | Cases | Verdict | IPR(W=20) max (сырые) | vs ring ref (тот же s1) |
 |---------|-------|---------|----------------------|------------------------|
@@ -286,6 +286,8 @@ Ring-референс: IPR(W=20) = 0.326 (s1=16), 0.322 (s1=32), 0.320 (s1=64), 
 **WARNING:** These are NOT next steps. They require:
 1. S³×S¹ fully validated (Phases 1-4)
 2. Cross-geometry transfer protocol established (Phase 4D)
+   *(2026-11-28: no such protocol counts as established. The cross-geometry verdict recorded as parent claim 25 (a phase 4D script) is marked unsupported:
+   [CLAIMS_REGISTRY.md](../CLAIMS_REGISTRY.md).)*
 3. Each geometry = independent multi-month validation
 
 ### Continuum Extrapolation (Far Future)

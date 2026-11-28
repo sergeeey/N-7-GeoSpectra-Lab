@@ -26,6 +26,8 @@ version of the claims summarized here, and `OPEN_BLOCKERS.md` /
   *(2026-11-28: for Track C registry claims 2 to 17 this status is superseded; see
   [C264](docs/PARENT_CLAIMS_AUDIT_2026-11-28.md) (12 to 17) and
   [C266](docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md) (2 to 11).)*
+  *(2026-11-28, added later: claims 24 and 25 are also marked unsupported; reasons in the status history
+  of [CLAIMS_REGISTRY.md](../CLAIMS_REGISTRY.md). "Unsupported" is not "false".)*
 
 ## The KT-8 escape-route search (rounds 62-111), current state
 

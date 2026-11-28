@@ -14,6 +14,15 @@ run against a copy of the real artifacts with every metric value set to
 null, phase4b truncated from 36 rows to 1 with an invalid "phase" string,
 still printed ALL_SUBSETS_VERIFIED. Fixed below by checking values, not
 just keys, and the full file, not just a sample.
+
+Note (2026-11-28): this script compares nothing with committed values, despite
+the older line above. It checks that the listed files are present, that their
+listed top-level keys exist and are not empty, and the phase names and row
+count of the phase 4B file. A passing run supports no claim of
+CLAIMS_REGISTRY.md, so the success message no longer says
+"ALL_SUBSETS_VERIFIED" and prints no claim count or publication freeze. The
+edit of that date changes no check, expected key or exit code. The result files
+named for phase 4C and 4D are in no commit, so a run on committed files fails.
 """
 
 import json
@@ -135,9 +144,8 @@ if phase4b.exists():
 
 print("\n" + "=" * 60)
 if all_ok:
-    print("ALL_SUBSETS_VERIFIED")
-    print("L3 claims: 0")
-    print("Publication freeze: v0.4a-paper-complete")
+    print("LISTED FILES PRESENT, BASIC CHECKS PASSED")
+    print("This verifies no claim. Claim levels: CLAIMS_REGISTRY.md")
 else:
     print("SOME ARTIFACTS MISSING OR INVALID")
 print("=" * 60)

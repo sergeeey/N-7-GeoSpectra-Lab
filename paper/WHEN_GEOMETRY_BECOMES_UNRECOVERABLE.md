@@ -25,8 +25,8 @@
 > Sections 3.4 and 3.5 (registry claims 24 and 25) are not supported either, by a later reading of their
 > scripts (registry, status history): both compare densities binned on each spectrum's own edges, a statistic
 > that changes with the width of a spectrum; for section 3.4 no continuous spectrum is computed for the
-> stated convergence; section 3.5 compares no two samples of one geometry; the result files named for both are
-> in no commit.
+> stated convergence; section 3.5 compares no two samples of one geometry; the result files named for both in the
+> registry are in no commit.
 > Markers stand in sections 3.2 to 3.6 and 4; the status line, the abstract and sections 1, 2 and 5 are
 > covered by this notice only. Sections 3.1 and 3.7 were not re-audited. Under "Data and Code", "0 pending
 > items" no longer holds (claim 11 has no script) and two of the six JSON artifacts counted there are in no

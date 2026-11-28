@@ -5080,3 +5080,4 @@ notes_on_this_ledger:
   - "Every evidence_file reference above was Read/Grep-confirmed this session or the session that produced the file, per audit-verification-gate.md."
   - "Track A (cc_toy_lab) and Track C (WHEN_GEOMETRY_BECOMES_UNRECOVERABLE) claims deliberately excluded -- both already have closed, non-controversial verdicts (see CURRENT_STATE_ROUND111.md)."
   - "2026-11-28: the note above that Track C has closed, non-controversial verdicts is superseded for parent registry claims 2 to 17 (docs/PARENT_CLAIMS_AUDIT_2026-11-28.md for 12 to 17, docs/PARENT_CLAIMS_2_11_AUDIT_2026-11-28.md for 2 to 11)."
+  - "2026-11-28, added later: the same applies to parent registry claims 24 and 25, also marked unsupported (reasons in the status history of ../CLAIMS_REGISTRY.md; no ledger entry of their own)."

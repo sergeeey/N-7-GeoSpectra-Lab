@@ -17,7 +17,12 @@
 > (two of the six are in no commit); "Verified subsets: 7"; and "Expected: `ALL_SUBSETS_VERIFIED`". The
 > committed files cannot produce that output: run on 2026-11-28, `verify_artifacts.py` reports the phase 4C
 > and 4D result files as missing and ends with `SOME ARTIFACTS MISSING OR INVALID`. It also expects keys that
-> the phase 4D script does not write, and it checks file structure only.
+> the phase 4D script does not write. It compares no values with committed ones: it checks that the listed
+> files are present, that their listed top-level keys exist and are not empty, and the rows of the phase 4B
+> file (phase names and count). The script itself no longer prints `ALL_SUBSETS_VERIFIED`, "L3 claims: 0" or a
+> publication-freeze line: its success message says only that the listed files are present and pass the basic
+> checks. The checks for empty values, phase names and row count and the non-zero exit code on failure date
+> from a change of 2026-09-06, published together with this correction.
 
 
 **Status:** `PUBLICATION_FREEZE / REPRODUCIBILITY_LOCK_PENDING`  

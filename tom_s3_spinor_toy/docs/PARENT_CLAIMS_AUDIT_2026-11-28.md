@@ -7,12 +7,15 @@
 > changed", the words "nothing applied" and "needs the owner's approval" in section 6 and the limit on claims
 > 2 to 11 in section 7 describe the state at the time of the audit. Not every action proposed in sections 5
 > and 6 was taken: the preprint was neither withdrawn nor rewritten, and
-> `experiments/verify_artifacts.py` is unchanged. The registry rows of claims 24 and 25 were changed to U
-> later the same day (registry, status history), on grounds read from their scripts; the table of section 5
-> shows the state at the time of the audit. Pointers in the
-> subproject's `CLAIM_LEDGER.yaml`, `CURRENT_STATE_ROUND111.md` and results digest are not part of the public
-> correction, and the whole-repository report named in section 5 is not on `main`. Step 6 (sharing outside the repository) was carried out afterwards; its record is not part of
-> this change. The 2026-10-15 study cited here is a local study that is not published in this repository.
+> `experiments/verify_artifacts.py` was unchanged at that point. The registry rows of claims 24 and 25 were
+> changed to U later the same day (registry, status history), on grounds read from their scripts; the table of
+> section 5 shows the state at the time of the audit. Pointers in the subproject's `CLAIM_LEDGER.yaml` and
+> `CURRENT_STATE_ROUND111.md` were first left out of the public correction; at the closure of the cycle they,
+> notes in the pearl registry and the roadmap, and a change of the success message of `verify_artifacts.py`
+> were added to it (see `REPRODUCE.md`). The results digest is not part of it, and the whole-repository report
+> named in section 5 is not on `main`. Step 6 (sharing outside the repository) was carried out afterwards; its
+> record is not part of this change. The 2026-10-15 study cited here is a local study that is not published in
+> this repository.
 > Line numbers in section 5 refer to the files before the correction (for the ledger and state files: to the
 > working branch).
 

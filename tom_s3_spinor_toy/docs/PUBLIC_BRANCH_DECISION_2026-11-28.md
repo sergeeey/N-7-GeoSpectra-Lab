@@ -54,15 +54,21 @@ Suggested notice (file `NOTICE_RECOVERABILITY_2026-11-28.md` at the root of the 
 The notice must be pushed only after the correction is on `main`; until then it would point to an uncorrected
 registry.
 
-## 3. What stays outdated on `main` after the 29-file change
+## 3. What stays outdated on `main` after the 34-file change (revised 2026-11-29)
 
-| file | what it still says | why left out |
-|---|---|---|
-| `experiments/verify_artifacts.py` | prints that all subsets are verified (it checks structure only) | a code change, not part of the audit record |
-| `tom_s3_spinor_toy/CLAIM_LEDGER.yaml` | a note that the track has closed verdicts | copying the local ledger would publish every later row |
-| `tom_s3_spinor_toy/CURRENT_STATE_ROUND111.md` | repeats the closed status | the local version differs by much more than the note |
-| `tom_s3_spinor_toy/pearl_registry/INDEX.md` (a row on information erasure at W >= 15) | builds on the readings of claims 13 and 14, with no pointer to the audit | not part of the audit record; found by the review of 2026-11-28 |
-| `docs/ROADMAP.md` | names a cross-geometry transfer protocol "established (Phase 4D)" as a precondition | a planning text; the same review's question |
+The five files first listed here (the artifact verifier, the subproject's claim ledger, state document and pearl
+registry, the roadmap) received pointers and are now in the set. Two statements of the first version of this
+section were wrong and were found by running the commands: on `main` the verifier does **not** report success on
+the committed files (it prints that artifacts are missing, but exits with code 0), and the local state document
+differs from `main` only by the note, not by much more.
 
-A one-line note edited against `main`'s own version of each is a separate small decision. History, existing
-clones and releases are not changed by any option.
+| item on `main` | what it says | state of knowledge | why not changed here |
+|---|---|---|---|
+| `docs/ROADMAP.md` (control table) and `docs/CLAIMS_AND_CAVEATS.md` (line 58), with four reports of v0.1.22 to v0.1.24 | negative controls "correctly rejected", below 16% of the ring reference; control C "CONFIRMED" | contradicted: a local correction of 2026-11-05 and a recomputation of 2026-11-29 from the local raw files give the broken-Wilson control about 1.9 to 2.3 times the ring value | outside this cycle; the raw run files are git-ignored and in no commit, so a published correction would cite evidence a reader cannot open |
+| claims 19 to 22 and `experiments/physics_rescue_track.py` | wording broader than the four tested instances | a local change of 2026-09-06 narrows it | these claims were not audited in this cycle |
+| `experiments/20260708-phase4e/PHASE4E_V2B_REPORT.md` | "All geometries: RECOVERABLE even at W=20" | not audited | not audited |
+| state documents of the subproject (open blockers, status report, ledger) | the state of about July to August | the working branch is far ahead | publishing the research branch is a separate decision |
+
+The local correction of the control table first stated 12 reference values per size; the file read on 2026-11-29
+holds 6, and the local text was corrected (it is not part of the set). History, existing clones and releases are
+not changed by any option.

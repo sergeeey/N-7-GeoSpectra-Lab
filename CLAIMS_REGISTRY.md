@@ -67,7 +67,7 @@
 | 21 | H3 orbifold killed | **χ=0** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
 | 22 | H4 NCG killed | **KO-dim=1** | **L1** | `physics_rescue_track.py` | VERIFIED-DETERMINISTIC |
 | 23 | Physics: S³×S⁶ → SM | — | **L4** | — | **KILLED** (H0 wins)¹ |
-| **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **U** | **`phase4c_t4_baseline.py`** | NOT MEASURED BY THE TEST; VERDICT NOT RECOMPUTED HERE; NAMED RESULT FILE IN NO COMMIT (2026-11-28) |
+| **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **U** | **`phase4c_t4_baseline.py`** | TEST DOES NOT SEPARATE SCALE FROM SHAPE; VERDICT NOT RECOMPUTED HERE; NAMED RESULT FILE IN NO COMMIT (2026-11-28) |
 | **25** | **Phase 4D cross-geometry** | **3/3 DISTINCT** | **U** | **`phase4d_cross_geometry.py`** | NOT MEASURED BY THE TEST; VERDICT NOT RECOMPUTED HERE; NAMED RESULT FILE IN NO COMMIT (2026-11-28) |
 | 26 | Tom theory implications | — | **L4** | — | SPECULATIVE |
 
@@ -200,8 +200,10 @@ Row as it stood from 2026-06-30:
 | **24** | **Phase 4C T4 baseline** | **N-DEPENDENT** | **L1** | **`phase4c_t4_baseline.py`** | **VERIFIED** |
 
 No independent ground for level L1 was found. "Unsupported" is weaker than "false": the eigenvalues of these
-lattices do change with N (in one dimension they are 2 - 2 cos(2 pi k / N)). What is not supported is that
-this test measures how a spectral fingerprint depends on the lattice size.
+lattices do change with N (in one dimension they are 2 - 2 cos(2 pi k / N)). What is not supported is a
+reading in which this test measures a change of the spectral profile with lattice size beyond its overall
+scale, that is, a finite-size baseline. Nothing here shows that the verdict string fails to reproduce.
+The status column first read NOT MEASURED BY THE TEST and was narrowed after a review (2026-11-29).
 
 - The script requests the 15 eigenvalues nearest zero of the torus lattice at N = 4, 5, 6 and 8
   (`eigsh(which="SM")`), keeps the positive ones, bins each set on its own edges as a density and compares half
@@ -212,18 +214,21 @@ this test measures how a spectral fingerprint depends on the lattice size.
   not run): for each of the four N the 14 positive values are eight copies of a = 2 - 2 cos(2 pi / N) and six
   copies of 2a. The four
   spectra then differ only by the factor a, the statistic equals |5/a1 - 5/a2| / 2, between 0.56 and 3.02 over
-  the six pairs, and the verdict "N-dependent" would come from the scale alone.
+  the six pairs, and the verdict "N-dependent" would come from the scale alone. These are values for exact
+  input, not the output of the script (see the solver note below).
 - The script's description speaks of comparison with the exact continuous spectrum, and section 3.4 of the
   preprint of convergence toward it. The script computes only the four lattices; it computes no continuous
   spectrum.
 - The result file named for the claim, `experiments/20260629-phase4c/phase4c_results.json`, is in no commit of
   this repository.
 
-Context from the same unpublished study of 2026-10-15, which cannot be checked from here. In its run the same
-solver call did not return the 15 lowest eigenvalues at N = 4 and N = 8: the largest values returned were 8
-and 1.76, where the lowest 15 end at 4 and 1.17. Its comparisons of the four lattices use the returned values,
-so they are not quoted here as properties of the lattices. These runs do not restore the claim and do not show
-that it is false.
+Solver note. The call passes no start vector, and the default one is random (scipy documentation), so its
+output can differ between runs. In one run of an unpublished study of 2026-10-15 (not part of this repository)
+it did not return the 15 lowest eigenvalues at N = 4 and N = 8: the largest values returned were 8 and 1.76,
+where the lowest 15 end at 4 and 1.17. A review of 2026-11-29 repeated the call on an operator rebuilt from the
+script and reported wrong sets at N = 5 as well (not re-run by the author of this entry). The study's
+comparisons of the four lattices use returned values, so they are not quoted here as properties of the
+lattices. None of this restores the claim or shows that it is false.
 
 ---
 
