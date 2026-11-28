@@ -13,13 +13,13 @@ Before every new study: ledger, `CYCLE_C252_C256_CLOSURE.md`, `null_results/INDE
 | direction | state 2026-11-28 | note |
 |---|---|---|
 | geometric rigidity | one candidate examined: C258 | sphere instability; conditional only |
-| reconstruction theorems | not screened in this round | related earlier work: C41-C58 (spectral-triple axioms on a toy doubled triple); check first what each theorem takes as input data |
+| reconstruction theorems | first screen done, none passes | audit section 8: the geometry or the representation category is the input; related earlier work C41-C58 |
 | canonical geometric structures | touched in C258 | on S^6 the nearly-Kahler structure carries the term that removes the C258 restriction |
-| natural differential operators | not screened in this round | related earlier work: the Dirac family D(t) and its selection problem (OB1, parked) |
+| natural differential operators | first screen done, none passes | audit section 8: the bundle is chosen first; related: the D(t) family and OB1 (parked) |
 | independent variational principles | C258 | output depends on the chosen action |
-| deformation theory, moduli | not examined this round | prior: C175 (no deformations of the canonical instanton on S^6) |
+| deformation theory, moduli | first screen done, none passes | audit section 8: more backgrounds than assumed (Einstein metrics on S^3 x S^6, an inhomogeneous nearly-Kahler S^6); C175: canonical instanton rigid |
 
-"Not screened" means no screen was done in this round. It is not a negative result.
+A first screen asks only whether the candidate fixes a currently free input; it is not a study.
 
 ## Results
 
@@ -33,10 +33,10 @@ The action of the bosonic sector is a free input. A stability or variational pri
 freedom. The next candidate should therefore constrain the action, or the symmetry the action must
 respect, from a statement made before looking at what it removes.
 
-## Next candidate question (not started)
+## Field-content audit (2026-11-28)
 
-Does the programme's stated field content include, or exclude, a field whose vacuum value is the
-nearly-Kahler torsion 3-form on S^6? The torsionful canonical connection used for the S^6 Dirac
-operator is geometry; the question is whether any dynamical field carries that 3-form. If the content
-excludes it and the exclusion was stated independently, C258 may be reopened; if it includes it, or
-says nothing, the restriction stays removable. A reading task with no computation.
+`FIELD_CONTENT_AUDIT_2026-11-28.md` (reading only, partial, one reader). It answers the question left
+open after C258: no declared field supplies a 3-form along S^6, and the documents neither include
+nor exclude one, so the C258 revival condition is not met. It finds no declared class of actions and
+no chosen gauge connection (gaps G1-G6). Computations that depend on an action wait for those
+statements, except where one is fixed explicitly as a control model.
