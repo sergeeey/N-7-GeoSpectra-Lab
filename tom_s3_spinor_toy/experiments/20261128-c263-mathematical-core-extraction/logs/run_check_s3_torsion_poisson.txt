@@ -1,0 +1,4 @@
+L=1.0: max |direct - leading terms| over 6 shifts = 2.681e-03
+L=2.0: max |direct - leading terms| over 6 shifts = 1.066e-14
+L=5.0: max |direct - leading terms| over 6 shifts = 2.842e-14
+control without -1/4: 2.216e+00

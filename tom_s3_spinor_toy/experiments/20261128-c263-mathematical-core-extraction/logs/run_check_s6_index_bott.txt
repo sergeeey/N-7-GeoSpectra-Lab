@@ -1,0 +1,7 @@
+PASS root data: G2 dimensions 1, 7, 14, 27
+PASS theorem equals formula: |index| = |I(p,q)| on 961 weights, one global sign {-1}
+PASS highest weight: index representation is (p-q-1, q) for p > q
+PASS zero set: index vanishes exactly when p = q
+PASS recorded values: {(1, 0): (1, (0, 0)), (2, 0): (7, (1, 0)), (1, 1): (0, None), (3, 0): (27, (2, 0))}
+PASS control: dropping rho_H breaks the equality
+6/6 PASS
