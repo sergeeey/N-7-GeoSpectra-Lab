@@ -178,8 +178,8 @@ L1 means "confirmed, reproduced, multiple checks". No independent ground for tha
 - Each spectrum is binned on its own bin edges, as a density, and half the sum of absolute differences of
   the two lists is compared with 0.3. This is not a distance between two distributions: it does not change
   when a whole spectrum is shifted, it changes with the width of each spectrum, and it is not bounded by 1.
-- The result file named for the claim, `experiments/20260629-phase4d/phase4d_results.json`, is in no commit
-  of this repository. `experiments/verify_artifacts.py` expects the keys `results` and `pairs_tested` in it,
+- The script names `phase4d_results.json`, in the folder `experiments/20260629-phase4d/`, for its results; no
+  commit of this repository contains that file. `experiments/verify_artifacts.py` expects the keys `results` and `pairs_tested` in it,
   while the script writes `pairs` and `total` (found, not changed).
 
 Context from a local study of 2026-10-15, which is not published and cannot be checked from here. It took 16
@@ -219,8 +219,8 @@ The status column first read NOT MEASURED BY THE TEST and was narrowed after a r
 - The script's description speaks of comparison with the exact continuous spectrum, and section 3.4 of the
   preprint of convergence toward it. The script computes only the four lattices; it computes no continuous
   spectrum.
-- The result file named for the claim, `experiments/20260629-phase4c/phase4c_results.json`, is in no commit of
-  this repository.
+- The script names `phase4c_results.json`, in the folder `experiments/20260629-phase4c/`, for its results; no
+  commit of this repository contains that file.
 
 Solver note. The call passes no start vector, and the default one is random (scipy documentation), so its
 output can differ between runs. In one run of an unpublished study of 2026-10-15 (not part of this repository)

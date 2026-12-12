@@ -54,7 +54,7 @@ Suggested notice (file `NOTICE_RECOVERABILITY_2026-11-28.md` at the root of the 
 The notice must be pushed only after the correction is on `main`; until then it would point to an uncorrected
 registry.
 
-## 3. What stays outdated on `main` after the 34-file change (revised 2026-11-29)
+## 3. What stays outdated on `main` after the 38-file change (revised 2026-11-29)
 
 The five files first listed here (the artifact verifier, the subproject's claim ledger, state document and pearl
 registry, the roadmap) received pointers and are now in the set. Two statements of the first version of this
@@ -64,11 +64,13 @@ differs from `main` only by the note, not by much more.
 
 | item on `main` | what it says | state of knowledge | why not changed here |
 |---|---|---|---|
-| `docs/ROADMAP.md` (control table) and `docs/CLAIMS_AND_CAVEATS.md` (line 58), with four reports of v0.1.22 to v0.1.24 | negative controls "correctly rejected", below 16% of the ring reference; control C "CONFIRMED" | contradicted: a local correction of 2026-11-05 and a recomputation of 2026-11-29 from the local raw files give the broken-Wilson control about 1.9 to 2.3 times the ring value | outside this cycle; the raw run files are git-ignored and in no commit, so a published correction would cite evidence a reader cannot open |
+| `reports/AGENT_HANDOFF_CONTEXT_v0.1.22.md` and other planning texts of v0.1.22 | name the controls' pass condition or expected outcome | not restatements of a result; not read in full | the five documents that state the result are marked in the set |
 | claims 19 to 22 and `experiments/physics_rescue_track.py` | wording broader than the four tested instances | a local change of 2026-09-06 narrows it | these claims were not audited in this cycle |
 | `experiments/20260708-phase4e/PHASE4E_V2B_REPORT.md` | "All geometries: RECOVERABLE even at W=20" | not audited | not audited |
 | state documents of the subproject (open blockers, status report, ledger) | the state of about July to August | the working branch is far ahead | publishing the research branch is a separate decision |
 
 The local correction of the control table first stated 12 reference values per size; the file read on 2026-11-29
-holds 6, and the local text was corrected (it is not part of the set). History, existing clones and releases are
+holds 6, and the local text was corrected (the local control table is not part of the set). The statement
+that all controls were rejected is marked in the set as not supported as recorded; the raw run files for two
+of the three controls remain unpublished. History, existing clones and releases are
 not changed by any option.

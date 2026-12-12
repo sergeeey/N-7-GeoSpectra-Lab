@@ -8,9 +8,9 @@ Question: can the wrong public statements be updated without pushing the accumul
 | fact | how checked |
 |---|---|
 | the default branch is `main`, at `40ae3f4` | `git ls-remote --symref origin HEAD` (2026-11-28); head confirmed again 2026-11-29 |
-| the change is one patch on top of `main`: 34 files (15 modified, 19 added); tree, patch hash and blobs in `PUBLICATION_SET_2026-11-28.md` | built from a temporary index without a branch; the patch re-applied to a clean index of `main` gives the same tree |
-| it contains none of the unpushed commits; 29 files come from the closed correction, 5 were added at closure | the set list |
-| three of the five added files (`docs/ROADMAP.md`, the subproject's claim ledger and pearl registry) are `main`'s own versions plus one note each, so they exist in no commit | diff against `main` |
+| the change is one patch on top of `main`: 38 files (19 modified, 19 added); tree, patch hash and blobs in `PUBLICATION_SET_2026-11-28.md` | built from a temporary index without a branch; the patch re-applied to a clean index of `main` gives the same tree |
+| it contains none of the unpushed commits; 29 files come from the closed correction, 5 were added at closure and 4 by the point fixes | the set list |
+| seven files (`docs/ROADMAP.md`, `docs/CLAIMS_AND_CAVEATS.md`, three control reports, the subproject's claim ledger and pearl registry) are `main`'s own versions plus notes, so they exist in no commit | diff against `main` |
 | privacy scan of the change: 0 findings, 0 warnings | `pre_push_privacy_guard.py --check --range <main>..<candidate>` |
 | the only workflow on `main` (identity audit of the coupling symbol) passes on the changed tree, 5 of 5 | tree exported and the test run locally (Windows, not the CI runner) |
 | `main` has no branch protection | GitHub API, 2026-11-28 |
@@ -34,6 +34,9 @@ names and patterns and does not read meaning.
   C266 under `tom_s3_spinor_toy/experiments/`.
 - Pointers added at closure: `docs/ROADMAP.md`, `tom_s3_spinor_toy/CLAIM_LEDGER.yaml`,
   `tom_s3_spinor_toy/CURRENT_STATE_ROUND111.md`, `tom_s3_spinor_toy/pearl_registry/INDEX.md`.
+- The negative-control statement, marked as not supported as recorded: `docs/CLAIMS_AND_CAVEATS.md`,
+  `docs/ROADMAP.md`, `reports/S3_S1_NEGATIVE_CONTROLS_RESULTS_v0.1.22.md`,
+  `reports/SESSION_REPORT_2026-06-03_04.md`, `reports/WORK_REPORT_2026-06-04_FINAL.md`.
 - `experiments/verify_artifacts.py`: the stricter checks of 2026-09-06 (not on `main` before) and a success
   message that no longer says the subsets are verified. It still fails on the committed files.
 
@@ -59,7 +62,7 @@ git rev-parse origin/main
 2. Confirm the patch file is the listed one.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .claude\checkpoints\publication_2026-11-29\public_correction.patch
+Get-FileHash -Algorithm SHA256 .claude\checkpoints\publication_2026-11-29_v3\public_correction_v3.patch
 ```
 
 3. Create the worktree and the branch.
@@ -72,7 +75,7 @@ git worktree add -b fix/recoverability-claims-correction E:/tmp/geospectra_claim
    check was run on a temporary index (`git apply --cached`), not in a worktree.
 
 ```powershell
-git -C E:/tmp/geospectra_claim_correction apply --index --whitespace=nowarn "$PWD\.claude\checkpoints\publication_2026-11-29\public_correction.patch"
+git -C E:/tmp/geospectra_claim_correction apply --index --whitespace=nowarn "$PWD\.claude\checkpoints\publication_2026-11-29_v3\public_correction_v3.patch"
 ```
 
 ```powershell
@@ -80,7 +83,7 @@ git -C E:/tmp/geospectra_claim_correction write-tree
 ```
 
 5. Commit. Message: `docs: mark parent recoverability claims 2-9, 12-17, 24 and 25 unsupported (C264, C266)`;
-   in the body name claim 10 (kept as L2), claim 11 (L3) and the verifier change.
+   in the body name claim 10 (kept as L2), claim 11 (L3), the negative-control note and the verifier change.
 
 6. Scan again; push only if there is no blocking finding.
 
@@ -98,8 +101,8 @@ git push -u origin fix/recoverability-claims-correction
    GitHub.
 9. Remove the temporary worktree, with the owner's approval, after checking that it has no uncommitted file.
 
-A later push of the working branch stays possible. Its ledger, pearl registry and roadmap differ from `main`'s,
-so merging it into `main` afterwards needs the conflicts in those three files resolved by hand [INFERRED].
+A later push of the working branch stays possible. Its versions of the seven files differ from the published ones,
+so merging it into `main` afterwards may need conflicts resolved by hand in those files [INFERRED].
 
 ## 3. What this does not repair
 

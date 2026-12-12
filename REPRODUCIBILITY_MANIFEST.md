@@ -58,8 +58,8 @@ python experiments/phase4b_phase_diagram.py           # Phase diagram
 | Phase 4A Validation | `phase4a_validation_minimal.py` | Legacy JSON | #4 | REPRODUCED |
 | Phase 4A Crucial | `phase4a_crucial_experiments.py` | `20260629-crucial-experiments/crucial_results.json` | #7-10 | REPRODUCED |
 | **Phase 4B** | **`phase4b_phase_diagram.py`** | **`20260629-phase4b/phase4b_results.json`** | **#12-14** | **STRUCTURE VERIFIED** |
-| Phase 4C | `phase4c_t4_baseline.py` | `20260629-phase4c/phase4c_results.json` | #24 | VERIFIED |
-| Phase 4D | `phase4d_cross_geometry.py` | `20260629-phase4d/phase4d_results.json` | #25 | VERIFIED |
+| Phase 4C | `phase4c_t4_baseline.py` | `phase4c_results.json`: **in no commit** | #24 | VERIFIED (superseded, see the note at the top) |
+| Phase 4D | `phase4d_cross_geometry.py` | `phase4d_results.json`: **in no commit** | #25 | VERIFIED (superseded, see the note at the top) |
 | **Hard Negatives** | **`hard_negatives_suite.py`** | **`20260629-hard-negatives/hard_negatives_results.json`** | **#15-18** | **VERIFIED-SYNTHETIC** |
 | **Physics Rescue** | **`physics_rescue_track.py`** | **`20260629-physics-rescue/physics_rescue_results.json`** | **#19-22** | **VERIFIED-DETERMINISTIC** |
 

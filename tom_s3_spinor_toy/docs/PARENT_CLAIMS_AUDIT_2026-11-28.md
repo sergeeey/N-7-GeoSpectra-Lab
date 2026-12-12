@@ -146,8 +146,8 @@ S^3 x S^1 from S^2 x S^2 without noise by a different design. That result does n
 | scripts of claims 2 to 11 (`phase4a_*`) | same solver call, distance and seeding pattern | share the defect pattern; not audited |
 | claim 25 (`phase4d`) | same solver call; the study reports the 3 of 3 verdict survives a corrected distance, torus fingerprint spurious | restate (done later: marked U, see the note at the top) |
 | claim 24 (`phase4c`) | same operator; the study reports the verdict unchanged | note (later marked U, see the note at the top) |
-| `reports/RESEARCH_AUDIT_WHOLE_REPO_2026-08-30.md` (line 117), `reports/PROJECT_CLAIM_LEDGER_360_ROUND1.md` (lines 5, 86) | record the track as closed | pointer to this audit |
-| this subproject: `CLAIM_LEDGER.yaml` (note near line 4982: the track has "closed, non-controversial verdicts"), `CURRENT_STATE_ROUND111.md` (line 24), `docs/RESULTS_DIGEST_2026-11-17.md` (line 37) | repeat the closed status | pointer to this audit |
+| the whole-repository research audit of 2026-08-30 (not on `main`; its line 117), `reports/PROJECT_CLAIM_LEDGER_360_ROUND1.md` (lines 5, 86) | record the track as closed | pointer to this audit |
+| this subproject: `CLAIM_LEDGER.yaml` (note near line 4982: the track has "closed, non-controversial verdicts"), `CURRENT_STATE_ROUND111.md` (line 24), the results digest of 2026-11-17 (not on `main`; its line 37) | repeat the closed status | pointer to this audit |
 | mathematical core document, archive catalogue, pearl registry row (this subproject) | mention it | pointer only |
 | parent `CLAUDE.md`, recoverability line | summarises a different null result (physics hypotheses) beside the registry | not audited here |
 

@@ -64,8 +64,8 @@ being scored contains no pair of distinct samples with the label "same".
   (since cb81e23), which draws one sample per seed; even there both members of a pair share it.
 - The threshold on the density distance (4) was chosen on test data and was already present in the
   version of 2026-06-29, before the phase diagram that reused it.
-- The artefacts behind claims 2, 3, 5 and 6 (`data/phase4a_ensemble_results.json`,
-  `data/phase4a_ml_ood.json`) are in no commit.
+- The artefacts behind claims 2, 3, 5 and 6 (`phase4a_ensemble_results.json` and `phase4a_ml_ood.json`,
+  which the scripts write to the `data` folder) are in no commit.
 - `data/validation_minimal.json` first appears on 2026-07-02, in a commit that also changed the script's
   features and checks. The numbers of the 2026-06-29 run survive in `PHASE4_REPRODUCTION_AUDIT.md`; its
   JSON does not.
@@ -84,6 +84,16 @@ top-level code, and adds one comparison the committed designs lack: a second sam
 (sample seed shifted by 1000) with its own noise (noise seed shifted by 1000). The SHA-1 of two committed
 result files was recorded before the run (`tom_s3_spinor_toy/experiments/20261128-c266-claims-2-11-audit/logs/sha1_before.txt`). The recorded values are those of the Windows working copies, which have CRLF line endings; the committed files have LF endings, so their SHA-1 differs, while the content matches the recorded values once line endings are converted. One process, two threads, 677 s. Output:
 `results_audit_phase4a.json`.
+
+SHA-1 of the two files as committed, added 2026-11-29 (the log is kept as written; converting these bytes to
+CRLF endings gives the values in the log):
+
+| file | SHA-1 of the committed bytes | value in the log (CRLF) |
+|---|---|---|
+| `data/validation_minimal.json` | `6128f786d68aa39b874a32c6fddbef23ff1eb387` | `a0ce9a1229a214750f0f1eff20e6fce0fa06b8a8` |
+| `experiments/20260629-crucial-experiments/crucial_results.json` | `374ae58c905217fd47f748c4777f58760912193f` | `a4f22864d11502d78fe2e3539cc83314676a2e92` |
+
+To check: `git show HEAD:data/validation_minimal.json | sha1sum`.
 
 Pair counts are below the nominal ones because the committed fingerprint function returns nothing when the
 solver does not converge or fewer than three positive eigenvalues come back (the torus at W = 20 in
