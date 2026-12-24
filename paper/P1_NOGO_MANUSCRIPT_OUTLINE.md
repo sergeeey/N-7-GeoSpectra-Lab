@@ -1,5 +1,7 @@
 # P1 — No-Go Manuscript Outline (draft, outline stage only)
 
+> **Note (2026-12-24).** Where this document refers to a separate `N_gen=3` result of the project: that claim is not established (C252, C253; G102).
+
 **Status:** OUTLINE ONLY. No prose sections have been written. Per the
 authoring instruction this outline was produced under: freeze the
 evidentiary base, build the frozen-verdicts table

@@ -1,5 +1,13 @@
 # Theorem Pack — S³×S⁶ Fermion Generation Mechanism
 
+> **Historical theorem pack (note added 2026-12-16). Superseded in parts; do not cite as current.**
+> "N_gen = 3 exactly with left-handed chirality" is not established: index 1 per channel holds for
+> the S⁶ operator alone, the third channel is a postulate (G102), and a single 13D Dirac field with
+> a factorised reduction gives no net 4D chirality (C252, C253). Corollary C1 was superseded on
+> 2026-06-23: it used the slope-1 trajectory, and on the physical slope-2 trajectory the exponent
+> depends on ρ₆ (`null_results/INDEX.md`, META-C1; `preprint.tex` §sec:lambda). Current statements
+> are in `README.md` and `preprint.tex`. The text below is kept as written.
+
 **Date:** 2026-06-22
 **Status:** Five lemmas supporting N_gen = 3 and chirality from twisted Dirac index on S⁶.
 
@@ -103,17 +111,37 @@ The index theorem gives:
 
     dim ker(D⁺) − dim ker(D⁻) = ind = 1
 
-Two independent lemmas together prove dim ker(D) = 1 EXACTLY per channel,
-hence dim ker(D⁺) = 1 and **dim ker(D⁻) = 0**:
+dim ker(D⊗S⁻) = 1, hence dim ker(D⁺) = 1 and **dim ker(D⁻) = 0**. The reason is classical (see
+the 2026-12-19 resolution below), and covers the half-spinor twist only, not the triality
+channels. The two lemmas below are the earlier route, kept as history (Lemma 4A withdrawn):
 
 **Lemma 4A (Lichnerowicz–Weitzenböck spectral gap):**
 The Weitzenböck formula gives (D⊗S⁻)² ≥ R/4 + F_{S⁻}. On round S⁶:
 - Scalar curvature: R = 30/ρ₆²
 - Bundle curvature: |F_{S⁻}|_op ≤ (4/3)/ρ₆²  (SU(3) Casimir for 3-rep)
-- Ratio: |F_{S⁻}|/(R/4) = 8/45 ≈ 0.178 ≪ 1  (safety factor 5.625)
+- Ratio: |F_{S⁻}|/(R/4) = 8/45 ≈ 0.178 ≪ 1  (safety factor 5.625)  [withdrawn 2026-12-18: norm estimate only; exact ratio on the SU(3)-invariant subspace is 1, see the correction note below]
 
 Since |F_{S⁻}| < R/4, the Weitzenböck inequality gives no zero modes other than
-the one forced by the index → dim ker(D⊗S⁻) = 1.
+the one forced by the index → dim ker(D⊗S⁻) = 1. [This inference is withdrawn, see below.]
+
+> **Correction 2026-12-18 (Lemma 4A is NOT established; see also the withdrawal note of 2026-12-15 in README.md and RESEARCH_STATUS_REPORT.md).**
+> The exact spectrum of F_{S⁻} on the 16-dim fibre is {1/6:15, −5/2:1}; on the 2-dim
+> SU(3)-invariant subspace |−5/2|/(R/4) = 1, not 8/45 (8/45 was a norm estimate). A uniform
+> bound R/4 + F > 0 would force ker = 0 and contradict ind = 1, so the argument above cannot be
+> completed as written. Separately, the earlier "non-parallel eigenvectors / non-scalar
+> residual K = [[0,4/3],[4,0]]" findings (rounds 23–45) came from a sign error in the
+> structure-constant term of the numerical spin-connection curvature; with the corrected sign
+> D² − ∇*∇ − F = (5/2)·Id on the invariant subspace and on Peter–Weyl blocks V1, V7, V14
+> (internal computation; one blind review that did not run the code; external review
+> outstanding). Details: `docs/S6_SIGN_ROOT_CAUSE_2026-12-18.md`.
+
+> **Resolution 2026-12-19: L4 (dim ker = 1) holds, by a classical argument; Lemma 4A is not needed.**
+> With the Levi-Civita connection on both factors, S⊗S is the complexified exterior bundle and the
+> S-twisted Dirac operator is d + d*. The splitting S = S⁺⊕S⁻ of the twist factor is parallel, so
+> ker(D⊗S⁺) ⊕ ker(D⊗S⁻) = harmonic forms, complex dimension b₀ + b₆ = 2. Each index has modulus 1
+> (sum = signature index = 0, difference = χ(S⁶) = 2 up to sign), so each kernel has dimension
+> exactly 1, counted over both chiralities of the spinor factor; for any metric on S⁶. Not new;
+> says nothing about 4D chirality or N_gen. One blind AI review of the argument, no external review.
 
 **Lemma 4B (G₂-Schur cap):**
 D_{S⁶}⊗S⁻ is G₂-equivariant. By Schur's lemma, ker(D⁺) is a G₂-submodule.
@@ -209,6 +237,8 @@ Lemma L5 fails if:
 Any coupling λ derivable from internal S³×S⁶ geometry satisfies λ = c·ρ₆² on the
 compactification trajectory (where ρ₃ = κρ₆, κ = √(7/6) fixed by G66). Therefore:
 
+[WITHDRAWN 2026-12-20 (W1): κ = √(7/6) is not a prediction: the number follows from the power of ρ₆ in the potential used, and that potential is what W1 found wrong. Separately, `preprint.tex` notes that G66's κ is a ratio of two ρ₆ values and not the slope ρ₃/ρ₆, so this corollary's trajectory needs rework.]
+
     exp(−λ_geom/ρ₆²) = exp(−c·κᵃ) = constant (∀ a, c)
 
 No geometric/spectral mechanism produces a non-trivial ρ₆-dependent exponential.
@@ -237,7 +267,7 @@ For a mathematical referee:
 - [x] L2: c₃(T^{1,0}S⁶) = χ(S⁶) = 2 for all almost-Hermitian manifolds (K-N Vol.II §8).
       Integrability of J is NOT required — standard result, reviewer pre-empted.
 - [ ] L3: Are the three Z₃ eigenspaces truly orthogonal zero-mode spaces, or do they collapse?
-- [ ] L4A: Is the Lichnerowicz gap ratio 8/45 correctly computed with S⁶ curvature?
+- [ ] L4A: Is the Lichnerowicz gap ratio 8/45 correctly computed with S⁶ curvature? (2026-12-18: no; 8/45 was a norm estimate, the exact ratio on the invariant subspace is 1; dim ker = 1 nevertheless holds classically, see the 2026-12-19 resolution after Lemma 4A)
 - [x] L4B: G₂'s 7 = 1+3+3̄ under SU(3); mult(trivial G₂-rep, T^{1,0}S⁶) = 0, only trivial
       bundle contributes 1. Hence multiplicity = 1 and dim ker(D⁺) ≤ 1. CLOSED.
 - [ ] L5: Does sign(c₃) correctly fix SM chirality (not just Dirac chirality)?

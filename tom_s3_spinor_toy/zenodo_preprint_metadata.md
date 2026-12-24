@@ -1,5 +1,9 @@
 # Zenodo upload metadata — "Toward Three Generations from the Geometry of S3 x S6"
 
+Synced 2026-12-16 with the working-tree `preprint.tex`. **Do not upload yet:** commit the
+preprint first, rebuild `preprint.pdf`, then put the new commit hash into "Version" below. Whether v2 of this
+record was ever uploaded is not recorded in the repository.
+
 Go to https://zenodo.org/deposit/new, upload preprint.pdf (+ optionally preprint.tex
 and a snapshot of the test suite as a zip), then fill the form with the fields below.
 
@@ -18,49 +22,36 @@ Toward Three Generations from the Geometry of S3 x S6
 
 ## Description (paste into the Zenodo "Description" field)
 
-We derive the Standard Model gauge structure and fermion quantum numbers for one
-generation from the geometry of S3 x S6. By identifying the spin connection with
-gauge fields (following Lawrence, arXiv:2203.09473), we obtain the gauge group
-SU(3) x SU(2)_L x SU(2)_R geometrically, with the full electric charge formula
-Q = T3L + (B-L)/2 and all 32 spinor states matching one SM generation. The
-U(1)_{B-L} factor needed to complete the Pati-Salam algebra is not itself an
-isometry of S3 x S6 (no SU(4) subgroup exists in Iso(S3xS6)); it is identified
-from fermion charge content, and a dedicated internal search confirms it is one
-member of a family of anomaly-free U(1) generators consistent with the derived
-gauge action, chirality, and real structure -- not uniquely selected by these
-constraints alone. The gauge coupling ratio g2^2/g3^2 = 15/(16 pi) at equal radii
-agrees with the SM value at M_Z within 4.0%, though running the same ratio to the
-theory's own predicted string scale gives a ~3.4x mismatch, indicating the M_Z
-agreement is a near-electroweak-scale coincidence rather than a scale-consistent
-prediction.
+We study gauge structure and fermion quantum numbers on S3 x S6, following Lawrence (arXiv:2203.09473) in
+relating gauge fields to the internal geometry. SU(2)_L x SU(2)_R are isometries of S3. SU(3) appears on
+S6 = G2/SU(3) as a subgroup of the isometries that contains the holonomy of the canonical connection, while the
+Levi-Civita spin connection of the round S6 takes values in SO(6); identifying this SU(3) with colour is a choice
+of the construction, not a derivation. The U(1)_{B-L} factor needed to complete the Pati-Salam algebra is read
+from the fermion charge content and its geometric origin is left open; an internal search finds it to be one
+member of a family of anomaly-free U(1) generators, not uniquely selected. With it, Q = T3L + T3R + (B-L)/2 holds
+and all 32 spinor states match one SM generation (representation content only).
 
-We prove that the Atiyah-Singer index of the twisted Dirac operator on
-S6 = G2/SU(3) equals exactly one per triality channel (all three SO(8)
-representations 8_v, 8_s, 8_c on identical footing), and that the exact
-trivial-component kernel dimension (needed to fix dim ker = 1 rather than 2) is
-verified by three independent internal routes -- a from-scratch reimplementation,
-a full-fibre completeness/Hermiticity audit, and a closed-form analytic
-derivation identifying the amplitude as a Killing-spinor Dirac eigenvalue.
-We conjecture N_gen = 3 from the G2 = Fix(Z3 subset Aut(O)) triality structure
-permuting these three channels. A theorem (Bundle Obstruction, E-L3B) proves
-that the G2-equivariant path to channel independence is ruled out, and a further
-internal check shows no continuous symmetry inside so(8) at all can distinguish
-the three channels internally; this is the paper's one remaining open problem --
-distinguishing the three channels requires an additional Spin(8) fibre-symmetry
-input external to the present geometric construction.
+The gauge coupling ratio g2^2/g3^2 = 15/(16 pi) = 0.2984 at equal radii differs from the SM value at M_Z by 4.1%
+(inputs alpha_em^-1 = 127.955, sin^2 theta_W = 0.23122, alpha_s = 0.1179). Running the ratio to the string scale
+of the construction gives a mismatch of about 3.4x, so the agreement at M_Z is a near-electroweak-scale
+coincidence, not a scale-consistent match.
 
-This is a candidate mathematical mechanism, not an experimentally confirmed theory
-of nature -- every conditional or open point above is stated explicitly in the
-paper's own Open Problems section, not glossed over. The companion verification
-suite (2488 tests: 2484 passing, 4 skipped, exact-arithmetic sympy derivations
-for every claim) is available at the linked GitHub repository.
+On S6 = G2/SU(3) the Atiyah-Singer index of the twisted Dirac operator equals one. This is a statement about the
+S6 factor alone. For the product operator used here there are no zero modes, and on the closed nine-dimensional
+S3 x S6 the index of every elliptic differential operator vanishes, so under the premises listed in the paper
+left- and right-handed modes carry the same gauge representations: a four-dimensional chiral spectrum is not
+obtained. N_gen = 3 is a conjecture about the count on the S6 factor, based on the triality structure; the
+independence of the three channels is not proved and requires a Spin(8) input external to the construction.
 
-Status: preprint, prepared for arXiv submission (hep-th).
+This is a candidate mathematical mechanism, not an experimentally confirmed theory of nature. The verification
+code is available at the linked GitHub repository.
+
+Status: preprint.
 
 ## Keywords
-- three generations
+- three generations (conjecture)
 - Atiyah-Singer index theorem
-- G2 holonomy
+- G2 structure
 - Kaluza-Klein compactification
 - coset space dimensional reduction
 - octonion triality
@@ -89,23 +80,25 @@ CC-BY-4.0 (Creative Commons Attribution 4.0) -- same as chosen on the arXiv subm
 across arXiv preprint, GitHub repo, and Zenodo record)
 
 ## Version
-v2 (2026-07-15) -- corresponds to git commit 7505a98 on branch main. Supersedes
-v1 (2026-07-08, commit 279fa68): title hedged ("Toward..."), L4B trivial-rank
-now internally certified (was open), B-L honestly scoped via a dedicated
-uniqueness search (was unexamined), RGE-scale mismatch disclosed in abstract,
-7 preprint-wide overclaim/sync fixes applied (Round 58 self-audit), test suite
-2488 tests / 2484 passing (one pre-existing failure fixed, unrelated to this
-paper's claims).
+Next version: not yet assigned (waits for the commit of the corrected preprint).
+
+History: v2 metadata (2026-07-15) referred to git commit 7505a98 on branch main and superseded v1 (2026-07-08,
+commit 279fa68). The v2 wording is superseded: it said the SM gauge structure was derived, quoted a 4.0% gap, and
+called the S6 index result "per triality channel" without the four-dimensional chirality limit.
 
 ## Publication date
-2026-07-15
+Set on the day of the upload.
 
 ## Language
 eng
 
 ## Notes
-This deposit establishes a timestamped, citable public record of this exact
-manuscript version (matching git commit 7505a98) prior to peer endorsement
-requests being sent to external researchers. UPDATE THIS FILE AGAIN if the
-preprint changes further before the actual Zenodo upload -- diff `preprint.tex`
-against the commit hash above first.
+Internal check list, not for the Zenodo form.
+
+- Coupling gap: two input sets exist in the repository. Preprint inputs (127.955, 0.23122, 0.1179) give SM
+  0.286684 and a gap of 4.09% (4.1%). Gate G29 inputs (127.951, 0.23122, 0.1180) give SM 0.286450 and a gap of
+  4.18% (4.2%). Quote a figure together with its inputs.
+- "About 3.4x, stable to 0.2%" is taken from the preprint as written and was not re-run on 2026-12-16.
+- Test run of 2026-12-16 on the working tree: 2598 passed, 4 skipped, 1 failed (lambda-identity audit, on lines
+  of another experiment folder that is not part of this work). Do not quote "all tests pass".
+- Before upload, diff `preprint.tex` against the commit hash written in "Version".

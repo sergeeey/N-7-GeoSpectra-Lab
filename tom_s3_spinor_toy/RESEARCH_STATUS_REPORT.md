@@ -6,6 +6,37 @@
 
 ---
 
+## ⚠️ Status correction (2026-12-15) — chirality on the closed S³×S⁶; this box overrides all sections below on N_gen and chirality
+
+The boxes below call N_gen=3 "CONDITIONAL" and name a torsion-deformed S³ as a
+candidate way around KT-8. Both are now too strong, because of C252 and C253 (2026-11-25):
+
+- **C253.** On a smooth closed manifold of odd dimension every elliptic differential
+  operator has index 0, for any bundle, connection, torsion or warping (a standard
+  theorem, applied here to the nine-dimensional S³×S⁶). Torsion can create zero modes,
+  but with equal numbers of left- and right-handed ones.
+- **C252.** For one 13D Dirac field with a factorised reduction (premises P1–P5 there), each
+  internal zero mode gives one left- and one right-handed 4D field in the same
+  representation. This second part matters: equal total numbers alone would be compatible
+  with the Standard Model (one generation with ν_R has 8 and 8). For general connected
+  symmetry groups the representation-wise statement is inferred in C253, not sourced.
+
+| claim | before | now | reason |
+|---|---|---|---|
+| index 1, kernel of dimension 1 of D_{S⁶}⊗S⁻ | PROMOTE | unchanged, on the S⁶ factor; internally certified, external review outstanding; the reason is the Casimir bound + explicit rank, not Lichnerowicz + Schur (2026-12-19: it also follows classically, Hodge theory + index; not new) | not affected |
+| SM left-handed chirality from sign(ind) (G74B) | PROMOTE | withdrawn as a 4D statement | the sign is a six-dimensional chirality; C252, C253 |
+| torsion on S³ as an escape route | candidate | withdrawn as a route to chirality | C253 |
+| N_gen = 3 | PROMOTE, later CONDITIONAL | not established; excluded on the closed S³×S⁶ as a chiral spectrum under the premises of C252 | zero modes are vectorlike; third channel is a postulate (G102) |
+| chirality from SU(2)_L vs SU(2)_R sectors (G23) | PASS | labels in the representation content, not a 4D chirality | same representations for left and right zero modes (C252, P4) |
+| complete fermion sector of one generation | main result | representation content only | no massless 4D fermion is shown |
+
+Not covered: a boundary, singular defects, walls in the 4D directions, orbifolds, non-elliptic operators,
+other dimensions; a mod-2 invariant under a reality condition is not examined. These are separate architectures, and their results are not counted in favour of the
+closed S³×S⁶. The sections below are kept as the dated record. Sources:
+`docs/CYCLE_C252_C256_CLOSURE.md` and the two `decision.md` files listed there.
+
+---
+
 ## ⚠️ Status correction (2026-08-30) — the 2026-08-12 box below is itself now 18 rounds stale
 
 The 2026-08-12 correction below stops at C102. C103–C111 landed since (all still
@@ -133,15 +164,25 @@ through KT-11), `preprint.tex` §Open Problems.
 
 ---
 
+> **Historical gate tables (temporary general note, 2026-12-16).** The tables below record each
+> claim and verdict as given when the gate was closed. Labels dated before 2026-12-15 such as
+> "derived", "geometric", "from S⁶ holonomy", "left-handed" or "N_gen = 3" are superseded by the
+> current statements (the Main Result section of `README.md` and `preprint.tex`). PASS or PROMOTE
+> means that the gate's own script met its own criterion, not that the physical claim holds.
+> Planned later: separate current claims, one registry and a historical archive; the history of
+> revisions is kept.
+
 ## Overview
 
-**Main result:** S³×S⁶ geometry reproduces the complete fermion sector of the Standard Model
-for one generation. Five independent CSDR verification angles all PASS. 29 positive gates (G6–G29)
+**Main result (wording corrected 2026-12-15):** the spinor representation on S³×S⁶ has the representation
+content of one Standard Model generation. Earlier wording: "reproduces the complete fermion sector".
+Massless 4D fermions, their chirality and their number are not shown. Five independent CSDR verification angles all PASS. 29 positive gates (G6–G29)
 closed via Falsification Ladder (FL) Standard protocol: claim.md → evidence script → decision.md.
 
-**Three-generation result (updated 2026-07-05):** **G73+G74A+G74B PROMOTE** — N_gen = 3 from
+**Three-generation result as stated on 2026-07-05 (superseded 2026-12-15: only the S⁶ index stands,
+N_gen = 3 and 4D chirality are not established):** **G73+G74A+G74B PROMOTE** — N_gen = 3 from
 geometry. ind(D_{S⁶}⊗S⁻) = Â(S⁶)·c₃(S⁻)/2 = 1 per Z₃-triality channel × 3 = 3. Lichnerowicz
-safety factor 8/45≪1 + G₂-Schur → dim ker = 1 EXACTLY (not just ≥ 1). sign(ind)=+1 → SM
+safety factor 8/45≪1 + G₂-Schur → dim ker = 1 EXACTLY (not just ≥ 1) [reason corrected 2026-12-15, see the G74A row below; the 8/45 estimate itself is withdrawn since 2026-12-18, exact ratio 1; dim ker(D⊗S⁻) = 1 (half-spinor twist, not the triality channels) follows classically, D⊗S = d+d* and the index theorem, 2026-12-19]. sign(ind)=+1 → SM
 left-handed chirality. 31/31 tests. **Dependency settled (G102, 2026-07-05):** the "×3 channels"
 step relies on G67-C3 — G68 (28/28) rigorously closes 2/3 (L≠R via pseudoscalar Ω_L=+I≠Ω_R=-I);
 the vector channel 8_v is NOT internally derivable: G102 built the explicit Cl(0,8) triality
@@ -150,10 +191,12 @@ with the S⁶ geometry. The third channel is a fiber-Spin(8) MODEL POSTULATE (sh
 question for Tom's framework). Note: Proposition T1 (exhaustion of single-bundle mechanisms)
 remains valid; G73 circumvents it by using three bundles of c₃=2, not one of c₃=6.
 
-**New result (2026-06-21):** **G62 PROMOTE** — first zero-fit physical predictions.
+**New result (2026-06-21):** **G62 PROMOTE** — first zero-fit physical predictions. [WITHDRAWN 2026-12-20 (W1), see the note after this paragraph.]
 Chain: SM constraint → UV-selection (G57) → λ=1/3 (G61) → A_np from Minkowski (G60) → minimum.
-No free parameters. Key prediction: **m_mod/m_KK = 2.02%** (moduli 50× lighter than KK modes).
+[Superseded 2026-12-15: λ is a free coupling parameter; 2.02% is a coordinate-space proxy; the canonical reduced action gives 0.198% (G91), conditional on the constrained path and on λ; the minimum it is evaluated at is withdrawn (W1).] Earlier text: No free parameters. Key prediction: **m_mod/m_KK = 2.02%** (moduli 50× lighter than KK modes).
 Full observable table: ρ₆_min=1.179, V_min=−2.53×10⁻⁶, m²_mod=2.95×10⁻⁴, m²_KK=0.719.
+
+> **WITHDRAWN 2026-12-20 (W1).** A recheck of the 4D Einstein frame (experiment `20261220-w1-einstein-frame-recheck`) shows that the integrated potential scales as the inverse square of the internal volume, not its inverse, and that the potential used omits the internal curvature. With the frame factor alone the minimum moves from ρ₆ = 1.179 to 1.135; with the curvature term there is no minimum near it at the normalisation used. The values ρ₆_min = 1.179 as a zero-fit prediction, κ = √(7/6) and the moduli mass ratios built on them are therefore withdrawn. The classical equations with three- and six-form flux do admit AdS4 × S³ × S⁶ solutions; they have no separation between the AdS radius and the internal radii, and their stability beyond homogeneous modes is not checked. This covers G54-F (frame factor; the absence of a minimum on the constrained path survives), G55, G62 and G66, and the mass ratios in the next paragraph.
 
 **Stabilization audit (2026-06-22):** G76 classifies the chain as 3 fixed,
 6 conditional, and 5 free parameters. G82 finds that G62's `m_mod/m_KK=2.02%`
@@ -167,11 +210,11 @@ Minkowski minima, but does not derive the uplift sector.
 `CONDITIONAL`. The NP exponent, uplift power, Casimir normalization, and physical
 scale map remain `FREE` or `OPEN` as recorded by G76.
 
-**Track B result (2026-06-22):** λ-origin mapping COMPLETE — the entire geometric/spectral class
-(G83–G86B, 6 null results) is exhausted. **λ = FREE_COUPLING_PARAMETER** is confirmed by
-exhaustion: no Laplace/spectral/warp mechanism can produce exp(−λ/ρ₆²) without a new free
-parameter. Non-perturbative origin (brane instantons, gaugino condensation) is outside the scope
-of this geometric framework.
+**Track B result (2026-06-22, corrected 2026-12-16):** none of the mechanisms examined
+(G83–G86B, 6 null results) derives lambda_np, so **λ = FREE_COUPLING_PARAMETER**. This is not an
+exhaustive closure: the wrapped-S³ channel, computed later (Round 63), gives a minimum only for a
+free coefficient of lambda_np. *Superseded wording:* "the entire geometric/spectral class is
+exhausted" (lambda_np origin).
 
 External contact: **Tom Lawrence** (replied 2026-06-19, reviewing Section 7 of his PMs paper).  
 Hard fences active: sm_derivation_claimed = False.
@@ -184,8 +227,8 @@ Hard fences active: sm_derivation_claimed = False.
 |-------|------|---------|------------|
 | 1 — Blind Spectrum | G24 | ✅ PASS (6/6) | SO(4)×G₂ rep theory → SM content without coordinates |
 | 2 — Extended Schur | G21 | ✅ PASS (5/5) | S⁶ necessary for distinguishing all 8 fermion types |
-| 3 — Literature | G26 | ✅ PASS | CCM 2006: 3 postulates become derived results; Dolan-Nash 2002 cited |
-| 4 — Chirality | G23 | ✅ PASS | Witten=0; SM chirality from SU(2)_L vs SU(2)_R sectors |
+| 3 — Literature | G26 | ✅ PASS | CCM 2006: 3 postulates compared with internal reconstructions (not derivations; corrected 2026-12-15); Dolan-Nash 2002 cited |
+| 4 — Chirality | G23 | ✅ PASS | Witten=0; SU(2)_L vs SU(2)_R labels (read as SM chirality until 2026-12-15, see top box) |
 | 5 — Prediction | G25 | ✅ PASS (6/6) | 4 Yukawa params from 256→16→4 geometric cascade |
 
 ---
@@ -218,9 +261,9 @@ Hard fences active: sm_derivation_claimed = False.
 
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
-| G15 | Hypercharge Y from S⁶ geometry | PASS | Y = T3R + (B−L)/2 for all 8 S⁶ states |
-| G16 | Y = K₃ + (B−L)/2 fully geometric | PASS | Right-handed generation + CPT conjugates correct |
-| G17 | Q = T3L + Y; ΣQ=0 | PASS | All 32 states; electric charge geometric |
+| G15 | Hypercharge Y = T3R + (B−L)/2 assigned to the 8 S⁶ states [label "from S⁶ geometry" withdrawn 2026-12-15: T3R lives on S³, B−L is read from the charges] | PASS | Y = T3R + (B−L)/2 for all 8 S⁶ states |
+| G16 | Y = K₃ + (B−L)/2 consistent assignment [was "fully geometric"; geometric origin of B−L is open, G97] | PASS | Right-handed generation + CPT conjugates correct |
+| G17 | Q = T3L + Y; ΣQ=0 | PASS | All 32 states; electric charge assembled from S³ isospin labels and B−L read from the charges (origin of B−L open, G97) |
 
 ### NCG Structure (G18–G22)
 
@@ -237,9 +280,9 @@ Hard fences active: sm_derivation_claimed = False.
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
 | G23 | Chirality from gauge sectors | PASS | Witten=0; {D_F,γ_F}=0 |
-| G24 | Blind Spectrum (SO(4)×G₂) | PASS (6/6) | SM content predicted from group theory alone |
+| G24 | Blind Spectrum (SO(4)×G₂) | PASS (6/6) | SM representation content read from group theory alone (representation content only) |
 | G25 | Yukawa Texture (256→16→4) | PASS (6/6) | Exactly 4 params from geometry |
-| G26 | CCM 2006 comparison | PASS | 5/5 correspondences; 3 postulates derived |
+| G26 | CCM 2006 comparison | PASS | 5/5 correspondences with internal reconstructions; the 3 CCM postulates are not derived (corrected 2026-12-15) |
 
 ---
 
@@ -317,7 +360,7 @@ Pre-registered claim: λ² = (n+3/2)² + (m/R)²
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
 | G28 | Spectral action inner fluctuation → SM gauge kinetic terms | PASS | g₂²∝Vol(S⁶)/N_{s6}, g₃²∝Vol(S³)/N_{s3} — cross-spectator effect |
-| G29 | Coupling ratio g₂²/g₃² geometric prediction | PASS | g₂²/g₃² = 15/(16π) ≈ 0.298 at equal unit radii; SM error +4.3% |
+| G29 | Coupling ratio g₂²/g₃² geometric prediction | PASS | g₂²/g₃² = 15/(16π) ≈ 0.298 at equal unit radii; above the M_Z value by 4.2% with this gate's inputs (α_s=0.1180, α_em⁻¹=127.951) and by 4.1% with the preprint inputs (α_s=0.1179, α_em⁻¹=127.955) |
 
 **Unification condition:** ρ₃/ρ₆² = (16π/15)^{1/3} ≈ 1.496 ≈ 3/2 (non-trivial radius ratio for g₂=g₃).  
 **Tom connection:** S³ spin connection ω^{12}=sin(α) in G28 = Tom's SU(2) gauge fields (PMs Section 7.4).
@@ -326,19 +369,22 @@ Pre-registered claim: λ² = (n+3/2)² + (m/R)²
 
 ## Three-Generation Resolution — G67+G73+G74A+G74B
 
-**Status: PROMOTE — N_gen = 3 from geometry + one explicit postulate (updated 2026-07-05): G67-C3 is 2/3 closed (G68); the third channel is a fiber-Spin(8) postulate, proven NOT internally derivable by G102 (c_{so(8)}(g₂)=0) — see Case 7 in TOM_RECONSTRUCTION_ACH_MATRIX.md**
+**Status 2026-12-15: index 1 per channel on S⁶ stands; N_gen = 3 is not established, because elliptic differential internal operators on the closed S³×S⁶ give no net 4D chirality (C252, C253).**
+
+**Former status, superseded: PROMOTE — N_gen = 3 from geometry + one explicit postulate (updated 2026-07-05): G67-C3 is 2/3 closed (G68); the third channel is a fiber-Spin(8) postulate, proven NOT internally derivable by G102 (c_{so(8)}(g₂)=0) — see Case 7 in TOM_RECONSTRUCTION_ACH_MATRIX.md**
 
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
-| G67 | SO(8) triality Z₃ → three independent channels 8_v,8_s,8_c | PASS (25/25) | G₂=Fix(Z₃⊂Aut(𝕆)); each channel carries c₃=2 |
-| G73 | ind(D_{S⁶}⊗S⁻) = 1 per channel × 3 channels = 3 | PROMOTE (29/29) | c₃(S⁻)=χ(S⁶)=2; Â(S⁶)=1; N_gen ≥ 3 |
-| G74A | Lichnerowicz+G₂-Schur: dim ker = 1 EXACTLY | PROMOTE (30/30) | 8/45≪1 (safety 5.625×); G₂-singlet mult=1 |
-| G74B | sign(ind)=+1 → LEFT_HANDED_EXCESS | PROMOTE (31/31) | L=1, R=0 per channel; Z₂ orientation = parity |
+| G67 | SO(8) triality Z₃ → three triality channels 8_v,8_s,8_c (independence open, G102) | PASS (25/25) | G₂=Fix(Z₃⊂Aut(𝕆)); each channel carries c₃=2 |
+| G73 | ind(D_{S⁶}⊗S⁻) = 1 per channel × 3 channels = 3 | PROMOTE (29/29) | c₃(S⁻)=χ(S⁶)=2; Â(S⁶)=1; index sum 3 on the S⁶ factor only (not N_gen) |
+| G74A | Lichnerowicz+G₂-Schur: dim ker = 1 EXACTLY [reason withdrawn 2026-12-15: the preprint says the Lichnerowicz route stays open and Schur alone does not fix the trivial-sector rank; dim ker = 1 now rests on the Casimir bound of rounds 52–56, the explicit 7 block and the explicit rank of round 59, internal certification, external review outstanding. 2026-12-19: dim ker(D⊗S⁻) = 1 for the half-spinor twist also follows classically (D⊗S = d+d*, harmonic forms on S⁶ have dimension 2, each half has index of modulus 1), independent of rounds 52–59; not new, and not a statement about the triality channels] | PROMOTE (30/30) | 8/45≪1 (safety 5.625×, norm estimate only; 2026-12-18: exact ratio on the SU(3)-invariant subspace is 1, 8/45 withdrawn, see docs/S6_SIGN_ROOT_CAUSE_2026-12-18.md); G₂-singlet mult=1 |
+| G74B | sign(ind)=+1 → LEFT_HANDED_EXCESS | PROMOTE (31/31) | L=1, R=0 per channel in the S⁶ sense; the Z₂ orientation sets the sign of this label |
 
-**Physical meaning:** Negative-chirality spinor bundle S⁻ = T^{1,0}S⁶ ⊕ trivial has
+**Meaning on the S⁶ factor (this paragraph was headed "Physical meaning"; the last step to N_gen = 3 does not
+hold for the full S³×S⁶):** Negative-chirality spinor bundle S⁻ = T^{1,0}S⁶ ⊕ trivial has
 c₃(S⁻) = χ(S⁶) = 2. With Â(S⁶) = 1 (since H⁴(S⁶;ℤ) = 0) → ind = 1 per channel.
-Three channels from G₂=Fix(Z₃⊂Aut(𝕆)) acting on SO(8) triality → N_gen = 3.
-G₂-equivariance + Schur: kernel is a G₂-singlet, multiplicity = 1 EXACTLY.
+Three channels from G₂=Fix(Z₃⊂Aut(𝕆)) acting on SO(8) triality → index sum 3 on the S⁶ factor (not N_gen; the third channel is a postulate, G102).
+G₂-equivariance + Schur: kernel is a G₂-singlet, multiplicity = 1 EXACTLY. [Reason corrected 2026-12-15: the multiplicity on the trivial sector is fixed by the explicit rank computation (round 59), not by Schur alone; see the row G74A above.]
 
 ---
 
@@ -425,7 +471,11 @@ Pending Tom reply to: message explaining our S³ spin connection result.
 
 **Goal:** Determine whether exp(−λ/ρ₆²) in the effective potential can be derived geometrically.
 
-**Result:** EXHAUSTED — no mechanism found. λ = FREE_COUPLING_PARAMETER.
+**Corrected 2026-12-16.** The mechanisms examined in G83–G86B did not derive the factor, and λ_np stays a free
+coupling parameter. This is not an exhaustive closure (`null_results/INDEX.md`, META-C1): the wrapped-S³ channel
+(Round 63, 2026-07-15) is a candidate with a free coefficient.
+
+**Result (superseded wording):** EXHAUSTED — no mechanism found. λ = FREE_COUPLING_PARAMETER.
 
 | Gate(s) | Mechanism class | Result |
 |---------|----------------|--------|
@@ -435,9 +485,13 @@ Pending Tom reply to: message explaining our S³ spin connection result.
 | G86A | Dual-modulus T∝ρ₆^α (ALL α∈[−4,8]) | **Structural theorem: I=Γ(d/2)/T^{d/2}~ρ₆^{-3α} always** |
 | G86B | Warp factor Ω(y) on S⁶ | Trivial (Hopf lemma) / power-law+free Q / circular [VERIFIED] |
 
-**Meaning:** The factor exp(−λ/ρ₆²) is phenomenological. Its physical origin lies in non-perturbative
-effects (D-brane instantons with S_inst~Vol/g_s, or gaugino condensation W~exp(−3S/8π²g²)) — both
-requiring a UV completion beyond the geometric framework studied here.
+**Meaning (corrected 2026-12-16):** in this repository the factor exp(−λ_np/ρ₆²) is phenomenological, because its
+coefficient is not derived. The wrapped-S³ channel (Round 63) is a candidate inside the geometry with a free
+coefficient; D-brane instantons and gaugino condensation are UV options that were not computed here.
+
+*Superseded wording:* "Its physical origin lies in non-perturbative effects (D-brane instantons with
+S_inst~Vol/g_s, or gaugino condensation W~exp(−3S/8π²g²)) — both requiring a UV completion beyond the geometric
+framework studied here."
 
 **Hard fence:** λ = FREE_COUPLING_PARAMETER in any paper or claim from this project.
 
@@ -445,10 +499,10 @@ requiring a UV completion beyond the geometric framework studied here.
 
 ## Open Questions
 
-1. **Three generations** — N_gen=3 CONDITIONAL, not resolved (updated 2026-07-15, was stale since 2026-06-22): G73+G74A+G74B establish ind=1 per channel and dim ker=1 internally certified (external review outstanding); the "×3 channels" step depends on gate G67-C3, which G102 (2026-07-05) proved is NOT internally derivable — it requires an external Spin(8) fiber-symmetry postulate (see `L3B_SPIN8_INTERFACE_SPEC.md`). SM left-handed chirality (sign of index) is unconditional. See gate table above and `preprint.tex` §sec:open for the current, correct framing.
+1. **Number of generations and 4D chirality** — open (2026-12-15). N_gen = 3 is not established: the S⁶ index is 1 per channel, the third channel is a postulate, and sign(ind) is a six-dimensional chirality only (C252, C253; top box). (2026-12-19: dim ker(D⊗S⁻) = 1, half-spinor twist, is classical, Hodge theory + index; it says nothing about the channels and does not change this item.) *Superseded text of 2026-07-15:* N_gen=3 CONDITIONAL, not resolved: G73+G74A+G74B establish ind=1 per channel and dim ker=1 internally certified (external review outstanding); the "×3 channels" step depends on gate G67-C3, which G102 (2026-07-05) proved is NOT internally derivable — it requires an external Spin(8) fiber-symmetry postulate (see `L3B_SPIN8_INTERFACE_SPEC.md`). SM left-handed chirality (sign of index) is unconditional. See gate table above and `preprint.tex` §sec:open for the current, correct framing. *(End of the superseded text of 2026-07-15. Its sentence on "SM left-handed chirality" is withdrawn; the current framing is the one at the start of this item.)*
 2. **Majorana mass** for right-handed neutrino
-3. **λ coupling** — TRACK B COMPLETE: free parameter, non-perturbative origin. No geometric derivation found (G83–G86B exhausted).
-4. **Canonical mass scale** — requires normalized 4D reduction, `M4/Ms`, and the full two-modulus Hessian.
+3. **λ coupling** — free parameter (lambda_np): not derived in the mechanisms examined (G83–G86B); the wrapped-S³ channel (Round 63) stays a candidate with a free coefficient (corrected 2026-12-16).
+4. **Canonical mass scale** [WITHDRAWN 2026-12-20 (W1): the minimum it is evaluated at] — the canonical reduction along the constrained path gives 0.198% (preprint, G91, internal); still conditional on that path and on λ, and the full two-modulus Hessian and `M4/Ms` remain open.
 5. **Uplift origin** — G77 proves algebraic viability only; `p` and the microscopic source of `D` remain free.
 
 ---
@@ -472,4 +526,4 @@ tom_s3_spinor_toy/
 
 ---
 
-*Updated 2026-06-22 (footer wording corrected 2026-07-15 — see Open Questions item 1 above; this footer previously said "N_gen=3 EXACTLY," predating G102). CSDR 5/5 + N_gen=3 CONDITIONAL (G73-G74B established, G67-C3 open per G102) + SM chirality + G62 zero-fit + Track B λ-map EXHAUSTED (G83-G86B). 2217 tests as of 2026-06-22; 2516 collected as of 2026-07-15 (independent pytest reproduction, `reports/PROJECT_360_ROUND3_SYNTHESIS.md`). For resume: `git checkout main && python -m pytest tests/ -q`.*
+*Footer of 2026-06-22, superseded on N_gen and chirality by the box of 2026-12-15 at the top, and on "λ-map EXHAUSTED" by the note of 2026-12-16 in the Track B section; "G62 zero-fit" is withdrawn (W1, 2026-12-20). Updated 2026-06-22 (footer wording corrected 2026-07-15 — see Open Questions item 1 above; this footer previously said "N_gen=3 EXACTLY," predating G102). CSDR 5/5 + N_gen=3 CONDITIONAL (G73-G74B established, G67-C3 open per G102) + SM chirality + G62 zero-fit + Track B λ-map EXHAUSTED (G83-G86B). 2217 tests as of 2026-06-22; 2516 collected as of 2026-07-15 (independent pytest reproduction, `reports/PROJECT_360_ROUND3_SYNTHESIS.md`). For resume: `git checkout main && python -m pytest tests/ -q`.*

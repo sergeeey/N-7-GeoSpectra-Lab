@@ -1,3 +1,6 @@
+> **Correction notice (2026-12-24).** Rows that rely on N_gen = 3, on ρ_min ≈ 1.179 or on κ = √(7/6) rest on claims that are
+> not established or withdrawn (C252, C253; W1, 2026-12-20). They are kept as written.
+
 # Pearl Registry
 
 Unexpected but testable insights from experiments.

@@ -20,7 +20,7 @@ This repository contains two independent research projects on compact geometries
 |---|---|---|
 | **Geometry** | S³×S¹ finite lattice | S³×S⁶ spectral triple |
 | **Method** | Eigensolver + IPR / r-stat | Index theory (Atiyah-Singer) + exact arithmetic |
-| **Verdict** | `DISCRETIZATION_SENSITIVE` | Exact S⁶ index (=1), internally-certified 1D kernel — but the full S³×S⁶ operator has **no zero mode** for the round/Levi-Civita S³ construction actually used (KT-8, 2026-07-17); N_gen=3 is **not yet established** as a physical result |
+| **Verdict** | `DISCRETIZATION_SENSITIVE` | Exact S⁶ index (=1), internally-certified 1D kernel — but the full S³×S⁶ operator has **no zero mode** for the round/Levi-Civita S³ construction actually used (KT-8, 2026-07-17), and on a closed S³×S⁶ the net 4D chirality is zero for any elliptic differential operator (C253, 2026-11-25); N_gen=3 is **not a result of this project** |
 | **Key result** | 7.07× signal; geometry-agnostic | ind(D_{S⁶}⊗S⁻)=1 per channel — a mathematical index, not yet shown to be a massless 4D fermion mode |
 | **Tests** | ~500 regression tests | **2500+ tests** (fractions.Fraction, zero float ops; 2512 passed/4 skipped independently reproduced 2026-07-15) |
 | **Directory** | `cc_toy_lab/`, `scripts/`, `tests/` | [`tom_s3_spinor_toy/`](tom_s3_spinor_toy/) |
@@ -31,11 +31,37 @@ This repository contains two independent research projects on compact geometries
 **Track B** constructs an exact Atiyah-Singer index computation on the S⁶ factor
 of S³×S⁶ geometry, with an internally-certified one-dimensional local kernel:
 - G73: ind(D_{S⁶}⊗S⁻) = 1 per triality channel
-- G74A: Lichnerowicz gap + G₂-Schur → dim ker = 1 on every non-trivial sector
-  (certified); trivial-component rank = 1 verified by three independent internal
+- rounds 52–56 and an explicit 7 block: no kernel on any non-trivial sector
+  (certified); kernel of dimension 1 on the trivial sector: rank = 1 verified by three independent internal
   routes incl. a closed-form analytic derivation (Round 59, 2026-07-14);
   external review outstanding (L4B, see below)
-- G74B: sign(ind) = +1 → left-handed excess → SM chirality label
+- G74B: sign(ind) = +1 → excess of one *six-dimensional* chirality in the kernel of
+  the S⁶ operator. Until 2026-12-15 this line read "left-handed excess → SM chirality
+  label"; that reading is withdrawn, see the status correction below
+
+**Status correction (2026-12-15): no net 4D chirality on a closed S³×S⁶ from elliptic differential operators.**
+KT-8 below says that the full operator has no zero mode for one choice of S³
+connection. Two later results are stronger and replace the "candidate escape route"
+wording at the end of that paragraph:
+- C253: on a smooth closed manifold of odd dimension every elliptic differential
+  operator has index 0, for any bundle, connection, torsion or warping (a standard
+  theorem, applied here). S³×S⁶ has dimension 9.
+- C252: for one 13D Dirac field with a factorised reduction (premises P1–P5 listed
+  there), every internal zero mode gives one left-handed and one right-handed 4D field
+  in the same representation. Equal total numbers alone would be compatible with the
+  Standard Model; the equal representations are what excludes it (they follow from premise P4,
+  the same gauge action on both chiralities). The same statement for the general closed space,
+  with gauge groups acting by isometries, is our inference from the fixed-point form of the index
+  theorem, not taken from a source.
+
+A torsion on S³ can therefore create zero modes, but not an excess of left-handed
+over right-handed ones. The S⁶ index of 1 stays correct as a statement about the S⁶
+operator; it does not count 4D generations. Not covered by these results: a boundary,
+singular defects, walls in the 4D directions, orbifolds, non-elliptic operators, other
+dimensions; a mod-2 invariant under a reality condition is not examined. These
+are separate architectures, and results for them are not evidence for the closed
+S³×S⁶. Sources: `tom_s3_spinor_toy/docs/CYCLE_C252_C256_CLOSURE.md` and the two
+`decision.md` files named there. The paragraphs below are kept as the dated record.
 
 **Blocking gap, tool-and-literature-verified (KT-8, 2026-07-17):** the physical
 claim requires a zero mode of the *full* nine-dimensional internal Dirac
@@ -50,7 +76,8 @@ demonstrated massless 4D fermion. A torsion-deformed S³ connection provides a
 mathematical (not physical) candidate escape route: the obstruction is
 removable at computable parameter values, but no physical principle is known
 for selecting them over the standard connection used elsewhere in this
-project. See `reports/PROJECT_360_ROUND3_SYNTHESIS.md` (KT-8 through KT-11)
+project. [Superseded 2026-12-15: this route gives equal numbers of left- and
+right-handed modes, see the correction above.] See `reports/PROJECT_360_ROUND3_SYNTHESIS.md` (KT-8 through KT-11)
 and `tom_s3_spinor_toy/preprint.tex` §Open Problems for full derivations.
 
 **Dimension correction:** the total spacetime dimension of the ansatz actually
@@ -59,13 +86,14 @@ conflated a spinor representation's dimension with a spacetime dimension count.
 No consistent 13-dimensional parent theory is claimed (standard supergravity
 is capped at 11D).
 
-**Open dependency (honestly flagged in G67/G68/G73 themselves, independent of
-the KT-8 gap above):** even granting a resolution of KT-8, the "×3 channels ⟹
+**Open dependency (flagged in G67/G68/G73 themselves, independent of
+the KT-8 and C252/C253 results above):** even on an architecture that allows net chirality, the "×3 channels ⟹
 N_gen=3" step assumes three geometrically distinct octonion-multiplication
 channels (L_p, R_p, T_p) each appear in the S³×S⁶ Dirac action — gate
 **G67-C3, 2/3 closed**. G68 (2026-06-21) proves L and R are genuinely
 inequivalent Clifford(0,7) representations (pseudoscalar Ω_L=+I≠Ω_R=−I). The
-third (vector, 8_v) channel remains open, needs G72/Tom input. G44 (2026-06-20)
+third (vector, 8_v) channel is not derivable inside this construction (G102,
+2026-07-05); it is a postulate. G44 (2026-06-20)
 shows G₂ (S⁶'s isotropy group) cannot distinguish the three SO(8) triality reps
 by G₂-content alone (8_v≅8_s≅8_c as G₂-modules) — the same fact G73 uses, for a
 different purpose. See `TOM_RECONSTRUCTION_ACH_MATRIX.md` Case 7 for the full
@@ -146,31 +174,37 @@ See [`tom_s3_spinor_toy/`](tom_s3_spinor_toy/) for full details and 2210 tests
 different scope, not a discrepancy).
 
 - **ind(D_{S⁶}⊗S⁻) = 1 per triality channel exactly** (G73, PROMOTE 29/29) — a
-  mathematical index on the S⁶ factor alone. **"N_gen = 3" is NOT yet an
+  mathematical index on the S⁶ factor alone. **"N_gen = 3" is not an
   established physical result:** the full internal Dirac operator on S³×S⁶ has
   no zero mode for the round Levi-Civita S³ construction actually used (KT-8,
-  2026-07-17, tool-and-literature-verified three times) — see "Status
-  correction" below
-- **dim ker = 1, internally certified:** Lichnerowicz spectral gap + G₂-Schur
-  certify no extra zero modes on every non-trivial isotypic component (G74A +
-  `20260713-round52`→`round56` general bound, PROMOTE); the trivial-component
+  2026-07-17, tool-and-literature-verified three times), and other connections on
+  the closed S³×S⁶ give no net chirality (C252, C253) — see "Status correction
+  (2026-12-15)" above
+- **dim ker = 1** (classical: Hodge theory and the index theorem, noted 2026-12-19; also
+  internally certified by the route below): no zero modes on any non-trivial isotypic
+  component (explicit 7 block and the general Casimir bound of
+  `20260713-round52`→`round56`; the earlier "Lichnerowicz gap + G₂-Schur" reasoning of G74A
+  does not by itself prove it, see preprint §sec:kernel); kernel of dimension 1 on the
+  trivial sector; the trivial-component
   rank = 1 is verified by three independent internal routes — a from-scratch
   reimplementation blind to the original code, a full-fibre completeness +
   Hermiticity audit, and a closed-form analytic derivation (the amplitude IS
   the Killing-spinor Dirac eigenvalue −√3; twisting correction vanishes by rep
   theory) — see `tom_s3_spinor_toy/experiments/20260714-round59-trivial-rank-certification/`;
   external review outstanding (L4B in `tom_s3_spinor_toy/preprint.tex` Open Problems)
-- **SM chirality:** sign(ind) = +1 → net left-handed excess, unconditional; all
-  three modes purely left-handed under the same internally-certified L4B rank
-  result above (G74B, PROMOTE 31/31)
-- **SM fermion content:** 3+3̄+1+1 per generation from three independent routes — SO(8) triality (G67), CSDR on G₂/SU(3) (G69), SO(4)×G₂ rep theory (G24)
+- **Chirality on S⁶ only:** sign(ind) = +1 → the kernel of D_{S⁶}⊗S⁻ has one
+  six-dimensional chirality, under the same internally-certified L4B rank result
+  above (G74B, PROMOTE 31/31). Corrected 2026-12-15: this item was titled "SM
+  chirality" and called the excess unconditional. On the closed S³×S⁶ it does not
+  become a 4D chirality (C252, C253)
+- **SM fermion content:** 3+3̄+1+1 for one generation's worth of representation content and not as massless 4D fields, from three independent routes — SO(8) triality (G67), CSDR on G₂/SU(3) (G69), SO(4)×G₂ rep theory (G24)
 - **Exact arithmetic:** `fractions.Fraction` throughout — zero floating-point operations in the core index chain
 
 Track B does NOT: claim S³×S⁶ is the physical compactification; derive the SM
 gauge group; fix coupling constant λ (free parameter, enforced by test suite);
 **establish that the full internal Dirac operator has a zero mode (KT-8:
 it provably does not, for the round Levi-Civita S³ construction used here)**;
-claim the ansatz is 10-dimensional (it is 13-dimensional, 4+3+6).
+establish 4D chirality or a number of generations (C252, C253); claim the ansatz is 10-dimensional (it is 13-dimensional, 4+3+6).
 
 ---
 
@@ -273,7 +307,7 @@ Source modules: `cc_toy_lab/{geometry, spectral, radion, topology, controls, dis
 | Full technical status report | [`tom_s3_spinor_toy/RESEARCH_STATUS_REPORT.md`](tom_s3_spinor_toy/RESEARCH_STATUS_REPORT.md) |
 | Preprint abstract (T1/T2 theorems) | [`tom_s3_spinor_toy/preprint_abstract.md`](tom_s3_spinor_toy/preprint_abstract.md) |
 | 24 falsified approaches (null results) | [`tom_s3_spinor_toy/null_results/INDEX.md`](tom_s3_spinor_toy/null_results/INDEX.md) |
-| N_gen=3 core calculation | [`tom_s3_spinor_toy/experiments/20260621-g73-three-channel-dirac/`](tom_s3_spinor_toy/experiments/20260621-g73-three-channel-dirac/) |
+| S⁶ index calculation (formerly "N_gen=3 core calculation") | [`tom_s3_spinor_toy/experiments/20260621-g73-three-channel-dirac/`](tom_s3_spinor_toy/experiments/20260621-g73-three-channel-dirac/) |
 
 ---
 

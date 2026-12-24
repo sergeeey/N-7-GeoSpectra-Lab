@@ -80,11 +80,11 @@ def build_result() -> dict[str, Any]:
 
     supported_claims = [
         {
-            "claim": "The repository supports a phenomenological spectral compactification toy model with derived SM-like structure.",
+            "claim": "The repository supports a phenomenological spectral compactification toy model whose spinor on S^3 x S^6 has the representation content of one SM generation; N_gen = 3 is not established (2026-12-15).",
             "evidence": [
-                _evidence(sources["readme"], "The product geometry"),
+                _evidence(sources["readme"], "representation content of **one generation**"),
                 _evidence(sources["readme"], "32-component spinor = 1 SM generation"),
-                _evidence(sources["readme"], "dim ker = 1 EXACTLY → N_gen = 3"),
+                _evidence(sources["readme"], "N_gen=3 is **not established**"),
             ],
         },
         {
@@ -305,7 +305,7 @@ def render_markdown(result: dict[str, Any]) -> str:
     lines.append("## What the current repository supports")
     lines.append("")
     lines.append("- A phenomenological spectral compactification toy model.")
-    lines.append("- A derived SM-like one-generation structure from S^3 × S^6.")
+    lines.append("- The representation content of one SM generation on S^3 × S^6 (N_gen = 3 is not established).")
     lines.append("- Exact N_gen = 3 from the G73/G74A/G74B chain.")
     lines.append("- Exact Dirac-only status for the current right-handed neutrino branch.")
     lines.append("- Lambda is tracked as FREE_COUPLING_PARAMETER, not as a derived quantity.")

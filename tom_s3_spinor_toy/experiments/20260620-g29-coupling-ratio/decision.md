@@ -65,3 +65,14 @@ predicts the coupling hierarchy correctly at tree level.
   15 = 3×5, 16 = 2⁴ — both from spinor dimensions and volumes of S³/S⁶.
 - Next check: compare at M_Planck where quantum gravity may fix ρ₃/ρ₆² = 1 exactly.
 - `next_check: 2026-07-20` (after conference submission)
+
+## Note 2026-12-16: which number the "Error" line means (text above kept as written)
+
+- The script computes SM = 0.286450 from its own inputs (alpha_em^-1 = 127.951,
+  sin^2 theta_W = 0.23122, alpha_s = 0.1180) and prints a gap of +4.2%. The "4.3%" and
+  "0.2862" strings in the script and the "4.3%" above were typed by hand and do not follow
+  from that computation.
+- `preprint.tex` now quotes the inputs of its RGE section (127.955, 0.23122, 0.1179):
+  SM = 0.286684, gap +4.1%. The earlier "4.0%" came from rounding SM to 0.287.
+- With the preprint inputs, alpha_s = 0.1179 -/+ 0.0009 moves the gap to about 3.3% / 4.9%.
+- The verdict is unchanged. `test_g29` bounds the gap at 4.5% and was not edited.

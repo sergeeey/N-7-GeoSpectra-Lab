@@ -59,7 +59,7 @@
     Email: \texttt{sergeikuch80@gmail.com}}
 }
 
-\date{July 2026}
+\date{July 2026; chirality statements corrected December 2026}
 
 \maketitle
 
@@ -70,27 +70,33 @@ postulated triality channel, from an exact Atiyah--Singer computation on the
 $S^6$ factor. For the stated direct-product $S^3\times S^6$ Dirac operator with
 twisting only on $S^6$, the positive $S^3$ spectral gap prevents these modes
 from becoming zero modes of the full internal operator (\S\ref{sec:open},
-``full-operator zero-mode gap''); a modified full-operator construction is
-therefore required before this mechanism supports a four-dimensional fermion
-interpretation. The gauge-structure and fermion-quantum-number results below
+``full-operator zero-mode gap''). Changing the connection on $S^3$ can create zero modes
+but not net four-dimensional chirality: on the closed nine-dimensional $S^3\times S^6$
+the index of every elliptic differential operator is zero, for any bundle, connection or
+torsion, and under the premises listed in \S\ref{sec:open} (``net chirality'') left- and
+right-handed modes carry the same gauge representations. A four-dimensional
+chiral interpretation needs a different architecture. The gauge-structure and fermion-quantum-number results below
 should be read at the level of this $S^6$-factor mechanism, not as an
-established 4D physical spectrum. By identifying the
-spin connection with gauge fields (following Lawrence~\cite{Lawrence2022}), we obtain
-the gauge group $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ geometrically;
-the $\mathrm{U}(1)_{B-L}$ factor needed to complete the Pati--Salam algebra is identified
+established 4D physical spectrum. Following Lawrence~\cite{Lawrence2022} we relate
+gauge fields to the internal geometry. $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ are
+isometries of $S^3$. $\mathrm{SU}(3)$ appears on $S^6=G_2/\mathrm{SU}(3)$ as a subgroup of the
+isometries that contains the holonomy of the canonical connection, while the Levi-Civita spin
+connection of the round $S^6$ takes values in $\mathrm{SO}(6)$; identifying this
+$\mathrm{SU}(3)$ with colour is a choice of the construction, not a derivation
+(\S\ref{sec:framework}). The $\mathrm{U}(1)_{B-L}$ factor needed to complete the Pati--Salam algebra is identified
 from fermion charge content rather than from the isometry group directly, with its
 geometric origin left open (\S\ref{sec:open}). The full electric charge formula
-$Q = T_{3L} + (B{-}L)/2$ then follows, with all 32 spinor states matching one SM
-generation. The gauge coupling ratio
+$Q = T_{3L} + T_{3R} + (B{-}L)/2$ then follows, with all 32 spinor states matching one SM
+generation (representation content only). The gauge coupling ratio
 $g_2^2/g_3^2 = 15/(16\pi)$ at equal radii agrees with the SM value at $M_Z$
-within 4.0\%; running this ratio via one-loop SM RGE to the theory's own predicted
+within 4.1\% of its value at $M_Z$ (for $\alpha_s(M_Z)=0.1179$); running this ratio via one-loop SM RGE to the theory's own predicted
 scale $M_s$ instead gives a value $\approx 3.4\times$ away from the geometric
 prediction, stable to $0.2\%$ across current PDG uncertainty, indicating the
 $M_Z$-scale agreement is a near-electroweak-scale coincidence rather than a
 scale-consistent match (\S\ref{sec:coupling}). The KO-dimension~6 spectral triple structure
 $\mathcal{A}_F = \CC\oplus\HH\oplus M_3(\CC)$ is not separately postulated
-fermion-by-fermion: its representation content matches the geometrically-derived
-SM quantum numbers on $S^3\times S^6$, though the algebra itself remains an input
+fermion-by-fermion: its representation content matches the SM quantum numbers read
+from the $S^3\times S^6$ spinor decomposition (with $B{-}L$ read from the charges), though the algebra itself remains an input
 reconstructed to match the known CCM structure. The Yukawa
 parameter count reduces to~4 via SU(3)-orbit degeneracy on~$S^6$.
 A geometric obstruction (Theorem~\ref{thm:yukawa-deg}) shows that all
@@ -112,16 +118,18 @@ We \emph{conjecture} $N_{\mathrm{gen}}=3$ from the $G_2 =
 permutes three $\mathrm{SO}(8)$ representations $\mathbf{8}_v, \mathbf{8}_s,
 \mathbf{8}_c$, each expected to carry $\ind=1$. Making this three-channel argument
 rigorous --- in particular, proving independence of their index contributions ---
-is left as an open problem (\S\ref{sec:open}).
+is left as an open problem (\S\ref{sec:open}). The conjecture concerns the count on the
+$S^6$ factor; it cannot become a number of four-dimensional generations on the closed
+$S^3\times S^6$ under those premises.
 Theorem~\ref{thm:elb3} proves that the $G_2$-equivariant path to channel independence
 is ruled out: $E_v\cong E_s\cong E_c$ as $G_2$-equivariant bundles on $S^6$;
 distinguishing the channels requires $\mathrm{Spin}(8)$ fibre symmetry.
 
-The sign $\mathrm{sign}(\ind)=\mathrm{sign}(c_3)=+1$ gives a left-handed zero-mode
-excess of the twisted $S^6$-factor operator $D_{S^6}\otimes S^-$, fixing a discrete
-chirality label with a single input: the $S^6$ orientation. Whether this excess
-survives as an actual zero mode of the full internal operator on $S^3\times S^6$ is
-addressed below and shown not to, for the product ansatz used throughout this paper.
+The sign $\mathrm{sign}(\ind)=\mathrm{sign}(c_3)=+1$ gives an excess of one
+six-dimensional chirality among the zero modes of the twisted $S^6$-factor operator
+$D_{S^6}\otimes S^-$, a discrete label with a single input: the $S^6$ orientation. It is
+not a four-dimensional chirality: the excess does not survive in the full internal
+operator on $S^3\times S^6$, as shown below.
 
 Proposition~T1 (structural) closes five mechanism classes for single-bundle
 $N_{\mathrm{gen}}$ selection: the $\chi$-lemma ($H^2=H^4=0$ forces $c_1=c_2=0$,
@@ -139,22 +147,24 @@ the full operator decouples exactly as $D_{\mathrm{full}}^2 = D_{S^3}^2\otimes
 \S\ref{sec:open}, ``full-operator zero-mode gap''), so the untwisted $S^3$ factor's strictly positive
 spectral floor $(3/2\rho_3)^2$ survives unconditionally: $\ker D_{\mathrm{full}}=0$
 regardless of the $S^6$-factor's twisted index. The three-channel index computation
-is therefore an exact statement about $D_{S^6}\otimes S^-$ alone, not --- without a
-further physical ingredient acting on the $S^3$ factor --- about a massless 4D
-fermion mode of the full construction.
+is therefore an exact statement about $D_{S^6}\otimes S^-$ alone, not about a massless 4D
+fermion mode of the full construction. A further ingredient on the $S^3$ factor could
+supply massless modes, but on the closed product it supplies them in left--right pairs.
 
-The compactification radius $\rho_6$ is fixed at $\rho_{\min}\approx 1.179$ (in
-string units) by a zero-fit condition: Casimir and flux contributions to
-$V(\rho_3,\rho_6)$ balance at a minimum with moduli-to-KK mass ratio
-$m_{\mathrm{mod}}/m_{KK}\approx 2\%$ and $\kappa=\rho_{\min}/\rho_6^*=\sqrt{7/6}$
-analytically ($n=\dim S^6=6$). This is a zero-fit prediction: $\rho_{\min}$ is determined by the Casimir--flux
-balance with no free parameter adjusted to match it; the coupling ratio $C=g_2/g_3$
-enters through~$\rho_6^*$ but does not shift~$\rho_{\min}$. The coupling $\lambda$ in the non-perturbative
+Earlier versions of this work stated a zero-fit prediction of the compactification radius,
+$\rho_{\min}\approx 1.179$ (string units) with $\kappa=\rho_{\min}/\rho_6^*=\sqrt{7/6}$ and a
+moduli-to-KK mass ratio built on it. That statement is withdrawn. A recheck of the
+four-dimensional Einstein frame shows that the integrated potential scales as the inverse square
+of the internal volume, not its inverse, and that the potential used omits the internal curvature
+(\S\ref{sec:moduli}). The classical equations with three- and six-form flux do admit
+$\mathrm{AdS}_4\times S^3\times S^6$ solutions; they have no separation between the AdS radius and
+the internal radii, and their stability beyond homogeneous modes is not checked. The coupling $\lambda$ in the non-perturbative
 potential $V_{\mathrm{np}}\sim e^{-\lambda/\rho_6^2}$ has no geometric or spectral
 derivation found to date: a systematic search over geometric and spectral mechanisms
 (G83--G86B) on the physical compactification trajectory $\rho_3\propto\rho_6^2$ found
-none that reproduce a $\rho_6$-dependent $e^{-\lambda/\rho_6^2}$; one channel
-(wrapped-$S^3$ brane instantons) remains open and uncomputed.
+none that reproduce a $\rho_6$-dependent $e^{-\lambda/\rho_6^2}$; the last channel
+(wrapped-$S^3$ brane instantons) has since been computed and gives a minimum only for a free
+coefficient (\S\ref{sec:open}).
 The coupling $\lambda$ is a free parameter with non-perturbative origin.
 \end{abstract}
 
@@ -173,8 +183,8 @@ alone. Extra-dimensional compactifications typically leave the generation count 
 free parameter determined by the topology of the compact space; string constructions
 require specific brane configurations or flux choices; and the noncommutative geometry
 approach of Connes, Chamseddine, and Marcolli~\cite{CCM2006} takes the algebra
-$\mathcal{A}_F = \CC\oplus\HH\oplus M_3(\CC)$ --- which encodes three generations ---
-as an axiom rather than deriving it from first principles.
+$\mathcal{A}_F = \CC\oplus\HH\oplus M_3(\CC)$
+as an axiom (with the number of generations an input to the finite Hilbert space) rather than deriving it from first principles.
 
 In this paper we present a candidate mathematical construction in which the
 per-channel index $\ind=1$ is obtained as an exact integer from the
@@ -182,7 +192,10 @@ Atiyah--Singer index theorem on $S^6 = G_2/\mathrm{SU}(3)$, proved identically f
 all three $G_2=\mathrm{Fix}(\mathbb{Z}_3)$ triality channels
 (Section~\ref{sec:three-channels}); we \emph{conjecture} the three-generation count
 $N_{\mathrm{gen}}=3$ from these three channels, conditional on their physical
-independence (\S\ref{sec:open}, item L3b), without using SM fermion data as input.
+independence (\S\ref{sec:open}, item L3b); the choice of $S^6$ among nearly-K\"ahler spaces used the target count
+(\S\ref{sec:uniqueness}). This is a
+count on the $S^6$ factor only; a four-dimensional count also needs an architecture with
+net chirality (\S\ref{sec:open}, ``net chirality'').
 We build on the Kaluza--Klein framework of Lawrence~\cite{Lawrence2022}, who established
 that in product manifolds the spin connection of the compact factor acts as a gauge
 potential (demonstrated for $\mathrm{U}(1)$ in six dimensions and $\mathrm{SO}(3)\cong
@@ -190,20 +203,21 @@ potential (demonstrated for $\mathrm{U}(1)$ in six dimensions and $\mathrm{SO}(3
 internal
 product $S^3\times S^6$ (together with the four-dimensional external spacetime, a
 thirteen-dimensional product ansatz overall --- \S\ref{sec:open}, ``Total dimension is
-13, not 10''): the $S^3$ spin connection yields $\mathrm{SU}(2)_L\times
-\mathrm{SU}(2)_R$ from the bi-invariant metric on $S^3$ (isometry group $\mathrm{SO}(4)
-\cong \mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$), while the $G_2$ holonomy of
-$S^6=G_2/\mathrm{SU}(3)$ provides $\mathrm{SU}(3)_c$ --- together giving the Pati--Salam
-gauge algebra. The fermion quantum numbers for one generation emerge from the spinor
+13, not 10''): the isometry group of the bi-invariant metric on $S^3$,
+$\mathrm{SO}(4)\cong(\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R)/\ZZ_2$, provides the
+$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ factors. On $S^6=G_2/\mathrm{SU}(3)$ we
+identify the isotropy group $\mathrm{SU}(3)$ with $\mathrm{SU}(3)_c$; this identification is
+assumed, not derived from the Levi-Civita connection (\S\ref{sec:framework}). With it one
+has the three non-abelian factors used below. The representation content of one generation is read from the spinor
 decomposition under $\mathrm{SO}(4)\times G_2$.
 The topological constraints $c_1(S^6) = c_2(S^6) = 0$ --- forced by
-$H^2(S^6;\ZZ) = H^4(S^6;\ZZ) = 0$ --- act as a discrete geometric selection
-principle within the string landscape: they single out $S^6 = G_2/\mathrm{SU}(3)$
-uniquely from the four compact homogeneous nearly-K\"{a}hler 6-manifolds
-(\S\ref{sec:uniqueness}), realising $S^6$ as a \emph{geometric attractor} for
-compactifications that fix the SM fermion quantum numbers without free
-parameters, with $N_{\mathrm{gen}} = 3$ conjectured from the triality structure,
-conditional on channel independence (\S\ref{sec:open}, item L3b).
+$H^2(S^6;\ZZ) = H^4(S^6;\ZZ) = 0$ --- hold on $S^6$, but also on
+$S^3\times S^3$, so they do not by themselves select a manifold. Among the four compact homogeneous
+nearly-K\"{a}hler 6-manifolds, $S^6 = G_2/\mathrm{SU}(3)$ is singled out by $\chi=2$ together with
+the $G_2$ isometry (\S\ref{sec:uniqueness}); the value $\chi=2$ was chosen to match the desired
+count, so this is a consistency statement and not a selection by dynamics, with $N_{\mathrm{gen}} = 3$ conjectured from the triality structure,
+conditional on channel independence (\S\ref{sec:open}, item L3b) and only as a count on the
+$S^6$ factor.
 
 The key observation is that $S^6 = G_2/\mathrm{SU}(3)$ admits a $G_2$-equivariant
 almost-complex structure $J$, and the negative-chirality spinor bundle
@@ -226,10 +240,12 @@ meaningful multiplicity, remains open --- Theorem~\ref{thm:elb3}
 (\S\ref{sec:bundle-obstruction}) shows this cannot be settled by any
 $G_2$-equivariant construction and requires $\mathrm{Spin}(8)$ fibre symmetry as
 external physical input (\S\ref{sec:open}, item L3b). The sign $\mathrm{sign}(\ind)=+1$ places the
-zero mode in $D^+$ (left-handed), geometrically fixing the chirality of the weak
-interaction.
+zero mode in $D^+$. This is a chirality with respect to $S^6$; it does not fix the
+chirality of the weak interaction, because elliptic differential internal operators on the
+closed $S^3\times S^6$ give no net four-dimensional chirality (\S\ref{sec:open}, ``net
+chirality'').
 
-Alongside the generation-counting result (Track~A), we map the space of possible
+Alongside the $S^6$ index result, we map the space of possible
 geometric origins for the gauge coupling $\lambda$ in the non-perturbative stabilization
 potential $V_{\mathrm{np}}\sim e^{-\lambda/\rho_6^2}$ (Track~B). Dimensional analysis
 (Buckingham Pi theorem) constrains any $\lambda$ derivable purely from $S^3\times S^6$
@@ -239,16 +255,17 @@ physical compactification trajectory $\rho_3\propto\rho_6^2$ (slope~2, establish
 analysis alone does not rule out a geometric $\lambda$. A systematic search over
 geometric and spectral mechanisms (G83--G86B) found none that reproduce
 $e^{-\lambda/\rho_6^2}$ on this trajectory; one candidate channel (wrapped-$S^3$ brane
-instantons, $a=3$) remains open and uncomputed (\S\ref{sec:lambda}). The coupling
+instantons, $a=3$) has since been computed and yields a minimum only for a free coefficient
+(\S\ref{sec:lambda}, \S\ref{sec:open}). The coupling
 $\lambda$ is therefore treated as a free phenomenological parameter with
 non-perturbative origin.
 
 \textbf{Paper organization.} Section~\ref{sec:framework} reviews the Lawrence~\cite{Lawrence2022}
-framework and extends it to $S^3\times S^6$. Section~\ref{sec:ngen} proves $\ind=1$ per generation slot via the twisted Dirac index
+framework and extends it to $S^3\times S^6$. Section~\ref{sec:ngen} proves $\ind=1$ per channel via the twisted Dirac index
 and states the $N_{\mathrm{gen}}=3$ conjecture from triality.
-Section~\ref{sec:kernel} establishes the chirality result and discusses the open
-kernel-count problem. Section~\ref{sec:moduli} presents the modulus stabilization and radius prediction.
-Section~\ref{sec:lambda} proves the $\lambda$-dimensional obstruction. Section~\ref{sec:discussion}
+Section~\ref{sec:kernel} establishes the six-dimensional chirality of the $S^6$ zero modes and discusses the open
+kernel-count problem. Section~\ref{sec:moduli} presents the modulus stabilization ansatz and the withdrawal of its radius prediction.
+Section~\ref{sec:lambda} states what dimensional analysis does and does not fix for $\lambda$. Section~\ref{sec:discussion}
 compares to prior work and discusses open problems.
 
 %% ================================================================
@@ -267,24 +284,34 @@ $\to$ $\mathrm{SO}(3)\cong\mathrm{SU}(2)$ gauge group. Lawrence explicitly notes
 extending to $\mathrm{SU}(3)$ would require embedding in $\mathrm{U}(4)$ and is left for
 future work~\cite{Lawrence2022}; a later preprint restates this explicitly as the open
 question of $\mathrm{SU}(3)$'s embedding in $\mathrm{SU}(4)\cong\mathrm{SO}(6)$ and why
-only $\mathrm{SU}(3)$ is gauged~\cite{Lawrence2023}. The construction below answers this
-for the specific case $S^6=G_2/\mathrm{SU}(3)$.
+only $\mathrm{SU}(3)$ is gauged~\cite{Lawrence2023}. This paper does not answer that
+question: for $S^6=G_2/\mathrm{SU}(3)$ the restriction to $\mathrm{SU}(3)$ is assumed
+below.
 
-We extend this mechanism to $S^3\times S^6$. The $S^3$ factor has isometry group
-$\mathrm{SO}(4)\cong\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ from its bi-invariant
-round metric, giving two independent $\mathrm{SU}(2)$ gauge factors. The $S^6=G_2/\mathrm{SU}(3)$
-factor contributes $\mathrm{SU}(3)_c$ via its $G_2$ holonomy ($G_2$ contains $\mathrm{SU}(3)$
-as the structure group of $T^{1,0}S^6$). Together, the spin connections of $S^3\times S^6$
-yield the gauge algebra $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$
-directly from the isometry group $\mathrm{Iso}(S^3\times S^6)=\mathrm{SO}(4)\times\mathrm{SO}(7)$.
-The $\mathrm{U}(1)_{B-L}$ factor needed to complete the Pati--Salam algebra
+We consider this mechanism on $S^3\times S^6$. The $S^3$ factor has isometry group
+$\mathrm{SO}(4)\cong(\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R)/\ZZ_2$ from its bi-invariant
+round metric, giving two $\mathrm{SU}(2)$ gauge factors. For $S^6$ the same mechanism gives
+more than $\mathrm{SU}(3)$: the round metric has isometry group $\mathrm{SO}(7)$, and the
+Levi-Civita spin connection takes values in $\mathrm{SO}(6)$ (gate G10, this work).
+$\mathrm{SU}(3)$ enters in three related but different ways: as the isotropy group of the
+presentation $S^6=G_2/\mathrm{SU}(3)$ (the presentation $\mathrm{SO}(7)/\mathrm{SO}(6)$ of the
+same sphere has isotropy $\mathrm{SO}(6)$); as a group containing the holonomy of the
+canonical connection of $G_2/\mathrm{SU}(3)$, whose curvature takes values in
+$\mathfrak{su}(3)$; and as the subgroup of $\mathrm{SO}(6)$ preserving the almost complex
+structure $J$ together with the complex volume form (gate G10b, an algebraic embedding
+only). None of these is by itself a four-dimensional gauge group, and no
+computation in this work reduces the gauge fields of either mechanism to $\mathrm{SU}(3)$.
+The algebra $\mathfrak{su}(3)_c\oplus\mathfrak{su}(2)_L\oplus\mathfrak{su}(2)_R$ used below is
+therefore a subalgebra of $\mathfrak{so}(4)\oplus\mathfrak{so}(7)$ selected by assumption.
+The kernel computations for $S^6$ in this paper use the Levi-Civita connection, not the
+canonical one.
+Whether the $\mathrm{U}(1)_{B-L}$ factor needed to complete the Pati--Salam algebra
 $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\times\mathrm{U}(1)_{B-L}$ is
-\emph{not} itself an isometry of $S^3\times S^6$: an internal check (gate G97, this work)
-finds no $\mathrm{SU}(4)$ subgroup in $\mathrm{Iso}(S^3\times S^6)$, so the $B-L$ charge
-cannot be embedded via $\mathrm{SU}(4)_{\mathrm{PS}}\simeq\mathrm{SO}(6)$ as an isometry
-generator. $\mathrm{U}(1)_{B-L}$ is instead identified below (\S\ref{sec:weinberg}) from
-the fermion charge content, and its geometric origin from the isometry group directly is
-left open (\S\ref{sec:open}).
+realised by an isometry acting on the fermion zero modes is open. An earlier internal
+check (gate G97, this work), made with the isometries reached through $G_2$, found no
+$B-L$ generator; $\mathfrak{so}(7)$ as a whole does contain a $\mathfrak{u}(1)$ commuting
+with $\mathfrak{su}(3)$. $\mathrm{U}(1)_{B-L}$ is identified below
+(\S\ref{sec:weinberg}) from the fermion charge content (\S\ref{sec:open}).
 
 \subsection{Standard Model fermion content for one generation}
 \label{sec:sm-content}
@@ -308,10 +335,11 @@ quantity from an $\mathrm{SU}(3)$-harmonic decomposition; corrected here --- the
 two are, by direct construction, the identical operator, internal verification,
 experiment \texttt{20260717-round93-charge-operator-representation-lift}, this
 work).
-Both $T_{3L}$ and $Y$ are geometric invariants. The charge sum over one generation vanishes:
+$T_{3L}$ and $T_{3R}$ are isometry labels on $S^3$; $Y$ also contains $B{-}L$, which is read
+from the charge content and whose geometric origin is open (\S\ref{sec:open}). The charge sum over one generation vanishes:
 $\sum_\alpha Q_\alpha = 0$.
 
-\textbf{Anomaly cancellation.} The geometric hypercharge assignment $Y = K_3 + (B{-}L)/2$
+\textbf{Anomaly cancellation.} The hypercharge assignment $Y = K_3 + (B{-}L)/2$
 passes all gauge anomaly conditions per generation (verified symbolically):
 \begin{align}
   [\mathrm{Grav}]^2\,\mathrm{U}(1)_Y &: \textstyle\sum Y = 0, \\
@@ -335,8 +363,8 @@ $g_2^2/g_3^2 = 15/(16\pi)$ (\S\ref{sec:coupling}):
 
 \textbf{Right-handed neutrinos.} The spinor decomposition contains exactly one neutral
 singlet ($Y=0$, $\mathrm{SU}(3)_c$ singlet, $\mathrm{SU}(2)_L$ singlet) per generation ---
-the right-handed neutrino $\nu_R$. For $N_{\mathrm{gen}}=3$ this gives exactly three $\nu_R$
-states, geometrically mandated.
+the quantum numbers of the right-handed neutrino $\nu_R$. If three generations were
+established, this would give three $\nu_R$ states.
 
 \subsection{NCG spectral triple structure}
 \label{sec:ncg}
@@ -353,9 +381,14 @@ standard CCM axioms with:
   \item $\mathcal{H}_F$ --- the 32-dimensional SM NCG Hilbert space for one generation.
   \item $D_F$ --- the finite Dirac operator with Yukawa structure; $J_F^2=+1$,
         $\{J_F,\gamma_F\}=0$, $[D_F,J_F]=0$. These three relations are verified
-        explicitly; the identification of the resulting sign triple with
-        KO-dimension~6 follows CCM~\cite{CCM2006} and is not independently
-        derived here.
+        explicitly. CCM~\cite{CCM2006}'s own Definition~2.7 and Eq.~(2.19) state,
+        for their own $N=3$-generation $\mathcal{H}_F$, that this exact sign triple
+        --- $J_F^2=1$, $J_F\gamma_F=-\gamma_F J_F$, together with $J_F$ commuting with
+        the Dirac operator --- is ``characteristic of KO-dimension equal to 6 modulo
+        8,'' using an $(\varepsilon,\varepsilon',\varepsilon'')$ convention identical
+        in ordering to the one used here; the KO-dimension~6 identification is thus
+        checked against CCM's own primary-source statement of the sign triple,
+        not merely asserted by analogy (internal verification, this work).
   \item \textbf{4 free Yukawa parameters}: the $\mathrm{SU}(3)$-orbit structure of $S^6$
         restricts Yukawa couplings to 4 independent real parameters --- the same count as
         CCM~\cite{CCM2006} at GUT scale.
@@ -368,10 +401,11 @@ couples to fermion generations but not to the color sector.
 \label{sec:coupling}
 
 The spectral action $\Tr f(D^2/\Lambda^2)$ on $S^3\times S^6$ produces gauge kinetic terms
-with coupling squared proportional to the inverse volume of the cycle threaded:
+with coupling squared proportional to the inverse volume of the \emph{spectator} factor (the
+factor on which the gauge fluctuation does not live):
 \begin{equation}
-  g_2^2 \propto \frac{1}{\Vol(S^3)} = \frac{1}{\rho_3^3}, \qquad
-  g_3^2 \propto \frac{1}{\Vol(S^6)} = \frac{1}{\rho_6^6}.
+  g_2^2 \propto \frac{1}{\Vol(S^6)} \propto \frac{1}{\rho_6^6}, \qquad
+  g_3^2 \propto \frac{1}{\Vol(S^3)} \propto \frac{1}{\rho_3^3}.
 \end{equation}
 Their ratio at the natural equal-radii normalization $\rho_3=\rho_6=1$ (string-scale units) is:
 \begin{equation}
@@ -380,8 +414,11 @@ Their ratio at the natural equal-radii normalization $\rho_3=\rho_6=1$ (string-s
   \;\xrightarrow{\;\rho_3=\rho_6=1\;}\;
   \frac{15}{16\pi} \approx 0.298.
 \end{equation}
-The SM value at $M_Z$ (PDG 2022) is $g_2^2/g_3^2\approx 0.287$, a $+4.0\%$ gap from
-the geometric prediction, naturally attributed to RGE running from $M_{KK}$ down to $M_Z$.
+With $\alpha_{\rm em}^{-1}(M_Z)=127.955$, $\sin^2\theta_W=0.23122$ and
+$\alpha_s(M_Z)=0.1179$ (the inputs of the running below) the SM value at $M_Z$ is
+$g_2^2/g_3^2\approx 0.2867$; the geometric value is $4.1\%$ higher. Shifting $\alpha_s$ by
+$\pm 0.0009$ moves this figure between about $3.3\%$ and $4.9\%$. The gap is attributed
+here to RGE running from $M_{KK}$ down to $M_Z$.
 
 \textbf{RGE matching constraint.} One-loop SM running ($b_3=-7$, $b_2=-19/6$, $\overline{\rm MS}$
 scheme) constrains $M_{KK}$: the ratio~$15/(16\pi)$ is reproduced at
@@ -389,7 +426,7 @@ $M_{KK}\approx 130\,\mathrm{GeV}$ if only SM particle content is active below $M
 For $M_{KK}>130\,\mathrm{GeV}$ the one-loop ratio rises rapidly --- $0.362$ at $1\,\mathrm{TeV}$,
 $0.430$ at $10\,\mathrm{TeV}$ --- so a realistic intermediate-scale $M_{KK}$ requires threshold
 corrections or new particle content between $M_{KK}$ and $M_Z$. The near-coincidence of
-$15/(16\pi)\approx 0.298$ with the measured $M_Z$ value $0.287$ is a near-electroweak-scale
+$15/(16\pi)\approx 0.298$ with the measured $M_Z$ value $0.287$ (rounded) is a near-electroweak-scale
 coincidence, not a precision GUT-scale prediction.
 
 \textbf{Quantifying the mismatch at the geometric scale (internal verification, experiment
@@ -400,7 +437,7 @@ $M_s\approx 1.78\times 10^{17}\,\mathrm{GeV}$ (gate GA2). Running the same one-l
 \emph{forward} from $M_Z$ to $M_s$ gives $g_2^2/g_3^2(M_s)\approx 1.01$ --- a factor of
 $\approx 3.4$ away from the geometric prediction $15/(16\pi)\approx 0.298$, stable to $0.2\%$
 across the current PDG uncertainty on $\alpha_s(M_Z)$. This is a substantially larger
-discrepancy than the $+4.0\%$ gap at $M_Z$ suggests: the two couplings very nearly meet
+discrepancy than the $4.1\%$ gap at $M_Z$ suggests: the two couplings very nearly meet
 ($g_2^2/g_3^2\to 1$) around $M_s$ under pure SM running (the well-known approximate,
 non-supersymmetric unification region), while the geometric prediction is scale-independent.
 Reconciling the two requires either a substantial threshold correction or new intermediate-scale
@@ -426,21 +463,26 @@ Pati--Salam, consistent with an intermediate-scale compactification substantiall
 $M_{\mathrm{GUT}}\approx 10^{16}\,\mathrm{GeV}$.
 
 \textit{Caveat (sharpened per G97):} The assumption $g_{\mathrm{SU}(4)}=g_3$ is not merely
-a simplification pending computation: an internal check of the isometry group
-$\mathrm{Iso}(S^3\times S^6)=\mathrm{SO}(4)\times\mathrm{SO}(7)$ (gate G97, this work)
-finds that $\mathrm{SU}(4)$ itself is not present among the isometries at all --- only
-$\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (Pati--Salam without the
-$\mathrm{U}(1)_{B-L}$ factor) is realized this way. The $B-L$ generator required for the
-full Pati--Salam embedding and the $Y=T_{3R}+(B{-}L)/2$ formula used here would need to
-arise from field content (fermion zero-mode charges) rather than from the isometry group
-directly; determining this requires input beyond the present construction (open, pending
-collaboration with T.~Lawrence, see \S\ref{sec:open}). The Weinberg-angle estimate above
+a simplification pending computation: no $\mathrm{SU}(4)$ gauge sector acting on the
+fermion zero modes has been derived. The Lie algebra $\mathfrak{so}(7)$ contains
+$\mathfrak{so}(6)\cong\mathfrak{su}(4)$, but it is not established that these isometries
+act on the zero modes as the Pati--Salam $\mathrm{SU}(4)$, nor that $B{-}L$ is realised
+this way (gate G97 counted only the isometries reached through $G_2$). The
+$Y=T_{3R}+(B{-}L)/2$ formula used here takes $B{-}L$ from the fermion charges; its
+gauge origin requires input beyond the present construction (open, see
+\S\ref{sec:open}). The Weinberg-angle estimate above
 should accordingly be read as illustrative pending this input, not as a computation with
 a well-defined completion path.
 
 %% ================================================================
-\section{\texorpdfstring{$N_{\mathrm{gen}}=3$}{Ngen=3} from the Twisted Dirac Index}
+\section{The Twisted Dirac Index on \texorpdfstring{$S^6$}{S6} and the Conjectured Count of Three}
 \label{sec:ngen}
+
+\textbf{Scope (added December 2026).} In this section and in \S\ref{sec:kernel}, zero modes
+are zero modes of the twisted operator on $S^6$, chirality is six-dimensional chirality,
+and $N_{\mathrm{gen}}$ is the sum of the $S^6$ indices over the three postulated channels.
+On the closed $S^3\times S^6$ this sum is not a number of four-dimensional generations
+(\S\ref{sec:open}, ``net chirality'').
 
 \subsection{Geometry of \texorpdfstring{$S^6 = G_2/\mathrm{SU}(3)$}{S6=G2/SU(3)}}
 \label{sec:geom-S6}
@@ -515,7 +557,7 @@ contributes:
   \tag{Lemma L2}
 \end{equation}
 
-\subsection{Three triality channels and \texorpdfstring{$N_{\mathrm{gen}}=3$}{Ngen=3}}
+\subsection{Three triality channels and the conjectured count \texorpdfstring{$N_{\mathrm{gen}}=3$}{Ngen=3}}
 \label{sec:three-channels}
 
 The $\ZZ_3$ triality automorphism cyclically permutes:
@@ -540,11 +582,11 @@ Since $\ZZ_3$ acts unitarily, its eigenspaces are mutually orthogonal:
   \tag{Lemma L3}
 \end{equation}
 Orthogonality guarantees linear independence of $\psi^{(0)},\psi^{(1)},\psi^{(2)}$. The total
-zero-mode count is:
+zero-mode count on the $S^6$ factor is:
 \begin{equation}
-  \boxed{N_{\mathrm{gen}} = \sum_{\alpha=0,1,2}\ind(D^{(\alpha)}) = 3\times 1 = 3.}
+  \sum_{\alpha=0,1,2}\ind(D^{(\alpha)}) = 3\times 1 = 3.
 \end{equation}
-This count is exact per channel (not a lower bound) \emph{conditional on} the three
+This sum is a conjectural count of generations, not an established $N_{\mathrm{gen}}$. It is exact per channel (not a lower bound) \emph{conditional on} the three
 channels being independent (L3b, open; see \S\ref{sec:open}).
 The per-channel indices~\eqref{eq:l3partial} are proved; channel independence requires
 $\mathrm{Spin}(8)$-level input (Theorem~\ref{thm:elb3}, \S\ref{sec:bundle-obstruction},
@@ -606,8 +648,8 @@ obstruction theorem (experiment E-L3B, this work).
 \end{proof}
 
 If the compactification setup preserves $\mathrm{Spin}(8)$ as an internal fibre symmetry,
-the three zero modes are $\mathrm{Spin}(8)$-invariantly orthogonal and $N_{\mathrm{gen}}=3$
-follows; confirming this physical input is the remaining open component of L3
+the three zero modes are $\mathrm{Spin}(8)$-invariantly orthogonal and the $S^6$ count
+$3\times 1=3$ follows; confirming this physical input is the remaining open component of L3
 (\S\ref{sec:open}).
 
 \subsection{Uniqueness of the mechanism}
@@ -623,26 +665,28 @@ These inputs select $S^6$ uniquely within the class of compact homogeneous nearl
 \textbf{Classification.} Butruille~\cite{Butruille2005} proved that the complete list of
 compact homogeneous nearly K\"ahler 6-manifolds consists of exactly four spaces:
 \begin{enumerate}
-  \item $S^6 = G_2/\mathrm{SU}(3)$ --- isometry group $G_2$, $\chi=2$
-  \item $S^3\times S^3 = \mathrm{SU}(2)^3/\mathrm{SU}(2)_{\mathrm{diag}}$ --- isometry
-        $\mathrm{SO}(4)^2$, $\chi=0$
-  \item $\mathbb{CP}^3 = \mathrm{Sp}(2)/(\mathrm{U}(1)\times\mathrm{Sp}(1))$ --- isometry
-        $\mathrm{SU}(4)$, $\chi=4$
-  \item $\mathrm{SU}(3)/\mathrm{U}(1)^2$ (complete flag) --- isometry $\mathrm{SU}(3)$, $\chi=6$
+  \item $S^6 = G_2/\mathrm{SU}(3)$ --- homogeneous under $G_2$, $\chi=2$
+  \item $S^3\times S^3 = \mathrm{SU}(2)^3/\mathrm{SU}(2)_{\mathrm{diag}}$ --- homogeneous
+        under $\mathrm{SU}(2)^3$, $\chi=0$
+  \item $\mathbb{CP}^3 = \mathrm{Sp}(2)/(\mathrm{U}(1)\times\mathrm{Sp}(1))$ --- homogeneous
+        under $\mathrm{Sp}(2)$, $\chi=4$
+  \item $\mathrm{SU}(3)/\mathrm{U}(1)^2$ (complete flag) --- homogeneous under
+        $\mathrm{SU}(3)$, $\chi=6$
 \end{enumerate}
 
 \textbf{Triality selects $S^6$.} The triality automorphism $\ZZ_3\subset\mathrm{Aut}(\mathrm{SO}(8))$
-requires the isometry group to contain $G_2=\mathrm{Fix}(\ZZ_3)$. Only $S^6$ has $G_2$
-isometry among the four NK6 spaces.
+requires the symmetry group to contain $G_2=\mathrm{Fix}(\ZZ_3)$. Only $S^6$ is
+homogeneous under $G_2$ among the four NK6 spaces.
 
-\textbf{Index constraint selects $S^6$.} For $\ind=1$ per channel and $N_{\mathrm{gen}}=3$
-total, we need $\chi(M_6)=2$. Of the four NK6 spaces, only $S^6$ satisfies this:
+\textbf{Index constraint selects $S^6$.} For $\ind=1$ per channel and a conjectured count of $3$
+in total, we need $\chi(M_6)=2$. Of the four NK6 spaces, only $S^6$ satisfies this:
 $\chi(S^3\!\times\! S^3)=0$, $\chi(\mathbb{CP}^3)=4$, $\chi(\mathrm{SU}(3)/\mathrm{U}(1)^2)=6$.
 
 This contrasts with string compactification on Calabi--Yau threefolds, where $N_{\mathrm{gen}}$
 is determined by $|\chi(CY_3)|/2$ and requires a specific topological choice from the landscape
-of $\sim\!10^{500}$ known $CY_3$ geometries. Our mechanism selects $N_{\mathrm{gen}}=3$ from
-a list of four.
+of $\sim\!10^{500}$ known $CY_3$ geometries. Here the condition $\chi(M_6)=2$ was read off from
+the desired value $N_{\mathrm{gen}}=3$, so it identifies $S^6$ among four spaces but does
+not predict the number three.
 
 \begin{remark}[Topological identity $c_3 = 2N_{\mathrm{gen}}$]
 The total top Chern class satisfies:
@@ -659,8 +703,13 @@ independent.
 \label{sec:kernel}
 
 The index $\ind=1$ per channel is a difference $\dim\ker(D^+)-\dim\ker(D^-)$. To conclude
-the zero-mode count is \emph{exactly}~1 (not merely $\geq 1$), we need two arguments:
-a Bochner--Lichnerowicz spectral bound (L4A, open problem) and a $G_2$-equivariant
+the zero-mode count is \emph{exactly}~1 (not merely $\geq 1$), one may argue classically
+(Hodge theory and the index theorem, resolution in \S\ref{sec:lichnerowicz}). The
+representation-theoretic route followed below is independent of that and needs two arguments:
+a spectral statement on the non-trivial isotypic components (the Bochner--Lichnerowicz
+route, L4A, was not completed; the statement itself follows classically from Hodge theory and
+the index theorem, see the resolution in \S\ref{sec:lichnerowicz}, and is also obtained
+below from the Casimir bound and an explicit $\mathbf 7$ block) and a $G_2$-equivariant
 kernel count (L4B). The Kostant--Parthasarathy formula rigorously establishes a spectral
 gap on every \emph{non-trivial} $G_2$-isotypic component \emph{for Kostant's cubic Dirac
 operator}; for the physically relevant Levi-Civita operator, this has now been directly
@@ -672,10 +721,13 @@ the kernel dimension depends on the rank of a specific linear map
 $D^+|_{\mathbf{1}}:\CC^2\to\CC^1$ that is \emph{not} determined by the global index alone:
 both rank~0 ($\dim\ker=2$) and rank~1 ($\dim\ker=1$) are compatible with
 $\ind(D^+_{S^-})=1$, since the index of any linear map between spaces of dimension~2
-and~1 equals $2-1=1$ regardless of rank. Settling this rank is therefore a genuinely
-open sub-problem (L4B, open), distinct from and in addition to L4A.
+and~1 equals $2-1=1$ regardless of rank. This rank is therefore a separate
+question (L4B), distinct from and in addition to L4A; it has been computed and internally
+certified as rank~1, with external review outstanding (\S\ref{sec:schur}). For the
+half-spinor twist with the Levi-Civita connection, rank~0 is excluded by the classical
+argument of \S\ref{sec:lichnerowicz}.
 
-\subsection{Lichnerowicz--Weitzenb\"ock bound (L4A --- open problem)}
+\subsection{Lichnerowicz--Weitzenb\"ock bound (L4A --- record of an attempted route)}
 \label{sec:lichnerowicz}
 
 The Weitzenb\"ock identity for the twisted operator $(D_{S^6}\otimes S^-)^2$ is:
@@ -710,13 +762,41 @@ subspace is $|{-}5/2|/(R/4)=1$, not the estimated $8/45\approx 0.178$, an unreco
 tension between the norm bound and the exact computation. An initial attempt to read the
 $-5/2$ eigenvalue as mechanistically explaining the already-known zero mode of $D^2$ on
 this subspace (the two eigenvalues cancel exactly, $5/2-5/2=0$) was tested and did not
-survive review: the corresponding eigenvectors of $D^2$ and $F_{S^-}$ are different,
-non-parallel vectors, so matching eigenvalues alone does not establish a causal
-mechanism. Extending the spectral computation to the remaining 14 fibre dimensions, and
-reconciling the exact spectrum with a rigorous Bochner--Lichnerowicz argument for
-$\dim\ker=1$, remain open. \textbf{(L4A, open)}
+survive review at the time: the eigenvectors of $D^2$ and $F_{S^-}$ appeared to be
+different, non-parallel vectors.
 
-\subsection{\texorpdfstring{$G_2$}{G2}-equivariance and Kostant--Parthasarathy formula (L4B --- partially resolved; rank open)}
+\textbf{Correction (2026-12-18).} That non-parallelism, together with a trace-free
+residual $K=\bigl(\begin{smallmatrix}0&4/3\\4&0\end{smallmatrix}\bigr)$ of
+$D^2-\nabla^*\nabla-F_{S^-}$ on the invariant subspace, was produced by a sign error in the
+structure-constant term of the code's spin-connection curvature (the error is in the
+numerical model, not in the formula above). With the corrected sign, the curvature of the
+model equals a constant multiple of $E_pE_q$ for all fifteen pairs (constant curvature,
+$c=-1/6$, $R/4=5/2$); on the 2-dimensional invariant subspace
+$D^2-\nabla^*\nabla-F_{S^-}=\tfrac52\,\mathrm{Id}$ and $K=0$; the $-5/2$ eigenvector of
+$F_{S^-}$ and the zero eigenvector of $D^2$ are parallel, and the two operators commute
+on that subspace. This does not by itself establish a mechanism for $\dim\ker=1$. On the
+full 16-dimensional fibre the same difference is not scalar in the constant-coefficient
+fibre model, because of an isotropy term that vanishes exactly on
+$\mathrm{SU}(3)$-invariant fibre vectors; on genuine section spaces (Peter--Weyl blocks of
+$G_2$ for the representations of dimension 1, 7 and 14, with the derivative along $G_2/\mathrm{SU}(3)$ included)
+the difference equals $\tfrac52\,\mathrm{Id}$ to numerical precision. Internal computation,
+one independent blind review (it did not run the code), external review outstanding;
+the original numbers are retained in the experiment's earlier logs and scripts.
+Extending to all irreducible $G_2$-representations, and a rigorous
+Bochner--Lichnerowicz argument for $\dim\ker=1$, were not carried out.
+
+\textbf{Resolution (2026-12-19): the statement is classical.} With the Levi-Civita connection
+on both factors, $S\otimes S$ is the complexified exterior bundle and the $S$-twisted Dirac
+operator is $d+d^*$. The splitting $S=S^+\oplus S^-$ of the twist factor is parallel, so
+$\ker(D\otimes S^+)\oplus\ker(D\otimes S^-)$ is the space of harmonic forms, of complex
+dimension $b_0+b_6=2$. The two indices have modulus~1 (their sum is the signature index, $0$
+in dimension~6, and their difference is $\chi(S^6)=2$ up to sign), hence each kernel has
+dimension exactly~1, counted over both chiralities of the spinor factor. This holds for any
+Riemannian metric on $S^6$. It is not a new result and says nothing about four-dimensional
+chirality or $N_{\mathrm{gen}}$. Checked internally with one blind AI review of the argument;
+external review outstanding.
+
+\subsection{\texorpdfstring{$G_2$}{G2}-equivariance and Kostant--Parthasarathy formula (L4B --- rank internally certified; external review outstanding)}
 \label{sec:schur}
 
 Since $D_{S^6}\otimes S^-$ is $G_2$-equivariant, the Peter--Weyl decomposition of
@@ -876,7 +956,7 @@ review of that computation remains outstanding.} With rank$(D^+|_{\mathbf 1})=1$
 \end{align}
 The kernel of the twisted Dirac operator
 $D^+_{S^-}$ is exactly one-dimensional, and combined with L3 (three independent triality
-channels, open problem), this gives $N_{\mathrm{gen}}=3\times 1=3$. For transparency we
+channels, open problem), this would give a count of $3\times 1=3$ on the $S^6$ factor only. For transparency we
 record the excluded contingency: had the rank been $0$, $\dim\ker(D^+_{S^-})=2$ and the
 zero-mode count per channel, and everything downstream of it (Lemma L5 chirality below,
 the Yukawa degeneracy argument of \S\ref{sec:yukawa-deg}), would have needed re-derivation
@@ -886,17 +966,23 @@ vanishing rigorously; the exact trivial-sector kernel dimension rests on the cer
 computation above.
 \end{corollary}
 
-\subsection{Left-handed chirality (Lemma L5)}
+\subsection{Six-dimensional chirality of the zero modes (Lemma L5)}
 \label{sec:chirality}
 
-\begin{lemma}[Geometric chirality, L5 --- unconditional net asymmetry; full statement under the certified L4B rank]\label{lem:chirality}
-  The net chirality is left-handed: $\mathrm{sign}(\ind)=+1$ forces a left-handed excess
-  among the three Dirac zero modes $\psi^{(\alpha)}$ ($\alpha\in\{v,s,c\}$), unconditionally.
+\textbf{Correction (December 2026).} Earlier versions read the sign of this index as the
+left-handedness of the weak interaction. That reading is withdrawn. The lemma concerns the
+chirality operator of $S^6$, and ``left-handed'' below is a label for the kernel of
+$D^+_{S^-}$. On the closed $S^3\times S^6$ the corresponding four-dimensional modes, if any
+exist, come in left--right pairs (\S\ref{sec:open}, ``net chirality'').
+
+\begin{lemma}[Chirality on $S^6$, L5 --- net asymmetry; full statement under the certified L4B rank]\label{lem:chirality}
+  For a fixed orientation of $S^6$, $\mathrm{sign}(\ind)=+1$ forces an excess of $D^+$
+  zero modes (labelled left-handed) among the three Dirac zero modes $\psi^{(\alpha)}$
+  ($\alpha\in\{v,s,c\}$) of the $S^6$ operator.
   With the L4B rank result ($\dim\ker(D^+|_{\mathbf 1})=1$, \S\ref{sec:kernel}, verified by
   explicit computation with independent internal certification; external review
-  outstanding), all three zero modes are purely left-handed. Either way, the chirality
-  of the weak interaction is fixed by the orientation of $S^6$ up to a single $\ZZ_2$
-  choice; no additional discrete inputs are required.
+  outstanding), all three zero modes lie in $D^+$. The label changes with the
+  orientation of $S^6$, a single $\ZZ_2$ choice.
 \end{lemma}
 
 The sign of the index determines which chirality carries zero modes:
@@ -906,24 +992,19 @@ The sign of the index determines which chirality carries zero modes:
 A positive index means $\dim\ker(D^+)>\dim\ker(D^-)$, \emph{regardless} of the L4B
 trivial-sector rank: $\ind=1>0$ forces a net left-handed excess whether the trivial-sector
 rank is $0$ or $1$. With the verified $\dim\ker(D^-)=0$ (rank$=1$, computed and internally
-certified, see \S\ref{sec:kernel}), all three zero modes are in $D^+$ --- they are
-\textbf{left-handed} --- and this is the version carried through the rest of the paper.
+certified, see \S\ref{sec:kernel}), all three zero modes are in $\ker D^+$
+(``left-handed'' in the $S^6$ sense above), and this is the version carried through the rest of the paper.
 The excluded rank$=0$ contingency would have given a subdominant right-handed partner
 ($\dim\ker(D^-)=1$) alongside two left-handed modes,
-still giving the correct net chiral asymmetry but not the clean ``all three purely
-left-handed'' picture stated here. Matching the $S^6$ orientation
-convention to the SM convention for $\mathrm{SU}(2)_L$, the left-handed Dirac zero mode
-corresponds to the left-handed SM fermion doublet.
-
-The geometry fixes the chirality of the weak interaction up to a single $\ZZ_2$ choice:
-the orientation of $S^6$. Standard orientation $\to$ standard-model chirality. No additional
-discrete inputs are required.
+still giving the same net asymmetry on $S^6$ but not the clean ``all three purely
+left-handed'' picture stated here. No correspondence with the left-handed SM fermion
+doublet follows.
 
 \textbf{Summary:} The index theorem gives $\ind=1$ per channel with
-$\mathrm{sign}(\ind)=+1$ --- a net left-handed excess is geometrically determined (proved,
-independent of L4B). The Kostant--Parthasarathy formula rigorously rules out zero modes on
+$\mathrm{sign}(\ind)=+1$ --- a net excess of one $S^6$ chirality, proved
+independently of L4B for a fixed orientation. The Kostant--Parthasarathy formula rigorously rules out zero modes on
 every non-trivial $G_2$-isotypic component \emph{for Kostant's cubic Dirac operator}; for the
-Levi-Civita operator used for the physical zero-mode count, this has now been directly verified
+Levi-Civita operator used for the $S^6$ zero-mode count, this has now been directly verified
 for the two smallest (most exposed) non-trivial representations, $\rho=\mathbf{7}$ (established)
 and $\rho=\mathbf{14}$ (strongly supported by direct computation, and now additionally
 certified --- along with every other nontrivial representation --- by the general bound
@@ -934,8 +1015,10 @@ independent internal certification --- see \S\ref{sec:kernel} (L4B rank; externa
 outstanding). $\ind=1$ for each of the three SO(8)
 triality channels follows from the $G_2$ branching rule $\mathbf{8}_\alpha|_{G_2}=7\oplus 1$
 (E-L3-PARTIAL, this work; partial L3, proved).
-The conjecture $N_{\mathrm{gen}}=3$ requires the one remaining open problem:
-(i)~linear independence of the three zero modes (L3b, open; \S\ref{sec:open}).
+On the $S^6$ factor the conjecture $N_{\mathrm{gen}}=3$ requires one remaining open problem:
+linear independence of the three zero modes (L3b, open; \S\ref{sec:open}). A
+four-dimensional count requires in addition an architecture with net chirality, which the
+closed $S^3\times S^6$ with an elliptic differential internal operator is not.
 Theorem~\ref{thm:elb3} (\S\ref{sec:bundle-obstruction}) proves the $G_2$-equivariant
 bundles are pairwise isomorphic, so the distinction requires $\mathrm{Spin}(8)$ fibre
 symmetry input.
@@ -1010,23 +1093,40 @@ renormalization). The minimum condition $dV/d\rho_6=0$ is independent of $C$; $\
 only through $C$ and does not develop a restoring force from $V_{\mathrm{total}}$ alone
 (Dine-Seiberg runaway in the $\rho_3$ direction).
 
-\subsection{Zero-fit radius prediction}
+\subsection{Radius of the ansatz potential (prediction withdrawn)}
 \label{sec:moduli-radius}
 
-\begin{proposition}[Analytic radius ratio, G66]\label{prop:kappa}
+\textbf{Recheck of the four-dimensional frame} (experiment
+\texttt{20261220-w1-\allowbreak einstein-\allowbreak frame-\allowbreak recheck}, this work). For
+$M^4\times S^3\times S^6$ with a fixed four-dimensional Planck mass the integrated potential scales
+as the inverse \emph{square} of the internal volume, not its inverse, and the potential
+\eqref{eq:Vtotal} omits the internal curvature. With the frame factor alone the minimum of this
+ansatz moves from $\rho_6=1.179$ to $1.135$ (reading the flux and non-perturbative terms as
+integrated string-frame energies); with the curvature term, at the normalisation used here, there
+is no minimum near it. The values $\rho_{6,\min}=1.179$ as a zero-fit prediction,
+$\kappa=\sqrt{7/6}$ and the moduli mass ratios built on them are therefore withdrawn. The
+classical equations with three- and six-form flux do admit $\mathrm{AdS}_4\times S^3\times S^6$
+solutions (one for each pair of positive charges, including one at $\rho_6=1.179$,
+$\rho_3=0.986\,\rho_6^2$ for a particular choice of charges); they have no separation between the
+AdS radius and the internal radii, and their stability beyond homogeneous modes is not checked.
+The formulas below are kept as a record of the ansatz.
+
+\begin{proposition}[Minimum of the ansatz potential, G66]\label{prop:kappa}
   The ratio $\kappa \equiv \rho_{6,\min}/\rho_6^*$ satisfies
   \[
-    \kappa^2 = \frac{n+1}{n} = \frac{7}{6}, \quad n = \dim(S^6) = 6,
+    \kappa^2 = \frac{n+1}{n} = \frac{7}{6}, \quad n = 6,
   \]
-  to leading order in $u_* = \lambda/(\rho_6^*)^2 \ll 1$.
-  This is a zero-fit result that depends only on the dimension of $S^6$;
-  it is independent of $C = \rho_3^3/\rho_6^6$, $\lambda$, and the Casimir spectrum.
+  to leading order in $u_* = \lambda/(\rho_6^*)^2 \ll 1$, for a potential of the form
+  \eqref{eq:Vtotal} with prefactor $\rho_6^{-2n}$, $n=6$.
+  Here $2n=12$ is the power of $\rho_6$ in that potential; it is not a property of $\dim S^6$
+  (the earlier statement to that effect is withdrawn: the inverse-square frame factor gives
+  $2n=24$ and $\kappa^2=13/12$).
 \end{proposition}
 
 From the minimum condition applied to~(\ref{eq:Vtotal}):
 \begin{equation}
   e^{u_*-u_{\min}} = \frac{n}{n-u_{\min}}, \qquad
-  u \equiv \frac{\lambda}{\rho_6^2},\quad n = \dim(S^6) = 6.
+  u \equiv \frac{\lambda}{\rho_6^2},\quad n = 6 \ (\text{half the power of }\rho_6).
   \label{eq:min-cond}
 \end{equation}
 Expanding in $\varepsilon = u_*/n\approx 0.047$, the leading-order solution is:
@@ -1038,26 +1138,27 @@ Expanding in $\varepsilon = u_*/n\approx 0.047$, the leading-order solution is:
 \end{equation}
 with first correction $\kappa_1 = \sqrt{7/6 + u_*/(2n(n+1))}\approx 1.0817$ (error~0.004\%).
 
-The ratio $\kappa^2=(n+1)/n$ depends only on $n=\dim(S^6)=6$ and is structurally independent
+The ratio $\kappa^2=(n+1)/n$ is set by the power $2n$ and is structurally independent
 of the $S^6$ Dirac spectrum $\{\pm(n+3/2)\}$: the closest rational-power approximation
-$(3/2)^{1/5}\approx 1.0845$ deviates $0.4\%$ from the exact $\sqrt{7/6}=1.0801$. The two
-geometric invariants (moduli gap $\kappa$ and Dirac ground-state gap~$3/2$) arise from
-different mathematical inputs.
+$(3/2)^{1/5}\approx 1.0845$ deviates $0.4\%$ from the exact $\sqrt{7/6}=1.0801$. The ratio
+$\kappa$ of this ansatz and the Dirac ground-state gap~$3/2$ arise from different inputs.
 
-The prediction:
+The minimum of the ansatz potential (not a prediction, see above):
 \begin{equation}
   \boxed{\rho_{6,\min} = \kappa\times\rho_6^* = \sqrt{7/6}\times 1.090 \approx 1.179}
   \tag{G62}
 \end{equation}
-is a zero-fit prediction in the sense that $\rho_{6,\min}$ is independent of $C$;
-once $(\lambda, \rho_6^*)$ are fixed, the modulus position follows. A Casimir one-loop
+is independent of $C$; once $(\lambda, \rho_6^*)$ are fixed, the position of this minimum
+follows. $\rho_6^*$ and the coefficient of $V_{\mathrm{np}}$ (chosen so that $f(\rho_6^*)=0$) are
+inputs. A Casimir one-loop
 correction contributes at $0.24\%$ (G63), shifting $\rho_{6,\min}$ by less than $0.01\%$.
 
 \subsection{Moduli mass and physical scales}
 
-A coordinate-space proxy for the moduli mass in units of $m_{KK}=1/\rho_6$ (G82, G88A):
+The ratios in this subsection are evaluated at the minimum withdrawn above and are kept as a
+record only. A coordinate-space proxy for the moduli mass in units of $m_{KK}=1/\rho_6$ (G82, G88A):
 \begin{equation}
-  m_{\mathrm{mod}}/m_{KK}\big|_{\mathrm{coord}} = (C/1)^{3/2}\times 2.02\% \quad (C_{SM}=0.986).
+  m_{\mathrm{mod}}/m_{KK}\big|_{\mathrm{coord}} = (C/C_{SM})^{3/2}\times 2.025\% \quad (C_{SM}=0.986).
 \end{equation}
 For equal-radii $C=1$: $m_{\mathrm{mod}}/m_{KK}|_{\mathrm{coord}}\approx 2.07\%$.
 
@@ -1066,8 +1167,8 @@ proxy} computed as $\sqrt{V''(\rho_{\min})/m_{KK}^2}$ without canonical field
 normalization. The explicit reduced 4D action has since been derived (internal
 verification, gate G91, this work), giving a closed, frame-consistent ratio
 $m_{\mathrm{mod}}/m_{KK}|_{\mathrm{canon}}\approx 0.198\%$ along the canonical path
-$\rho_3=\rho_6^2$ (\S\ref{sec:lambda}) --- of the same order as, but distinct from, the
-earlier kinetic-path estimate above. This canonical-path value is itself conditional:
+$\rho_3=\rho_6^2$ (\S\ref{sec:lambda}) --- an order of magnitude smaller than, and distinct from, the
+coordinate-space proxy above. This canonical-path value is itself conditional:
 it assumes the constrained path exactly, whereas the physical stabilization mechanism
 identified for $\rho_3$ (brane-instanton, see the $\rho_3$ modulus-stabilization item
 below) recovers this path only approximately, to within $\sim\!4\%$, and the ratio
@@ -1076,7 +1177,7 @@ The estimate should therefore be read as a specific, computed value under stated
 assumptions, not yet a fully frame- and path-independent prediction.
 
 %% ================================================================
-\section{The \texorpdfstring{$\lambda$}{Lambda}-Dimensional Obstruction}
+\section{Dimensional Analysis of \texorpdfstring{$\lambda$}{Lambda}}
 \label{sec:lambda}
 
 \subsection{Buckingham Pi analysis and trajectory constraint}
@@ -1109,7 +1210,8 @@ $\rho_6$-dependent geometric candidate.
 
 \textbf{Note on $\kappa$.}
 The quantity $\kappa=\sqrt{7/6}$ in G66 is the ratio $\rho_{6,\min}/\rho_6^*\approx 1.082$
-(ratio of two $\rho_6$ values on the moduli potential), not the slope $\rho_3/\rho_6$.
+(ratio of two $\rho_6$ values on the ansatz potential, withdrawn as a prediction,
+\S\ref{sec:moduli-radius}), not the slope $\rho_3/\rho_6$.
 The slope-1 argument does not apply to the physical trajectory.
 
 \textbf{Hodge corollary.} By the K\"unneth formula:
@@ -1119,7 +1221,7 @@ The slope-1 argument does not apply to the physical trajectory.
 since $b_3(S^6)=0$ ($S^6$ has no harmonic 3-forms). The harmonic 3-form flux threading $S^3$
 is topologically quantized and scales as $\Vol(S^3)/\Vol(S^6)\propto\rho_3^3/\rho_6^6$.
 
-\subsection{Exhaustive case verification (G83--G86B)}
+\subsection{Cases examined (G83--G86B)}
 
 \begin{table}[h]
 \centering
@@ -1133,7 +1235,7 @@ G86A & Laplace integrals $I=\Gamma(d/2)/T^{d/2}$ & $I\propto\rho_6^{-3\alpha}$ (
 G86B & Warp factor $\Omega(y)$ ansatz & $\Omega=\mathrm{const}$ or polynomial + free $Q$ \\
 \bottomrule
 \end{tabular}
-\caption{Systematic search over geometric mechanisms for $\lambda$ (G83--G86B). The wrapped-$S^3$ instanton channel ($a=3$ in eq.~\eqref{eq:buckingham-pi}) was not computed.}
+\caption{Systematic search over geometric mechanisms for $\lambda$ (G83--G86B). The wrapped-$S^3$ instanton channel ($a=3$ in eq.~\eqref{eq:buckingham-pi}) is not part of this table; it was computed later (\S\ref{sec:open}).}
 \label{tab:lambda-cases}
 \end{table}
 
@@ -1145,9 +1247,11 @@ No geometric derivation of $\lambda$ was found in the mechanisms examined (G83--
         Laplace integrals, and warp-factor ans\"{a}tze all yield power-law or constant
         contributions on the slope-2 physical trajectory --- none reproduce
         $e^{-\lambda/\rho_6^2}$.
-  \item \textbf{Open channel:} Wrapped-$S^3$ instantons
+  \item \textbf{Last channel, computed later:} Wrapped-$S^3$ instantons
         ($\lambda\sim\rho_3^3\sim\rho_6^6$, $a=3$) give $\exp(-c(C')^3\rho_6^3)$
-        via eq.~\eqref{eq:slope2-exp} --- a live $\rho_6$-dependent geometric candidate.
+        via eq.~\eqref{eq:slope2-exp}, a $\rho_6$-dependent geometric candidate. The computation
+        (\S\ref{sec:open}) finds a minimum only for a bounded window of a free coefficient and
+        does not derive $\lambda$.
         A D2-brane instanton wrapping $S^3$ of this type has since been computed for a
         different purpose, $\rho_3$ modulus stabilization (gates G94--G102, this work; see
         \S\ref{sec:open}), but that computation explicitly does not fix $\lambda_{\mathrm{np}}$
@@ -1177,13 +1281,13 @@ The coupling $\lambda$ is treated as a free non-perturbative parameter in this p
 \toprule
 Feature & CCM~\cite{CCM2006} & This work \\
 \midrule
-$N_{\mathrm{gen}}=3$ & \textbf{Postulated} ($\mathcal{A}_F$ axiom) & \textbf{Conjectured} (Atiyah--Singer L2; L3 open) \\
+$N_{\mathrm{gen}}=3$ & \textbf{Postulated} (input to the finite Hilbert space) & \textbf{Not established}: $S^6$ index 1 per channel (L2); L3 open; no net 4D chirality (\S\ref{sec:open}) \\
 SM algebra $\mathcal{A}_F=\CC\oplus\HH\oplus M_3(\CC)$ & Input & Reconstructed, matches $S^3\times S^6$ quantum numbers$^\dagger$ \\
-SM gauge group & Derived from $\mathcal{A}_F$ & $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ from spin connection; $\mathrm{U}(1)_{B-L}$ open$^\ddagger$ \\
-Chirality (L/R asymmetry) & \textbf{Postulated} ($J_F$ finite Dirac) & \textbf{Derived} ($\mathrm{sign}(c_3)=+1$, L5, fixed orientation convention) \\
-Higgs bidoublet $(2,2)_0$ & Input & Derived from $D_F$ Yukawa intertwiner \\
+SM gauge group & Derived from $\mathcal{A}_F$ & \textbf{Not derived}: $\mathrm{SU}(2)_{L,R}$ from $S^3$ isometries, $\mathrm{SU}(3)_c$ chosen inside $\mathrm{SO}(7)$, $\mathrm{U}(1)_{B-L}$ open$^\ddagger$ \\
+Chirality (L/R asymmetry) & \textbf{Postulated} ($J_F$ finite Dirac) & \textbf{Not derived}: $\mathrm{sign}(c_3)=+1$ (L5) is a chirality on $S^6$ only \\
+Higgs bidoublet $(2,2)_0$ & Input & Read from the $D_F$ Yukawa intertwiner \\
 Yukawa free parameters & 4 (at GUT scale) & 4 ($\mathrm{SU}(3)$-orbit count) --- same \\
-Electric charge $Q$ & Derived & Derived: $Q=T_{3L}+(B{-}L)/2$; $(B{-}L)$ open$^\ddagger$ \\
+Electric charge $Q$ & Derived & Assembled: $Q=T_{3L}+T_{3R}+(B{-}L)/2$; $(B{-}L)$ open$^\ddagger$ \\
 First-order condition & Assumed & Holds for $\mathrm{SU}(3)\times\mathrm{U}(1)_{B-L}$, fails for $\mathrm{SU}(2)_{L/R}$ \\
 Coupling $\lambda$ & Not addressed & Free parameter, non-perturbative origin (\S\ref{sec:lambda}) \\
 \bottomrule
@@ -1192,9 +1296,9 @@ Coupling $\lambda$ & Not addressed & Free parameter, non-perturbative origin (\S
 \caption{Comparison with CCM noncommutative geometry approach~\cite{CCM2006}.
 $^\dagger$The algebra $\mathcal{A}_F$ itself remains an input reconstructed to match
 known CCM structure, not independently derived (\S\ref{sec:ncg}).
-$^\ddagger$The $\mathrm{U}(1)_{B-L}$ generator is not itself among the isometries of
-$S^3\times S^6$ (gate G97, \S\ref{sec:weinberg}); it is identified from fermion charge
-content, with its geometric origin left open (\S\ref{sec:open}).}
+$^\ddagger$It is open whether $\mathrm{U}(1)_{B-L}$ is realised by an isometry acting on
+the fermion zero modes (\S\ref{sec:framework}, \S\ref{sec:weinberg}); it is identified
+from fermion charge content (\S\ref{sec:open}).}
 \label{tab:ccm}
 \end{table}
 
@@ -1204,23 +1308,28 @@ matches the $S^3\times S^6$ spinor decomposition without being separately postul
 though the algebra itself remains reconstructed to match known CCM structure rather
 than independently derived (\S\ref{sec:ncg}); (2)~$N_{\mathrm{gen}}=3$ is
 \emph{conjectured}, not derived, from the triality-channel index, conditional on the
-open channel-independence problem (L3b, \S\ref{sec:open}); (3)~chirality follows from
-the orientation of $S^6$ and $\mathrm{sign}(c_3)$, conditional on a fixed orientation
-convention (\S\ref{sec:kernel}).
+open channel-independence problem (L3b, \S\ref{sec:open}), and only as a count on the
+$S^6$ factor; (3)~chirality is not obtained: the orientation of $S^6$ and
+$\mathrm{sign}(c_3)$ fix a six-dimensional label (\S\ref{sec:kernel}), not a
+four-dimensional chirality.
 
 \subsection{Comparison to Dolan--Nash \cite{DolanNash2002}}
 
-Dolan and Nash derive Standard-Model fermion representations from
-$\mathbb{CP}^3=\mathrm{SU}(4)/(\mathrm{SU}(3)\times\mathrm{U}(1))$ using CSDR. The two
-constructions differ: internal space ($\mathbb{CP}^3$ vs.\ $S^6=G_2/\mathrm{SU}(3)$), generation
-mechanism (Dolan-Nash derive SM representations but do not count generations from the Dirac
-index), gauge group (Dolan-Nash require a 12-dimensional gauge group; present work uses spin
-connection), and chirality (derived here from index sign, not addressed in Dolan-Nash). The
-two constructions are complementary.
+Dolan and Nash obtain the quarks and leptons of the Standard Model, including a
+right-handed neutrino, as chiral zero modes of the Dirac operator on complex projective
+spaces of complex dimensions two and three, with the holonomy groups gauged and an index
+theorem analysis in the presence of topologically non-trivial $\mathrm{SU}(n)\times\mathrm{U}(1)$ gauge
+fields (as stated in the abstract of arXiv:hep-th/0207078; only the abstract was compared here).
+The constructions differ in the internal space ($\mathbb{CP}^2$ and $\mathbb{CP}^3$ vs.\
+$S^6=G_2/\mathrm{SU}(3)$ with $S^3$) and in the chirality statement: here only the sign of
+the index on $S^6$ is obtained, which is not a four-dimensional chirality. Their zero modes are
+called chiral by the authors; whether that statement survives the argument of \S\ref{sec:open}
+(``net chirality'') was not examined. The relation between the two constructions is not
+settled by this comparison.
 
 \subsection{Comparison to algebraic triality approaches \cite{FureyHughes2024,GillardGresnigt2019}}
 
-Two other recent lines of work also derive three fermion generations from an $\mathrm{SO}(8)$
+Two other recent lines of work construct three fermion generations from an $\mathrm{SO}(8)$
 or $\mathrm{Spin}(8)$ triality structure, but through purely algebraic constructions rather than
 a geometric index theorem on a continuous coset space. Furey and Hughes~\cite{FureyHughes2024}
 identify the Standard Model within the triality symmetries of the division algebras
@@ -1233,8 +1342,8 @@ complex structures on the octonions.
 
 Both constructions are algebraic (division algebras / Clifford algebra representation theory)
 and treat all three generations on an equal algebraic footing by construction. The present work
-differs in deriving the three-channel structure from geometric data on a continuous
-manifold --- the Atiyah--Singer index of the twisted Dirac operator on $S^6=G_2/\mathrm{SU}(3)$
+differs in deriving the per-channel index from geometric data on a continuous
+manifold, with the three channels themselves postulated --- the Atiyah--Singer index of the twisted Dirac operator on $S^6=G_2/\mathrm{SU}(3)$
 --- and in leaving channel independence as an explicit open problem (L3b, Theorem~\ref{thm:elb3})
 rather than resolving it algebraically. The two approaches are complementary rather than
 competing: whether the $\mathrm{Spin}(8)$ fibre-symmetry input required by
@@ -1315,9 +1424,10 @@ work.
   nothing in the construction fixes which (if either) $\mathrm{SO}(4)$ factor
   corresponds to $S^3$'s actual $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ gauge fields,
   and what the other factor would represent physically is entirely unaddressed. Second,
-  \emph{dynamical consistency}: the current proof of the exact kernel dimension
-  ($\dim\ker=1$, not merely $\geq 1$; \S\ref{sec:kernel}, gate G74A's Lemma B) rests on
-  Schur's lemma applied to the \emph{exact} $G_2$ symmetry of the geometry --- a proof
+  \emph{dynamical consistency}: the current certification of the exact kernel dimension
+  ($\dim\ker=1$, not merely $\geq 1$; \S\ref{sec:kernel}) rests on the Casimir bound, an
+  explicit $\mathbf 7$ block and an explicit rank computation, all of which use the \emph{exact}
+  $G_2$ symmetry of the geometry --- a proof
   technique that does not merely require re-checking once $G_2$ is broken by this
   construction, but structurally no longer applies at any nonzero such breaking, and no
   $\mathrm{Spin}(4)\times\mathrm{Spin}(4)$-equivariant analogue of this argument exists
@@ -1325,13 +1435,19 @@ work.
   the base manifold, so the base-transitivity argument the original proof relies on has
   no analogue here). These are the same open $\mathrm{Spin}(8)$-fibre-symmetry-type
   physical input named above, now with one concrete algebraic candidate on the table
-  rather than none, and with its own specific obstructions precisely located.
+  rather than none, and with its own specific obstructions precisely located. (For a
+  deformation of the metric alone, with the Levi-Civita connection on both factors, the
+  classical argument of \S\ref{sec:lichnerowicz} still gives $\dim\ker=1$.)
 
   Confirming this
-  physical input is the remaining open question, to be addressed in collaboration with
+  physical input is the remaining open question for the count on the $S^6$ factor (a
+  four-dimensional count also needs net chirality, see that item below), to be addressed in collaboration with
   T.~Lawrence.
 
 \item \textbf{L4A --- Spectral computation of $\dim\ker(D\otimes S^-)=1$.}
+  (Closed as a question about the dimension, 2026-12-19: it follows from Hodge theory and the
+  index theorem, \S\ref{sec:lichnerowicz}. What follows records the spectral route, which was
+  not completed and is not needed.)
   As argued in \S\ref{sec:lichnerowicz}, the Lichnerowicz bound does not directly give
   $\dim\ker=1$ (a uniform positive lower bound on $R/4+F_{S^-}$ would give $\ker=0$,
   contradicting $\ind=1$). The correct approach uses the Kostant--Parthasarathy formula
@@ -1340,8 +1456,8 @@ work.
   and $\mathrm{SU}(3)$ Casimir operators. This formula should yield $\dim\ker=1$ as a
   consequence of the $G_2$ representation theory. $F_{S^-}$'s explicit spectrum has since
   been computed directly (see \S\ref{sec:lichnerowicz} for the result and its scope); the
-  connection between this spectrum and a rigorous proof of $\dim\ker=1$ remains open.
-  An independent route is the Casimir operator method of \cite{Dolan2003}, which computes
+  connection between this spectrum and a proof of $\dim\ker=1$ along this route was not made.
+  Another possible route is the Casimir operator method of \cite{Dolan2003}, which computes
   Dirac spectra on any compact coset $G/H$ via quadratic Casimirs; it has been applied to
   $S^2, S^4, \mathbb{CP}^2$ and $\mathrm{SU}(3)/U(1)^2$ but not yet to
   $G_2/\mathrm{SU}(3)=S^6$.
@@ -1408,7 +1524,7 @@ work.
 \textbf{Physical:}
 
 \begin{enumerate}
-\setcounter{enumi}{3}
+\setcounter{enumi}{5}
 \item \textbf{Total dimension is 13, not 10 [textual/bookkeeping correction, confirmed
   --- no consistent parent theory claimed].} The construction uses a four-dimensional
   external spacetime together with the compact factors $S^3\times S^6$, and therefore
@@ -1492,9 +1608,9 @@ work.
   against the published Clifford-product formula above; see
   \texttt{reports/PROJECT\_360\_ROUND3\_SYNTHESIS.md}, ``KT-8,'' for the full
   certificates. \textbf{This is a blocking gap, not merely an open question}: the
-  representation-theoretic quantum numbers derived elsewhere in this paper
+  representation-theoretic quantum numbers assigned elsewhere in this paper
   (\S\ref{sec:framework}) are not currently shown to correspond to an actual zero
-  mode of the physical internal Dirac operator. Resolving it requires a new
+  mode of the physical internal Dirac operator. Obtaining zero modes (not net chirality) requires a new
   physical ingredient acting on the $S^3$ factor specifically --- e.g.\ a
   gauge/torsion twist on $S^3$ with a nonzero kernel, derived from a stated parent
   action, compatible with the $S^6$ twist and the gauge quantum numbers already
@@ -1504,11 +1620,50 @@ work.
   computable torsion deformation of $S^3$ removes the algebraic obstruction at
   isolated parameter values, so this no-go should not be read as extending to
   every possible modification of the $S^3$ factor --- only that no such
-  modification is currently physically motivated.
+  modification is currently physically motivated. That remark concerns the existence of
+  zero modes; for their net chirality see the next item.
 
-\item \textbf{$S^3$ torsion deformation: a candidate escape route for the
-  full-operator zero-mode gap [candidate mechanism --- physically unmotivated,
-  not a resolution].} Using Agricola's one-parameter family of metric connections
+\item \textbf{Net chirality on the closed $S^3\times S^6$ [NO-GO within stated premises;
+  added December 2026].} An elliptic differential operator on a closed manifold of odd
+  dimension has index zero, a standard consequence of the index
+  theorem~\cite{AtiyahSinger1963}, stated and proved in~\cite[Sect.~2.4]{Landweber2005}. Since $\dim(S^3\times S^6)=9$, no smooth choice of
+  bundle, connection, torsion or warp factor gives a net number of chiral zero modes; here
+  the index is that of the internal operator that maps left-handed to right-handed
+  four-dimensional fields. A zero total index alone gives only equal numbers, and one
+  Standard Model generation with $\nu_R$ also has equal numbers (eight and eight). Excluding its
+  spectrum needs zero index in each representation of the gauge group that is unbroken at the
+  compactification scale. We assume that this group is compact and connected, acts on the
+  bundles and commutes with the internal operator (an invariant background). For a
+  group acting only on the fibres this follows by applying the theorem to each isotypic
+  sub-bundle. The groups $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ of this
+  paper act by isometries of $S^3\times S^6$; the action of $\mathrm{U}(1)_{B-L}$ is open
+  (\S\ref{sec:framework}) and is not covered; the exclusion of the one-generation spectrum
+  does not use it, because the left-handed and right-handed multiplets already differ under
+  $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$. For a connected group of isometries we argue from
+  the fixed-point form of the index theorem: the fixed sets have even codimension, hence odd
+  dimension, and the normal-bundle factor and the Todd class are pulled back from the fixed
+  set, so the same sign argument applies to each contribution. That step is our inference,
+  not taken from a source, and has no computational check. For one
+  thirteen-dimensional Dirac field the statement is elementary under these premises:
+  factorised reduction $\Gamma^\mu=\gamma^\mu\otimes\mathbf 1$,
+  $\Gamma^a=\gamma_5\otimes g^a$; a single product mass term with a self-adjoint internal
+  operator; the same gauge action on both four-dimensional chiralities; no projection or
+  boundary condition that correlates $\gamma_5$ with internal degrees of freedom. Each internal
+  zero mode then gives one left-handed and one right-handed four-dimensional field, in the same
+  representation, so the spectrum is vectorlike. The index $\ind(D_{S^6}\otimes S^-)=1$ is therefore not a number of
+  four-dimensional generations, and $\mathrm{sign}(\ind)$ is not a four-dimensional
+  chirality. Premises of the index statement: the internal space is smooth and closed, the
+  internal operator is elliptic, differential and independent of the four-dimensional
+  position. Boundaries, orbifolds, singular defects, walls in the four-dimensional
+  directions, non-elliptic (non-differential) operators and other dimensions are not covered;
+  they are different architectures. A mod-2 invariant under a reality condition is not examined.
+  Internal work: experiment \texttt{20261125-c252-13d-chirality-balance-odd-internal} checks the
+  algebra of the single-field statement; experiment
+  \texttt{20261125-c253-chirality-escape-architectures} applies the index theorem to the candidate
+  architectures and does not test the theorem itself.
+
+\item \textbf{$S^3$ torsion deformation: a source of zero modes, not of chirality
+  [physically unmotivated; formerly listed as a candidate escape route].} Using Agricola's one-parameter family of metric connections
   on naturally reductive spaces~\cite{Agricola2002}, realizing $S^3=\mathrm{SU}(2)/\{e\}$
   (the full Lie group with trivial isotropy, \emph{not} the symmetric-space
   presentation $S^3=(\mathrm{SU}(2)\times\mathrm{SU}(2))/\mathrm{SU}(2)_{\mathrm{diag}}$,
@@ -1535,13 +1690,15 @@ work.
   reasoning this project avoids elsewhere. The crossing values are also
   convention-dependent (torsion normalization, orientation, choice of
   Levi-Civita reference point) and must always be quoted together with the
-  full frozen convention, not as bare numbers. Recorded here as a candidate
-  mechanism for future work, not as a step toward $N_{\mathrm{gen}}=3$.
+  full frozen convention, not as bare numbers. By the preceding item the zero modes
+  obtained in this way have no net chirality, so the deformation is not a step toward
+  $N_{\mathrm{gen}}=3$.
 
 \item \textbf{$\rho_3$ modulus stabilization [mechanism identified, not fully pinned down].}
   The potential $V_{\mathrm{total}}$ depends on $\rho_3$ only through $C^3$, creating no
   restoring force in the $\rho_3$ direction (Dine-Seiberg runaway) at the level of
-  \S\ref{sec:moduli}. A D2-brane instanton wrapping $S^3$, with instanton action
+  \S\ref{sec:moduli}. This is a statement about that ansatz potential only: with internal curvature
+  and two fluxes the classical equations have stationary points (\S\ref{sec:moduli-radius}). A D2-brane instanton wrapping $S^3$, with instanton action
   $S_{\mathrm{inst}}\propto\rho_3^3$ (the physical D-brane scaling, not the
   sub-stringy form $\propto 1/\rho_3^2$), was found to produce a genuine EFT-valid
   two-dimensional minimum that recovers the canonical path $\rho_3\propto\rho_6^2$ used
@@ -1559,20 +1716,21 @@ work.
   experiment \texttt{20260715-round63-wrapped-s3-instanton-channel}, this work): the
   correctly normalized substitution yields a genuine EFT-valid minimum for a bounded,
   one-signed coefficient window, systematically $1.75$--$13.65\%$ above the constant-$\lambda$
-  reference value of $\rho_6\approx 1.179$ used throughout this paper; the coefficient and
+  reference value of $\rho_6\approx 1.179$ used throughout this paper (withdrawn as a
+  prediction, \S\ref{sec:moduli-radius}); the coefficient and
   $\lambda$ itself remain free normalizations, not derived from a string background. This
   closes the search over the mechanisms examined here without producing a first-principles
   value. A complete moduli stabilization requires specifying the string background and
   computing $\lambda$ from first principles.
 
-\item \textbf{Fermion mass hierarchy.} The index theorem gives $N_{\mathrm{gen}}=3$ with equal
-  geometric status for each generation; it does not explain why $m_t/m_u\approx 10^5$.
+\item \textbf{Fermion mass hierarchy.} The three conjectured channels on $S^6$ have equal
+  geometric status; the index theorem does not explain why $m_t/m_u\approx 10^5$.
   In fact, a stronger statement holds: Theorem~\ref{thm:yukawa-deg} (\S\ref{sec:yukawa-deg})
   shows --- conditional on the L4B kernel-rank assumption (\S\ref{sec:kernel}) --- that all
   inter-generation Yukawa couplings are equal on $S^6$, so the mass
   hierarchy must originate from the non-geometric $D_F$ freedom of the finite spectral
   triple \cite{CCM2006}. The role of $S^3$ Kaluza--Klein coupled-mode mixing in lifting
-  this degeneracy is now closed: in the construction that defines $N_{\mathrm{gen}}=3$
+  this degeneracy is now closed: in the construction that defines the conjectured count $3\times 1=3$
   (\S\ref{sec:three-channels}), the $S^3$ spinor factor is a fixed, generation-independent
   block, and the generation index lives entirely within the $S^6$/octonion triality
   structure --- so no such cross-term can exist. This statement is about mode
@@ -1581,7 +1739,7 @@ work.
   exist for the full internal operator, so this item's conclusion should be read as
   conditional on that gap being closed.
 
-\item \textbf{Universality.} Whether the Lichnerowicz--$G_2$-Schur mechanism (L4) applies to other
+\item \textbf{Universality.} Whether the Casimir-bound and explicit-rank mechanism (L4) applies to other
   nearly K\"ahler 6-manifolds (such as $\mathbb{CP}^3$ or $\mathrm{SU}(3)/T^2$) is an open question.
   A full generalization would require independently re-deriving this project's own
   triality-built twisting bundle $S^-$ for the new coset, comparable in scope to the original
@@ -1629,15 +1787,15 @@ work.
   coupling-ratio prediction $g_2^2/g_3^2=15/(16\pi)$ (\S\ref{sec:coupling}) is a solid,
   separately-caveated geometric result and does not require correction. The downstream
   Weinberg-angle estimate (\S\ref{sec:weinberg}), however, assumes
-  $g_{\mathrm{SU}(4)}=g_3$; an internal check (gate G97, this work) finds $\mathrm{SU}(4)$
-  is absent from $\mathrm{Iso}(S^3\times S^6)=\mathrm{SO}(4)\times\mathrm{SO}(7)$
-  entirely, so the $\mathrm{U}(1)_{B-L}$ generator and the resulting Weinberg-angle
-  estimate cannot currently be derived from the isometry group alone. Resolving this ---
-  deriving $\mathrm{U}(1)_{B-L}$ from fermion zero-mode charges rather than assuming it
-  --- remains open. A blind internal search (gate/experiment
+  $g_{\mathrm{SU}(4)}=g_3$; no $\mathrm{SU}(4)$ gauge sector acting on the fermion zero
+  modes has been derived, so the Weinberg-angle estimate does not currently follow from
+  the isometry group. Resolving this --- deciding whether the
+  $\mathfrak{so}(6)\subset\mathfrak{so}(7)$ isometries act as $\mathrm{SU}(4)$ on the zero
+  modes, or deriving $\mathrm{U}(1)_{B-L}$ from the zero-mode charges rather than assuming
+  it --- remains open. A blind internal search (gate/experiment
   \texttt{20260714-round61-bl-commutant-audit}, this work) confirms $\mathrm{U}(1)_{B-L}$
   is one member of a family of anomaly-free $\mathrm{U}(1)$ generators consistent with the
-  geometrically-derived gauge action, chirality, and real structure on this fermion content
+  isometry gauge action, finite grading $\gamma_F$ and real structure on this fermion content
   --- not uniquely selected by these constraints alone (the admissible family has dimension
   $\geq 3$); an additional physical principle beyond representation content and anomaly
   cancellation would be needed to single it out.
@@ -1660,7 +1818,8 @@ policy on the use of generative AI tools.
 
 \medskip
 \noindent\textbf{Code availability.} The complete verification suite accompanying this
-work (exact-arithmetic \texttt{sympy} derivations and regression tests for every claim)
+work (exact-arithmetic \texttt{sympy} derivations and regression tests for the computed claims; the
+fixed-point step of the net-chirality item is an argument, not a computation)
 is available at \url{https://github.com/sergeeey/N-7-GeoSpectra-Lab}
 (directory \texttt{tom\_s3\_spinor\_toy}).
 
@@ -1680,8 +1839,8 @@ preprint, doi:10.20944/preprints202303.0314.v1 (2023).
 
 \bibitem{DolanNash2002}
 B.P.~Dolan and C.~Nash,
-\textit{Chiral fermions from spinors of SO(8)},
-JHEP \textbf{10} (2002) 041.
+\textit{The Standard Model fermion spectrum from complex projective spaces},
+JHEP \textbf{10} (2002) 041, arXiv:hep-th/0207078.
 
 \bibitem{FureyHughes2024}
 N.~Furey and M.J.~Hughes,
@@ -1722,6 +1881,11 @@ arXiv:1109.3552 (2011).
 M.F.~Atiyah and I.M.~Singer,
 \textit{The index of elliptic operators on compact manifolds},
 Bull.\ Amer.\ Math.\ Soc.\ \textbf{69} (1963) 422--433.
+
+\bibitem{Landweber2005}
+G.D.~Landweber,
+\textit{K-theory and elliptic operators},
+arXiv:math/0504555 (2005).
 
 \bibitem{Milnor1963}
 J.~Milnor,

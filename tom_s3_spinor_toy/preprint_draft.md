@@ -1,3 +1,8 @@
+> **Correction notice (2026-12-24).** Parts of this document are superseded. N_gen = 3 is **not established**: the index 1 holds for the
+> twisted Dirac operator on S⁶ only, the third channel is a postulate (G102), and on the closed S³×S⁶ elliptic differential internal operators give no net 4D chirality
+> (C252 under its premises, C253). The values ρ₆ = 1.179 and κ = √(7/6) are **withdrawn** as predictions (W1, 2026-12-20).
+> Current statements: the README of `tom_s3_spinor_toy`. The text below is kept as written.
+
 # Three Generations from the Geometry of S³×S⁶
 
 **Draft:** 2026-06-22 — NOT FOR DISTRIBUTION  
