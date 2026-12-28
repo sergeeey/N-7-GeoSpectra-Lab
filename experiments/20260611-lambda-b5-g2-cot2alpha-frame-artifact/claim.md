@@ -79,9 +79,9 @@ None triggered. [VERIFIED-sympy 14/14 exit 0]
 LAMBDA-B5-G2 = PASS_FRAME_ARTIFACT_CONFIRMED
 ```
 
-## Consequence: Candidate Answer to Tom's Q2
+## Consequence: Candidate Answer to open question Q2
 
-Tom's Q2: "Does cot(2α) vanish with the correct SO(4) spinor basis?"
+open question Q2: "Does cot(2α) vanish with the correct SO(4) spinor basis?"
 
 G2 provides the candidate mechanism:
 - In the Hopf coframe (which is the natural coordinate frame for Hopf coordinates),
@@ -95,7 +95,7 @@ G2 provides the candidate mechanism:
 **Status: [HYPOTHESIS → VERIFIED/scoped]**
 Scoping: the mechanism is confirmed at the level of spin connection coefficients
 and MC structure. The precise identification with Tom's specific operator term
-requires Tom's confirmation (pending his reply to the 2026-06-09 message).
+requires external confirmation.
 
 ---
 
@@ -120,7 +120,7 @@ the geometric sector were included in the ansatz.
 2. Does NOT mean Tom's operator is fully understood — only the spin connection
    frame-artifact mechanism is confirmed.
 3. Does NOT prove the invariant frame is the correct physical frame for Tom's problem —
-   that identification awaits Tom's reply.
+   that identification is not confirmed.
 4. Does NOT select geometry (S³×S¹ vs S³×S²) — GEOMETRY_AGNOSTIC intact.
 5. Does NOT promote any V operator physically — PROMOTION_BLOCKED intact.
 6. Does NOT mean cot(2α) vanishes in ALL contexts — only in the invariant frame.
@@ -132,12 +132,12 @@ the geometric sector were included in the ansatz.
 - **G1:** canonical Dirac in invariant frame reproduces ±(n+3/2) spectrum
   (positive control = existing E0 harness).
 - **G3:** [D_a,D_b] curvature kill-test, su(2)_L ⊂ su(4) embedding (Dereli eq 4.12).
-- **BG-GATE §4:** geometry discrimination — still requires Tom's reply.
+- **BG-GATE §4:** geometry discrimination — still requires external input.
 
-Order: G0 ✅ → G2 ✅ → G1/G3 (if still relevant after Tom replies)
+Order: G0 ✅ → G2 ✅ → G1/G3 (if still relevant)
 
 ---
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
 GEOMETRY_AGNOSTIC intact; safe_for_runtime = False.
-Nothing written to Tom until he replies to the 2026-06-09 four-question message.
+

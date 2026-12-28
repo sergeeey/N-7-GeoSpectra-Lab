@@ -55,7 +55,6 @@ No numerical tuning at any step.
 
 ## Next steps
 
-1. **Tom ping** — this is the first clean prediction table. Send to Tom Lawrence.
 2. **G63** (optional): Add Casimir correction to ρ₆_min and m_mod/m_KK
 3. **Preprint** — G62 completes the prediction chain; enough for arXiv section
 

@@ -6,7 +6,7 @@
 [Falsifiable statement. Population / condition / what is measured / expected result.]
 
 **Kill target (MANDATORY — Strong Inference):**  
-Which hypothesis in TOM_RECONSTRUCTION_ACH_MATRIX.md dies if this gate FAILs?
+Which competing hypothesis dies if this gate FAILs?
 - FAIL → [Case N, Hypothesis Hx] killed / demoted / requires revision
 - PASS → [Case N, Hypothesis Hy] surviving evidence strengthened
 

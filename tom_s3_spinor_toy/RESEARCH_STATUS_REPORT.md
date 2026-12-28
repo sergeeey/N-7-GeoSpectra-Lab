@@ -216,7 +216,6 @@ exhaustive closure: the wrapped-S³ channel, computed later (Round 63), gives a 
 free coefficient of lambda_np. *Superseded wording:* "the entire geometric/spectral class is
 exhausted" (lambda_np origin).
 
-External contact: **Tom Lawrence** (replied 2026-06-19, reviewing Section 7 of his PMs paper).  
 Hard fences active: sm_derivation_claimed = False.
 
 ---
@@ -359,8 +358,14 @@ Pre-registered claim: λ² = (n+3/2)² + (m/R)²
 
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
-| G28 | Spectral action inner fluctuation → SM gauge kinetic terms | PASS | g₂²∝Vol(S⁶)/N_{s6}, g₃²∝Vol(S³)/N_{s3} — cross-spectator effect |
-| G29 | Coupling ratio g₂²/g₃² geometric prediction | PASS | g₂²/g₃² = 15/(16π) ≈ 0.298 at equal unit radii; above the M_Z value by 4.2% with this gate's inputs (α_s=0.1180, α_em⁻¹=127.951) and by 4.1% with the preprint inputs (α_s=0.1179, α_em⁻¹=127.955) |
+| G28 | Spectral action inner fluctuation → SM gauge kinetic terms | PASS | g₂²∝1/Vol(S⁶), g₃²∝1/Vol(S³) under an assumed volume rule: **formula not established** (note below) |
+| G29 | Coupling ratio g₂²/g₃² geometric prediction | PASS | Conditional on G28 (not established): g₂²/g₃² = 15/(16π) ≈ 0.298 at equal unit radii; above the M_Z value by 4.2% with this gate's inputs (α_s=0.1180, α_em⁻¹=127.951) and by 4.1% with the preprint inputs (α_s=0.1179, α_em⁻¹=127.955) |
+
+> **G28 status (2026-12-25): the coupling formula is NOT ESTABLISHED.** The rule that each gauge coupling is weighted by the
+> volume of the factor on which its fluctuation does not live is an input of the G28 script, not a result of it, and the SU(3)
+> trace normalisation carries a factor-of-two ambiguity. 15/(16π) and everything built on it (G29, G54A, the Weinberg-angle
+> estimate) are conditional on that rule.
+> An earlier version of the G28 row had the proportionality inverted.
 
 **Unification condition:** ρ₃/ρ₆² = (16π/15)^{1/3} ≈ 1.496 ≈ 3/2 (non-trivial radius ratio for g₂=g₃).  
 **Tom connection:** S³ spin connection ω^{12}=sin(α) in G28 = Tom's SU(2) gauge fields (PMs Section 7.4).
@@ -371,7 +376,7 @@ Pre-registered claim: λ² = (n+3/2)² + (m/R)²
 
 **Status 2026-12-15: index 1 per channel on S⁶ stands; N_gen = 3 is not established, because elliptic differential internal operators on the closed S³×S⁶ give no net 4D chirality (C252, C253).**
 
-**Former status, superseded: PROMOTE — N_gen = 3 from geometry + one explicit postulate (updated 2026-07-05): G67-C3 is 2/3 closed (G68); the third channel is a fiber-Spin(8) postulate, proven NOT internally derivable by G102 (c_{so(8)}(g₂)=0) — see Case 7 in TOM_RECONSTRUCTION_ACH_MATRIX.md**
+**Former status, superseded: PROMOTE — N_gen = 3 from geometry + one explicit postulate (updated 2026-07-05): G67-C3 is 2/3 closed (G68); the third channel is a fiber-Spin(8) postulate, proven NOT internally derivable by G102 (c_{so(8)}(g₂)=0) — see `experiments/20260701-g100-ach-g44-g73-audit/decision.md`**
 
 | Gate | Claim | Verdict | Key result |
 |------|-------|---------|------------|
@@ -436,7 +441,7 @@ of c₃=2 each — this class was not covered by T1 categories 1–5.
 
 | Gate | Mechanism | Verdict | Why |
 |------|-----------|---------|-----|
-| G44-B1 | D₄ triality on S³×S⁶ (G₂) | NULL | G₂ has no 8-dim irrep → triality orbit collapses to 1 on S⁶. **Note (G100, 2026-07-01):** G73's later N_gen=3 PROMOTE uses this SAME G₂-collapse fact for a different purpose (three separate channels, not one enhanced bundle) — see `TOM_RECONSTRUCTION_ACH_MATRIX.md` Case 7. G73's "×3" step depends on gate G67-C3, which is **2/3 closed** (G68: L≠R rigorously, via pseudoscalar Ω_L=+I≠Ω_R=-I) and 1/3 open (8_v vector channel, needs G72/Tom). |
+| G44-B1 | D₄ triality on S³×S⁶ (G₂) | NULL | G₂ has no 8-dim irrep → triality orbit collapses to 1 on S⁶. **Note (G100, 2026-07-01):** G73's later N_gen=3 PROMOTE uses this SAME G₂-collapse fact for a different purpose (three separate channels, not one enhanced bundle) — see `experiments/20260701-g100-ach-g44-g73-audit/decision.md`. G73's "×3" step depends on gate G67-C3, which is **2/3 closed** (G68: L≠R rigorously, via pseudoscalar Ω_L=+I≠Ω_R=-I) and 1/3 open (8_v vector channel, needs G72/Tom). |
 | G45-B2 | D₄ triality on S³×S⁷ (SO(8)) | WEAK | Orbit size=3 visible, but single parallelization → N_gen=1 |
 | G46 | Geometric realization of ℂ⊗ℍ⊗𝕆 | NULL | Single metric → unique isotropy; SO(8) dim=28 not compactifiable |
 
@@ -457,13 +462,10 @@ Proof: 14 null results cover all 5 categories by exhaustion.
 
 ---
 
-## Tom Lawrence Contact (2026-06-19)
+## Relation to the published framework
 
-Tom replied 2026-06-19: "you're a physicist." Sharing s3_spin_connection_explanation.txt.  
-Key insight confirmed: S³ spin connection components ω_θ^{12}=sin(α), ω_φ^{13}=−cos(α) ARE Tom's SU(2) gauge fields from PMs Section 7.4.
-
-Pending Tom reply to: message explaining our S³ spin connection result.  
-**Rule:** Keep messages brief; Tom is reviewing Section 7 of his paper.
+The S³ spin connection components ω_θ^{12}=sin(α), ω_φ^{13}=−cos(α) are identified in this project with the SU(2) gauge
+fields of Section 7.4 of the published PMs paper. No external confirmation of this identification is published.
 
 ---
 
@@ -520,7 +522,6 @@ tom_s3_spinor_toy/
 ├── reports/                              # Analysis reports
 ├── null_results/                         # 20 entries: 14 NULL + 4 WEAK + 1 OPEN + G47 synthesis
 │   └── INDEX.md                          # all REJECT/WEAK/OPEN entries
-├── TOM_RECONSTRUCTION_ACH_MATRIX.md      # ACH falsification matrix
 └── geometry_s3_hopf.py                   # S³ Hopf coordinates + coframe
 ```
 

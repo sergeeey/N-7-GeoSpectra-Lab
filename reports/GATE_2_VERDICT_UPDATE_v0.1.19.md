@@ -116,7 +116,6 @@ Gate 1 implementation (2 hours) used AI assistance WITHOUT verifying formula aga
 | Original Plan | Actual | Delay | Reason |
 |---------------|--------|-------|--------|
 | Gate 2 complete: 22 мая | **BLOCKED** | +2 days | Formula falsified |
-| Tom message: 23 мая | **HOLD** | +2 days | Need fix first |
 | External review: 24-26 мая | **POSTPONED** | +5 days | Need validation chain |
 | CAMP: 27 мая | **ATTEND** (без S³×S¹ claims) | N/A | Present S²×S¹ only |
 

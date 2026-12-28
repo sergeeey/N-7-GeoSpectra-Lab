@@ -232,7 +232,7 @@
 
 **Smallest useful next step:** Update if Tom Lawrence (or anyone else) ever formally collaborates, reviews, or co-authors anything in the project — the document is currently structured to support transition from "independent + inspired" to a documented collaboration without ambiguity. Until then: do not edit.
 
-**Win-win constraint:** No social-proof inflation. Even after a successful CAMP meeting (2026-05-26) or a Buckholtz contact, the Independence Statement must remain unless a formal collaboration agreement is recorded.
+**Win-win constraint:** No social-proof inflation. Even after a successful CAMP meeting (2026-05-26), the Independence Statement must remain unless a formal collaboration agreement is recorded.
 
 **Success check:** Every README mention of Tom Lawrence's name links back to this document. The `## Acknowledgements` section in `README.md` matches the wording in this document.
 

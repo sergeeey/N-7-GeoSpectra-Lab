@@ -1,5 +1,8 @@
 # Decision — G28: Spectral Action Inner Fluctuation
 
+> **Correction 2026-12-25.** The coupling formula is **not established**: the volume rule is an input of the script, not derived;
+> 1/g_SU2² equals f₀·16π³ρ₆⁶/45 by the script (4π³ printed below is an arithmetic slip); the script's last line printed 32π for 16π.
+
 **Date:** 2026-06-20  
 **Verdict:** PROMOTE  
 **Go/no-go:** GO

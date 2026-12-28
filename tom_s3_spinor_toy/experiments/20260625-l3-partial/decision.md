@@ -71,6 +71,6 @@ N/A — verdict is PROMOTE (partial). Full L3 independence is explicitly flagged
 
 | Date | Source | Observation | Falsifiable Prediction | Trigger | Next Check |
 |------|--------|-------------|----------------------|---------|------------|
-| 2026-06-25 | E-L3-PARTIAL | All three SO(8) triality channels have identical SU(3)-module → cannot distinguish them at SU(3) level | There exist 3 distinct G₂-equivariant line bundles ρ₀,ρ₁,ρ₂ on S⁶ with c₁≠0 (impossible: H²(S⁶)=0!) or they differ at G₂-representation level | Tom Lawrence reply or explicit bundle construction | 2026-07-05 |
+| 2026-06-25 | E-L3-PARTIAL | All three SO(8) triality channels have identical SU(3)-module → cannot distinguish them at SU(3) level | There exist 3 distinct G₂-equivariant line bundles ρ₀,ρ₁,ρ₂ on S⁶ with c₁≠0 (impossible: H²(S⁶)=0!) or they differ at G₂-representation level | explicit bundle construction | 2026-07-05 |
 
 Note on pearl: H²(S⁶)=0 → c₁=0 for ALL line bundles on S⁶. So the distinction cannot come from Chern class c₁. The three channels must be distinguished by G₂-representation theory at a level deeper than SU(3)-module structure.

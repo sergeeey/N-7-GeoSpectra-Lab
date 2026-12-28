@@ -186,8 +186,6 @@ M  reports/RUNS/negative_controls_v0.1.22/batch_02/*.json  (line endings only)
 ### ❌ External Communication: PAUSED
 
 **DO NOT send:**
-- ❌ Tom Lawrence email (signal preserved)
-- ❌ Thomas Buckholtz intro email
 - ❌ Zenodo DOI update (PASS verdict)
 - ❌ Any positive claims about Gate 4B validation
 

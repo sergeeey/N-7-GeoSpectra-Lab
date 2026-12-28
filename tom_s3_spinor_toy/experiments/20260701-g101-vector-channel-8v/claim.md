@@ -1,5 +1,7 @@
 # G101 — Explicit construction of the 8_v (vector) triality channel
 
+> **2026-12-25:** `TOM_RECONSTRUCTION_ACH_MATRIX.md`, referred to below, is no longer part of the public tree.
+
 **Question type:** [x] descriptive  [ ] predictive  [ ] causal
 
 **Claim:**

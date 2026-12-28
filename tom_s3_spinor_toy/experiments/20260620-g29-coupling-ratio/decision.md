@@ -1,5 +1,7 @@
 # Decision — G29: Geometric coupling ratio vs SM
 
+> **2026-12-25:** this result uses the G28 coupling formula, which is not established (volume rule assumed).
+
 **Date:** 2026-06-20  
 **Verdict:** PROMOTE  
 **Go/no-go:** GO

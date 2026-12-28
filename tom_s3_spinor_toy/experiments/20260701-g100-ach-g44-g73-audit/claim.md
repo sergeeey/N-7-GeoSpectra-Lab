@@ -1,5 +1,7 @@
 # G100 — ACH matrix / top-level docs coverage of G44 vs G73 relationship
 
+> **2026-12-25:** `TOM_RECONSTRUCTION_ACH_MATRIX.md`, referred to below, is no longer part of the public tree.
+
 **Question type:** [x] descriptive  [ ] predictive  [ ] causal
 
 **Claim:**

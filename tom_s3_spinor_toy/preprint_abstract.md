@@ -49,7 +49,7 @@ spin connection with gauge fields (following Lawrence [2022]), we obtain the gau
 group SU(3)×SU(2)×U(1)_{B−L} and the full electric charge formula Q = T₃L + (B−L)/2
 geometrically, with all 32 spinor states matching one SM generation. The gauge
 coupling ratio g₂²/g₃² = 15/(16π) at equal radii agrees with the SM value at M_Z
-within 4.3%. The KO-dimension 6 spectral triple structure A_F = ℂ⊕ℍ⊕M₃(ℂ)
+within 4.3%. (Status 2026-12-25: not established; the volume rule behind this ratio is assumed, not derived.) The KO-dimension 6 spectral triple structure A_F = ℂ⊕ℍ⊕M₃(ℂ)
 emerges from representation theory rather than being postulated, and Yukawa
 parameter count reduces to dim=4 via SU(3)-orbit degeneracy on S⁶.
 

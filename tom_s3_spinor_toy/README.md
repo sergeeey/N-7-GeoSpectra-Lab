@@ -204,8 +204,8 @@ as statements about the S⁶ operator (correction 2026-12-15 at the top).
 | G24 | SO(4)×G₂ blind spectrum prediction | PASS (6/6) |
 | G25 | 4 Yukawa parameters from 256→16→4 cascade | PASS (6/6) |
 | G26 | CCM 2006 correspondence; 5/5 CSDR angles | PASS |
-| G28 | Spectral action inner fluctuation → SM gauge kinetic terms | PASS |
-| G29 | Coupling ratio g₂²/g₃² = 15/(16π) at equal radii (value higher than the SM one at M_Z by 4.2% with this gate's inputs α_s=0.1180, α_em⁻¹=127.951, and by 4.1% with the preprint inputs α_s=0.1179, α_em⁻¹=127.955; sin²θ_W=0.23122. The earlier "4.3%" was a hand-typed string in the gate script, "4.0%" came from rounding the SM value to 0.287) | PASS |
+| G28 | Spectral action inner fluctuation → SM gauge kinetic terms (coupling formula NOT ESTABLISHED, 2026-12-25) | PASS |
+| G29 | Not established (inherits G28). Coupling ratio g₂²/g₃² = 15/(16π) at equal radii (value higher than the SM one at M_Z by 4.2% with this gate's inputs α_s=0.1180, α_em⁻¹=127.951, and by 4.1% with the preprint inputs α_s=0.1179, α_em⁻¹=127.955; sin²θ_W=0.23122. The earlier "4.3%" was a hand-typed string in the gate script, "4.0%" came from rounding the SM value to 0.287) | PASS |
 | G67 | SO(8) triality Z₃: three channels 8_v, 8_s, 8_c with c₃=2 each | PASS (25/25) |
 | G73 | ind(D_{S⁶}⊗S⁻) = Â(S⁶)·c₃/2 = 1 per channel; N_gen ≥ 3 | PROMOTE (29/29) |
 | **G74A** | **Lichnerowicz gap 8/45≪1 + G₂-Schur: dim ker = 1 EXACTLY [this reason is withdrawn since 2026-12-15, see the G74A row of RESEARCH_STATUS_REPORT.md; dim ker(D⊗S⁻) = 1 (half-spinor twist, not the triality channels) follows classically, not new (2026-12-19); the N_gen = 3 step is not established]** | **PROMOTE (30/30)** |
@@ -241,7 +241,7 @@ dimensionless observables — gives the following values under the stated inputs
 (g₂²/g₃² at M_Z → C = 0.9865, deviation from natural C=1 is 1.4%). This is an observational
 input, not a fit to the observables below. The equal-radius case C=1 gives g₂²/g₃² about 4.1–4.2%
 above the M_Z value (the inputs are listed in the G29 row); C=0.986, an input of G82 not re-derived here, closes this gap. All stabilization results (G57–G62) are independent of
-adjusting C within [0.98, 1.00]. (G29, PROMOTE)
+adjusting C within [0.98, 1.00]. (G29, PROMOTE) All of this rests on the G28 formula, which is not established.
 
 **Key structural finding** [WITHDRAWN 2026-12-20 (W1): the minimum and the separation; ρ₆\* itself was not tested]: UV-selection point (ρ₆\*=1.090, where Casimir divergence cancels)
 and potential minimum (ρ₆\_min=1.179) are **distinct** — consistent with KKLT uplift structure.
@@ -317,8 +317,7 @@ construction (category mismatch); **G102 (2026-07-05) settled it** — the expli
 triple was built (Baez-grounded), and the centralizer of the geometric g₂ in so(8) is ZERO: no
 fiber symmetry large enough for Spin(8)-Schur can coexist with the S⁶ geometry. The third channel
 is therefore an explicit MODEL POSTULATE (independent fiber Spin(8) — the sharp question for Tom's
-framework), not a derivable fact. See `TOM_RECONSTRUCTION_ACH_MATRIX.md` Case 7 and
-`experiments/20260705-g102-spin8-fiber-obstruction/decision.md`.
+framework), not a derivable fact. See `experiments/20260705-g102-spin8-fiber-obstruction/decision.md`.
 
 **Mechanism:** ind(D_{S⁶}⊗S⁻) = Â(S⁶)·c₃(S⁻)/2 = 1 per channel × 3 Z₃-triality channels = **3**.
 - c₃(S⁻) = χ(S⁶) = 2 (G33, Chern–Gauss–Bonnet)

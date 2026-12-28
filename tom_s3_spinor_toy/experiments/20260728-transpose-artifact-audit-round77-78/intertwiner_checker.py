@@ -1,22 +1,17 @@
 r"""Reusable helper: honestly build the matrix representation of a
 differential operator in a given function basis, via bra-ket (inner-product)
-projection -- the THIRD independent method verified in
-verify_via_inner_product.py to agree exactly with the two other methods used
-in this round (linear-system solving; exp(i*phi)-coefficient decomposition).
+projection.
 
-Motivation (see decision.md): comparing a differential operator's action to
+Motivation (see TRANSPOSE_LEMMA.md): comparing a differential operator's action to
 an abstract Lie-algebra generator matrix via "matrix times a combined vector
-of several DIFFERENT basis functions" (the pattern used in Tom Lawrence's
-2026-07-28 PDF) silently produces the TRANSPOSE of the honest matrix
-representation for off-diagonal generators. Any future round in this
-project that needs to compare a differential/geometric operator against an
-abstract matrix representation should use this function (or one of its
-sibling methods) directly, rather than re-deriving the comparison ad hoc.
+of several DIFFERENT basis functions" silently produces the TRANSPOSE of the
+honest matrix representation for off-diagonal generators. Use this function
+instead of re-deriving the comparison ad hoc.
 
 Usage:
     import sys, os
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..",
-                     "20260728-tom-so3-harmonics-sign-check"))
+                     "20260728-transpose-artifact-audit-round77-78"))
     from intertwiner_checker import build_matrix_via_bra_ket, compare_to_abstract_matrix
 
     basis = {"p1": sin(theta)*exp(I*phi), "p0": cos(theta), "pm1": sin(theta)*exp(-I*phi)}

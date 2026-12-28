@@ -1,5 +1,7 @@
 # W1 decision: stabilisation in G54-F, G55 and dependents
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 > Written before the public update of 2026-12-24. Statements below that texts still carry the old claims, or that nothing is committed, refer to 2026-12-20.
 
 Date: 2026-12-20. Script: `w1_einstein_frame.py`, output `results_w1.json`, log `log_w1.txt`.

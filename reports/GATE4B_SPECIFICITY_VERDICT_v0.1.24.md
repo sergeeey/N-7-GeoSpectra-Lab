@@ -270,7 +270,6 @@
 
 ### Communication
 
-1. ⏭️ Email Tom Lawrence — ask about S³×S² discretization method
 2. ⏭️ Internal memo — "signal survives, interpretation downgraded"
 
 ### Next Experiments (Priority Order)
@@ -288,7 +287,7 @@
    - Test: FFT S³ × lattice S¹ (intervention test)
    - Goal: prove causality (discretization → FSS slope)
 
-4. **S³×S² comparison** (depends on Tom's answer)
+4. **S³×S² comparison**
    - IF S³×S² uses lattice → expect STABLE
    - IF S³×S² uses FFT → expect WEAKENING
    - IF hybrid → expect intermediate

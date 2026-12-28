@@ -531,12 +531,11 @@ claims:
       [OB9 consolidation, 2026-07-19] The representation-labeling
       computation itself is a clean, unconditional PASS; only the physical
       correspondence to S6's chirality convention is SPECULATIVE. Directly
-      relevant if Tom Lawrence's own independent chirality/isospin
+      relevant if an independent chirality/isospin
       harmonic-decomposition analysis is ever compared against this
       project's own S3-side representation content.
       [Audit 2026-07-28] Checked against the matrix-vs-transpose comparison
-      artifact found in Tom's own 2026-07-28 PDF calculation (see
-      experiments/20260728-tom-so3-harmonics-sign-check/decision.md) --
+      artifact (20260728-transpose-artifact-audit-round77-78/TRANSPOSE_LEMMA.md):
       NOT vulnerable: every check here tests a single spinor's
       transformation law under a defined group action, never a combined
       vector of distinct basis functions against an abstractly-relabeled
@@ -578,12 +577,12 @@ claims:
       projection, or a reconciliation with preprint.tex's own 32-state
       SO(4)-spinor convention, none of which exist in this project yet).
       [Audit 2026-07-28] Checked against the matrix-vs-transpose artifact
-      found in Tom Lawrence's own 2026-07-28 PDF calculation -- NOT
+      (same lemma): NOT
       vulnerable: the multiplicity-2 finding rests on (i) Hermitian
       eigenvalue multiplicity (basis-independent by construction) and
       (ii) a genuine single-spinor zero-matrix argument, neither of which
       has the "combined vector of distinct basis functions vs abstract
-      matrix" shape that caused Tom's sign confusion. CONFIRMS (does not
+      matrix" shape that causes the sign error. CONFIRMS (does not
       weaken) this claim -- multiplicity-2 is real physics, not a
       comparison-method bug. See
       experiments/20260728-transpose-artifact-audit-round77-78/decision.md.

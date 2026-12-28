@@ -3,6 +3,7 @@
   "title": "S3 Spinor Geometry -- Research Results Log (Tom Lawrence Framework)",
   "source_xlsx": "tom_s3_spinor_results_EN_v11_update_20260706.xlsx",
   "generated": "2026-07-06",
+  "correction_notice": "Added 2026-12-28. Numerical results below are kept as recorded in July 2026; references to outside replies were removed or reworded on 2026-12-25 and 2026-12-28. N_gen = 3 is not established (third channel is a postulate, G102; C252 under its premises, C253). rho6_min = 1.179 and kappa = sqrt(7/6) are withdrawn as predictions (W1, 2026-12-20). The G28 coupling formula and the ratio 15/(16 pi) are not established (volume rule assumed). The lists of questions to an outside researcher were removed on 2026-12-25.",
   "hard_constraints": [
     "lambda = FREE_COUPLING_PARAMETER",
     "sm_derivation_claimed = False",
@@ -54,7 +55,7 @@
           "Input / Starting Point": "From Lawrence video frames: Hopf coordinates (alpha, theta, theta-tilde).",
           "Status\n(0-1)": 0.88,
           "Work Performed: How the Result Was Reached": "Reconstructed coordinate map and angle conventions; checked that rotations become simple angular shifts in theta and theta-tilde.",
-          "Result / Formula / Evidence": "x1 = rho sinA cosT,   x2 = rho sinA sinT\nx3 = rho cosA sinT~,  x4 = rho cosA cosT~\n\n[TOM CONFIRMED 2026-06-15]\nBen Achour theta = pi/2 - Tom_theta_current\nrho^3/2 orthonormality factor VERIFIED\n(integral sinA cosA dA = 1/2).\nVolume measure sinA cosA unchanged under coord shift.",
+          "Result / Formula / Evidence": "x1 = rho sinA cosT,   x2 = rho sinA sinT\nx3 = rho cosA sinT~,  x4 = rho cosA cosT~\n\nBen Achour theta = pi/2 - Tom_theta_current\nrho^3/2 orthonormality factor VERIFIED\n(integral sinA cosA dA = 1/2).\nVolume measure sinA cosA unchanged under coord shift.",
           "Interpretation: What This Gives the Theory": "Hopf coordinates convert S3 from 4 Cartesian coords into 3 angles. SU(2)_L / SU(2)_R actions become simple shifts in (theta, theta-tilde) -- makes S3 geometry computable."
         },
         {
@@ -151,15 +152,15 @@
           "Status\n(0-1)": 0.97,
           "Work Performed: How the Result Was Reached": "Sympy checked invariant sector [VERIFIED-sympy 12/12, exit 0 + VERIFIED-git-show]. Constant seed (Phi=1, L=0) annihilates the Ben Achour E-construction identically.",
           "Result / Formula / Evidence": "For Phi=1, L=0:\nB = -2 xi~,  C = +4 xi~  =>  E = (L+2)B + C = 0  (identically)\n\n=> STRUCTURAL SPLIT REQUIRED:\nV = lambda_geom * V_omega  +  Sum c_i * V_modes(E_i, E'_i)",
-          "Interpretation: What This Gives the Theory": "Architectural lesson: background/spin-connection sector and Ben Achour mode sector are structurally different layers -- cannot be merged by tuning c_i^I.\nlambda_total NOT fixed;  lambda_geom conditionally canonical (Tom Q3 pending)."
+          "Interpretation: What This Gives the Theory": "Architectural lesson: background/spin-connection sector and Ben Achour mode sector are structurally different layers -- cannot be merged by tuning c_i^I.\nlambda_total NOT fixed;  lambda_geom conditionally canonical (open question)."
         },
         {
           "#": 18,
           "Input / Starting Point": "Old blocker: cot(2a). Check whether physical problem or frame artifact.",
           "Status\n(0-1)": 0.97,
-          "Work Performed: How the Result Was Reached": "G2 gate COMPLETE [VERIFIED-sympy 14/14, exit 0, commit 5d5ce8e, 2026-06-11].\nHopf coframe computed symbolically:\n  w12 = tan(a)*e2,  w13 = -cot(a)*e3,  w23 = 0\nInvariant S3 frame (left-invariant vielbeins):\n  w_ij = eps_ijk * sigma_k / rho  (constant, NO alpha-dependence)\nPASS_FRAME_ARTIFACT_CONFIRMED. Candidate answer to Tom Q2.",
+          "Work Performed: How the Result Was Reached": "G2 gate COMPLETE [VERIFIED-sympy 14/14, exit 0, commit 5d5ce8e, 2026-06-11].\nHopf coframe computed symbolically:\n  w12 = tan(a)*e2,  w13 = -cot(a)*e3,  w23 = 0\nInvariant S3 frame (left-invariant vielbeins):\n  w_ij = eps_ijk * sigma_k / rho  (constant, NO alpha-dependence)\nPASS_FRAME_ARTIFACT_CONFIRMED. Candidate answer to the cot(2a) question.",
           "Result / Formula / Evidence": "tan(a) - cot(a) = -2 cot(2a)   (exact identity) [T1, VERIFIED-sympy]\n\nHopf coframe:\n  w12 = tan(a)*e2,  w13 = -cot(a)*e3,  w23 = 0\n\nInvariant frame:\n  w_ij = eps_ijk * sigma_k / rho\n  (constant -> no alpha-dependent obstruction)\n\n[VERIFIED-sympy 14/14, PASS_FRAME_ARTIFACT_CONFIRMED, 2026-06-11]",
-          "Interpretation: What This Gives the Theory": "G2 CONFIRMED (2026-06-11): cot(2a) is a Hopf-frame artefact -- vanishes in the left-invariant S3 frame. NOT a physical singularity. Candidate answer to Tom Q2. Physical promotion BLOCKED (lambda still free)."
+          "Interpretation: What This Gives the Theory": "G2 CONFIRMED (2026-06-11): cot(2a) is a Hopf-frame artefact -- vanishes in the left-invariant S3 frame. NOT a physical singularity. Candidate answer to the cot(2a) question. Physical promotion BLOCKED (lambda still free)."
         },
         {
           "#": 19,
@@ -229,7 +230,7 @@
           "#": 3,
           "Input / Starting Point": "[VERIFIED 2026-06-11] The cot(2a) obstruction is a Hopf-frame artifact.",
           "Status\n(0-1)": 0.97,
-          "Work Performed: How the Result Was Reached": "G2 CONFIRMED (PASS_FRAME_ARTIFACT_CONFIRMED, 14/14 sympy): the singular-looking term comes from the Hopf-frame vielbein. In the left-invariant S3 frame the connection is CONSTANT (eps_ijk*sigma_k/rho) -- no alpha-dependent cot(2a). Candidate answer to Tom Q2.",
+          "Work Performed: How the Result Was Reached": "G2 CONFIRMED (PASS_FRAME_ARTIFACT_CONFIRMED, 14/14 sympy): the singular-looking term comes from the Hopf-frame vielbein. In the left-invariant S3 frame the connection is CONSTANT (eps_ijk*sigma_k/rho) -- no alpha-dependent cot(2a). Candidate answer to the cot(2a) question.",
           "Result / Formula / Evidence": "tan(a) - cot(a) = -2 cot(2a)   (exact identity)\nHopf coframe:  w12 = tan(a)*e2,  w13 = -cot(a)*e3\nInvariant frame:  w_ij = eps_ijk*sigma_k/rho  (constant)\n\n[VERIFIED-sympy 14/14, 2026-06-11]"
         },
         {
@@ -245,42 +246,6 @@
           "Status\n(0-1)": 0.85,
           "Work Performed: How the Result Was Reached": "Numerical check 2026-06-15: 1-loop V_eff for Dirac on S1, KK masses Ml=(l+3/2)/rho. V(0)=-7.98e-05 (min), V(0.5)=+7.98e-05 (max). 99.7% from l=0,n=1. K2(x)>0 for all x>0 -> all cosine coefficients positive -> lambda=0 analytic global min. Robust for R/rho in {0.5,1.0,2.0,5.0}. [VERIFIED-inline, scope: proxy geometry]",
           "Result / Formula / Evidence": "V_eff(lambda) = -Sum dl*K2(2pi*n*Ml*R)/n^2*cos(2pi*n*lambda)\nK2(x) > 0 -> V minimized at lambda=0\ndelta(0,0,lambda=0) = 0  (BG-H1 zero mode)\nHosotani min = zero mode: CONSISTENT\nlambda = FREE (Hosotani selects spin structure, NOT lambda_V)"
-        },
-        {
-          "section": "QUESTIONS FOR TOM LAWRENCE   --   What we ask, why, and what each answer gives us"
-        },
-        {
-          "#": "Q#",
-          "Input / Starting Point": "Question to Tom",
-          "Work Performed: How the Result Was Reached": "Why we ask",
-          "Result / Formula / Evidence": "What the answer gives us"
-        },
-        {
-          "#": "Q1",
-          "Input / Starting Point": "Does replacing the naive separable ansatz with the standard S3 spinor frame (SU(2)_L x SU(2)_R basis) make sense in your framework?",
-          "Work Performed: How the Result Was Reached": "We made a major architectural choice: replaced Tom's original separable ansatz with the standard SU(2)_L x SU(2)_R spinor-harmonic basis. This is the foundation of the entire lambda-B5 thread.",
-          "Result / Formula / Evidence": "YES -> G2 gate and all lambda-B5 results stand.\nNO -> need to understand Tom's basis and potentially rebuild the scaffold."
-        },
-        {
-          "#": "Q2",
-          "Input / Starting Point": "Should cot(2a) disappear precisely when using the correct spinor basis (not in the naive separable ansatz)?",
-          "Work Performed: How the Result Was Reached": "We proved (G2 gate, 14/14 sympy checks) that cot(2a) is a Hopf-frame artifact, not a physical singularity. Tom can confirm or falsify this independently.",
-          "Result / Formula / Evidence": "YES -> G2 PASS confirmed by external expert.\nNO -> cot(2a) points to something deeper in Tom's theory we haven't captured yet."
-        },
-        {
-          "#": "Q3",
-          "Input / Starting Point": "Should lambda remain free at the S3 stage, or is it fixed later -- via S3 x S6, action principle, gauge normalization, or Higgs / Forgacs-Manton mechanism?",
-          "Work Performed: How the Result Was Reached": "The most important question. Items 15-17 show lambda enters only as an overall multiplier and could not be fixed from S3 geometry alone (all routes tested: Weinberg, Dereli, spectral action, Casimir, Freund-Rubin). Tom may know the fixing mechanism.",
-          "Result / Formula / Evidence": "Mechanism named -> next major gate identified.\nlambda stays free -> confirms the no-go; shifts focus to S3 x S6 or dynamics layer.\nThis determines the entire next phase."
-        },
-        {
-          "#": "Q4",
-          "Input / Starting Point": "Are we using the correct alpha convention and S3 measure? (geodesic polar vs Hopf angle; sin(2a)da vs sin^2(a) sin(theta) da dtheta dphi)",
-          "Work Performed: How the Result Was Reached": "[ANSWERED 2026-06-15 by Tom]\n\nCritical technical alignment. If Tom uses geodesic polar alpha (Camporesi-Higuchi) while we use Hopf angle alpha, all integrals shift systematically.",
-          "Result / Formula / Evidence": "[RESOLVED]\nTom confirmed: same Hopf alpha; his theta = our phi (azimuthal x1x2); Ben Achour theta = pi/2 - Tom theta_current (theta=0 on x4-axis). rho^3/2 = rho^3 * 1/2 confirmed numerically. All our integrals directly comparable to Tom's work."
-        },
-        {
-          "section": "Together these 4 answers determine:  (1) whether our basis is correct  .  (2) whether the cot(2a) conclusion holds  .  (3) the next research direction for lambda  .  (4) whether all computed integrals are comparable to Tom's work"
         }
       ]
     },
@@ -609,11 +574,7 @@
         },
         {
           "#": "OPEN CHANNELS (require new physics/data):",
-          "Status (0-1)": "G72: triality bundles (awaiting Tom Lawrence input)\nG91: H1 vs H2 for lambda=1/3 (need S2xS6 experiment)\nG88F: full 4D reduced action mass extraction\nlambda_NP: physical origin of 1/3 value\nUplift mechanism: how AdS -> Minkowski"
-        },
-        {
-          "#": "QUESTIONS FOR TOM (status 2026-06-24):",
-          "Status (0-1)": "Q1: S3 spinor frame basis -- still awaiting response\nQ2: cot(2a) disappears in correct frame? -- OUR ANSWER: YES (G2 PASS_FRAME_ARTIFACT, [VERIFIED-sympy 14/14]). Awaiting Tom confirmation.\nQ3: Is lambda fixed at S3xS6 stage? -- OUR ANSWER: lambda=FREE (G83-G86B, META-C1 theorem). Awaiting Tom insight.\nQ4: Alpha convention? -- RESOLVED (Tom confirmed 2026-06-15). Ben Achour theta = pi/2 - Tom theta_current."
+          "Status (0-1)": "G72: triality bundles (awaiting external input)\nG91: H1 vs H2 for lambda=1/3 (need S2xS6 experiment)\nG88F: full 4D reduced action mass extraction\nlambda_NP: physical origin of 1/3 value\nUplift mechanism: how AdS -> Minkowski"
         }
       ]
     },
@@ -737,10 +698,6 @@
         {
           "#": "OPEN CHANNELS (updated 2026-07-06):",
           "Work Performed": "G91 H1-vs-H2 -> CLOSED by G104 (S2xS6 experiment done; geometry cannot distinguish; blindness is general).\nG72 triality bundles -> clarified by G102 (3rd channel = explicit fibre-Spin(8) postulate; awaits Tom).\nlambda physical origin -> theorem: FREE (G103, both sides).\nUplift AdS->Minkowski -> still open (R^4 saddle parked)."
-        },
-        {
-          "#": "QUESTIONS FOR TOM (status 2026-07-06):",
-          "Work Performed": "UNCHANGED -- pause in effect since 2026-06-22, do NOT initiate contact. New question crystallized (G102): does Tom's model carry an independent Spin(8) fibre symmetry, or are his fermions strictly SO(7)-geometric? Video-abstract [INFERRED] leans SO(7), not Spin(8) -- awaits Part 4/5."
         }
       ]
     }

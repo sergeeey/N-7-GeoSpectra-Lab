@@ -23,7 +23,6 @@
 - Target: N=2.0 after Gate 3 (2-4 weeks)
 
 **Next milestones:**
-- Tom Lawrence message: 23 мая 09:00-10:00 UK time
 - CAMP pitch: 27 мая (5-minute presentation, N_geom=1.75 evidence)
 - Gate 3 start: post-CAMP (6615-case full diagnostic analogous to S²×S¹)
 
@@ -230,7 +229,7 @@
 **Mitigation:**
 - Send message 23 мая (4 days before CAMP)
 - Gentle follow-up 25 мая if no response
-- Prepare CAMP pitch independently (doesn't require Tom confirmation)
+- Prepare CAMP pitch independently
 
 **Impact:** Gate 2 → Gate 3 transition independent of Tom. CAMP attendance valuable but not blocking.
 
@@ -263,7 +262,6 @@
 
 ### Immediate (23-27 мая)
 
-1. **Tom Lawrence message** (23 мая, 09:00-10:00 UK time)
    - Subject: S³×S¹ operators — Track C Gate 2 complete
    - Content: Smoke test + controls validated, eigenvalues match theory, CAMP discussion request
    - Attachment: GATE_2_PROGRESS_v0.1.19.md (summary)
@@ -364,7 +362,6 @@
 - Independent validation: positive control vs analytical, negative control vs random
 - Baseline metrics: gap/kernel/symmetry consistent with S³ Dirac theory
 
-**Next milestone:** Tom Lawrence message (23 мая) → CAMP (27 мая) → Gate 3 post-CAMP
 
 ---
 

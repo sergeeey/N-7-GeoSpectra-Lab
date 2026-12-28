@@ -96,7 +96,7 @@ third (vector, 8_v) channel is not derivable inside this construction (G102,
 2026-07-05); it is a postulate. G44 (2026-06-20)
 shows G₂ (S⁶'s isotropy group) cannot distinguish the three SO(8) triality reps
 by G₂-content alone (8_v≅8_s≅8_c as G₂-modules) — the same fact G73 uses, for a
-different purpose. See `TOM_RECONSTRUCTION_ACH_MATRIX.md` Case 7 for the full
+different purpose. See `tom_s3_spinor_toy/experiments/20260701-g100-ach-g44-g73-audit/decision.md` for the full
 reconciliation.
 
 ---
@@ -121,7 +121,7 @@ validation partners. Independent codebase, independent benchmarks.
 | **Aggregate true-IPR contrast** (W=20 vs W=0) | **7.07×** (≈ 7.15× before S³ Dirac operator fix — **<1.1% change**, signal survived correction) |
 | **Specificity cascade** | 5 levels — see Key Result below |
 | **Total cases analyzed** | 306 (216 Gate 4B + 54 negative controls + 18 wilson scrambled + 18 spectral extended) |
-| **Active direction** | Per-family divergence audit (ring stable, spectral_circle weakening); planned port to S³×S² per Tom Lawrence redirect (CAMP 2026-05-26) |
+| **Active direction** | Per-family divergence audit (ring stable, spectral_circle weakening); planned port to S³×S² |
 | **Active falsification tests** | FT-1 (r-stat W=0 baseline anomaly), FT-2 (inter-family IPR divergence), FT-3 (FSS strengthening vs denominator artifact) — see `docs/CLAIMS_AND_CAVEATS.md` |
 
 **What "DISCRETIZATION_SENSITIVE / GEOMETRY_AGNOSTIC" means in one sentence:**

@@ -1,5 +1,7 @@
 # Round49-RGE Decision — Forward RGE running to the geometric string scale
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 **Date:** 2026-07-13
 **Verdict: PROMOTE** (as a quantitative, tool-verified descriptive result;
 does not resolve the underlying physical question of which scale/mechanism

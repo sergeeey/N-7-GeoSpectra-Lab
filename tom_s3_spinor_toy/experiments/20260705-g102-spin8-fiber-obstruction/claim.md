@@ -55,5 +55,5 @@ computation. The remaining 1/3 of G67-C3 is a model-building input, not a deriva
 **What this does NOT mean:**
 1. Does NOT change any PROMOTE verdict (G73/G74A/G74B computations stand as computed).
 2. Does NOT prove N_gen≠3 — it classifies the missing "×3" input as a postulate (fiber Spin(8)),
-   exactly the sharp question to put to Tom when he returns (do NOT initiate contact).
+   exactly the sharp open question.
 3. Does NOT rule out non-geometric UV completions where an independent Spin(8) gauge sector exists.

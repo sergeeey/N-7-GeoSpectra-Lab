@@ -100,7 +100,7 @@ chirality doubling) must be confirmed from a primary source, NOT assumed.
 - C-H S³ radial blocks: `tom_s3_spinor_toy/reference_spinor_harmonics.py`,
   `discrete_radial_dirac_proxy.py` (verified in AV-2 G0/G1).
 - S¹ Fourier blocks: trivial (e^{imθ}), but spin structure m-set is the G0 item.
-- NOT dependent on Tom's reply — this track uses only standard differential geometry.
+- NOT dependent on external input — this track uses only standard differential geometry.
 
 ## Scope Fence
 

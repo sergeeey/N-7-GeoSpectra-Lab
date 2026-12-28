@@ -1,3 +1,6 @@
+> **Status (2026-12-25).** The coupling ratio named in this title is **not established** (G28: the volume rule is assumed,
+> not derived). N_gen and the other headline claims: see the README of `tom_s3_spinor_toy`.
+
 > **Correction notice (2026-12-24).** Parts of this document are superseded. N_gen = 3 is **not established**: the index 1 holds for the
 > twisted Dirac operator on S⁶ only, the third channel is a postulate (G102), and on the closed S³×S⁶ elliptic differential internal operators give no net 4D chirality
 > (C252 under its premises, C253). The values ρ₆ = 1.179 and κ = √(7/6) are **withdrawn** as predictions (W1, 2026-12-20).
@@ -18,13 +21,12 @@ reproduces, from geometry alone, the complete quantum number structure of one
 Standard Model generation. Extending to the spectral action, the inner fluctuation 
 of the Dirac operator yields separate SU(2) and SU(3) gauge kinetic terms with 
 a cross-spectator structure: the SU(2) coupling is controlled by Vol(S⁶) and 
-the SU(3) coupling by Vol(S³). This predicts the coupling ratio
+the SU(3) coupling by Vol(S³). Under this assumed volume rule (**not established**, see §4) the ratio is
 
 $$\frac{g_2^2}{g_3^2} = \frac{15\,\rho_3^3}{16\pi\,\rho_6^6}$$
 
 At equal compactification radii, this gives 0.298, matching the SM value at M_Z 
-(0.286) within 4.3% with no free parameters. The weak/strong hierarchy g₂ < g₃ 
-is a geometric consequence, not a phenomenological input. Three postulates of 
+(0.286) within 4.3%. Three postulates of 
 the Connes–Chamseddine–Marcolli (CCM 2006) spectral triple become derived results.
 
 ---
@@ -79,6 +81,12 @@ sector asymmetry, not from a spinor counting argument.
 
 ## 4. Spectral Action and Gauge Kinetic Terms (G28)
 
+> **G28 status (2026-12-25): the coupling formula is NOT ESTABLISHED.** The rule that each gauge coupling is weighted by the
+> volume of the factor on which its fluctuation does not live is an input of the G28 script, not a result of it, and the SU(3)
+> trace normalisation carries a factor-of-two ambiguity. 15/(16π) and everything built on it (G29, G54A, the Weinberg-angle
+> estimate) are conditional on that rule.
+> An earlier version printed 4π³ρ₆⁶/45 instead of 16π³ρ₆⁶/45.
+
 Under the inner fluctuation D₃ → D₃ + A, where A is the SU(2) spin connection 
 of S³ (the Levi-Civita connection in Hopf frame: ω^{12}_θ = sin α, ω^{13}_φ = −cos α), 
 the heat kernel expansion of the spectral action Tr f(D²/Λ²) gives:
@@ -88,7 +96,7 @@ $$\Delta a_4 = -\frac{1}{12}\int \mathrm{Tr}_\mathrm{spinor}(F^2)\,\mathrm{dvol}
 The **cross-spectator structure** is the key non-obvious result:
 
 - The SU(2) gauge field lives on S³, but its coupling weight comes from **S⁶**:
-$$\frac{1}{g_2^2} = f_0 \cdot \frac{c_\mathrm{SU2} \cdot N_{s6} \cdot \mathrm{Vol}(S^6)}{12} = f_0\cdot\frac{4\pi^3\rho_6^6}{45}$$
+$$\frac{1}{g_2^2} = f_0 \cdot \frac{c_\mathrm{SU2} \cdot N_{s6} \cdot \mathrm{Vol}(S^6)}{12} = f_0\cdot\frac{16\pi^3\rho_6^6}{45}$$
 
 - The SU(3) gauge field lives on S⁶, but its coupling weight comes from **S³**:
 $$\frac{1}{g_3^2} = f_0 \cdot \frac{c_\mathrm{SU3} \cdot N_{s3} \cdot \mathrm{Vol}(S^3)}{12} = f_0\cdot\frac{\pi^2\rho_3^3}{3}$$
@@ -106,7 +114,7 @@ $$\boxed{\frac{g_2^2}{g_3^2} = \frac{15\,\rho_3^3}{16\pi\,\rho_6^6}}$$
 
 | Configuration | g₂²/g₃² | Notes |
 |--------------|----------|-------|
-| Equal radii ρ₃=ρ₆=1 | 15/(16π) = **0.2984** | Zero free parameters |
+| Equal radii ρ₃=ρ₆=1 | 15/(16π) = **0.2984** | Conditional on the assumed volume rule |
 | SM at M_Z (PDG 2022) | **0.2865** | Error +4.3% |
 | SM match (exact) | 0.2865 | Requires ρ₃/ρ₆² = 0.986 (1.4% from unity) |
 | GUT unification g₂=g₃ | 1.000 | ρ₃/ρ₆² = (16π/15)^{1/3} = 1.496 |
@@ -175,9 +183,8 @@ different manifold, NCG method, explicit spectral action.
 
 A 32-component spinor on S³×S⁶ reproduces one SM generation with correct gauge 
 structure, chirality, electric charges, NCG Dirac operator, and Yukawa texture — 
-all from geometry. The spectral action predicts the coupling ratio g₂²/g₃² = 15/(16π) 
-at equal radii, matching SM at M_Z within 4.3% with zero free parameters. 
-The weak/strong hierarchy is geometric.
+all from geometry. With an assumed volume rule (not established, see §4) the spectral action gives g₂²/g₃² = 15/(16π) 
+at equal radii, matching SM at M_Z within 4.3%.
 
 All results are machine-verified: 1696 pytest tests,
 github.com/sergeeey/N-7-GeoSpectra-Lab.

@@ -1,6 +1,6 @@
 """S6-HARM-G2: SO(6) root generators in nested sphere coordinates.
 
-Parallel to Tom Lawrence S³ rows 13, 15:
+Parallel to S³ rows 13, 15:
   Row 13: ∂_θ + ∂_θ̃ = Î_{3L}  (Cartan = pure azimuthal)
   Row 15: cot(2α) = Hopf-frame artifact, not physical
 
@@ -204,7 +204,7 @@ results["T7_cotb1_hierarchy"] = (
 )
 results["T7_tom_analog"] = (
     "cotβ_k on S⁶ = frame artifact (nested sphere), "
-    "analog of cot(2α) on S³ (Tom row 15: Sounds right)"
+    "analog of cot(2α) on S³ (row 15)"
 )
 
 # ── Summary ──────────────────────────────────────────────────────────────────

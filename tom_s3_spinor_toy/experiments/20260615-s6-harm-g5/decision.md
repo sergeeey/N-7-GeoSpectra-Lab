@@ -44,6 +44,5 @@ not specific to any one computation.
 
 ## Next steps (open, not committed)
 
-- Close S6-HARM branch (G0→G5 complete) and summarize for Tom update
-- Tom Lawrence correspondence: await reply on rows 17+19 before S³ structure changes
+- Close S6-HARM branch (G0→G5 complete) and summarize
 - ACH matrix: G4/G5 close λ-identifiability evidence chain

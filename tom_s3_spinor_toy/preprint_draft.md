@@ -2,6 +2,7 @@
 > twisted Dirac operator on S⁶ only, the third channel is a postulate (G102), and on the closed S³×S⁶ elliptic differential internal operators give no net 4D chirality
 > (C252 under its premises, C253). The values ρ₆ = 1.179 and κ = √(7/6) are **withdrawn** as predictions (W1, 2026-12-20).
 > Current statements: the README of `tom_s3_spinor_toy`. The text below is kept as written.
+> The gauge coupling formula (G28) and the ratio 15/(16π) are **not established** (2026-12-25): the volume rule is assumed.
 
 # Three Generations from the Geometry of S³×S⁶
 

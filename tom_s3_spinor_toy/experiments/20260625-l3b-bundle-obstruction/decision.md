@@ -64,7 +64,7 @@ the zero modes from different channels are Spin(8)-invariantly orthogonal → N_
 - Path B (G₂ geometry): RULED OUT by Theorem E-L3B.
 - Path A (Spin(8) Schur): Mathematically valid IF the compactification setup preserves
   Spin(8) as an internal symmetry. This is the missing physical input.
-  Needs: Tom Lawrence to confirm whether the S³×S⁶ setup has Spin(8) as a symmetry
+  Needs: confirmation whether the S³×S⁶ setup has Spin(8) as a symmetry
   of the fiber sector.
 
 ---

@@ -202,8 +202,6 @@ The 7.07× aggregate contrast observed in Gate 4B requires diagnostic investigat
 ### Immediate (today)
 
 #### 1. ❌ PAUSE all external communication
-- **DO NOT** email Tom Lawrence about "signal preserved"
-- **DO NOT** email Thomas Buckholtz (Stanford intro)
 - **DO NOT** update Zenodo DOI with "PASS" verdict
 
 **Why:**  
@@ -352,58 +350,6 @@ What diagnostic experiments would falsify each hypothesis?")
 - ✅ **Still publishable:** Negative Controls failure is a methodological contribution
 
 **Net:** Neutral to slightly negative (publication delayed but still viable)
-
----
-
-## Tom Lawrence Communication Strategy
-
-### ❌ DO NOT send "signal preserved" email
-
-**Why:**
-- Negative Controls failure invalidates "signal preserved" interpretation
-- Premature positive communication → reputation damage when retracted
-
----
-
-### ✅ Honest update (after diagnostics)
-
-**Email subject:** GeoSpectra Negative Controls Update — Diagnostic Investigation
-
-**Draft:**
-```
-Hi Tom,
-
-Quick update on GeoSpectra:
-
-Gate 4B v0.1.24 corrected rerun showed signal preserved (7.07× vs 7.15×), 
-which initially looked promising. However, Negative Controls revealed a 
-critical issue:
-
-Two of three controls PASSED unexpectedly:
-- scrambled_geometry: 4.25× (should be <2.0×)
-- broken_wilson_term: 8.20× (should be <2.0×, actually STRONGER than Gate 4B!)
-
-This suggests the harness cannot distinguish the S³×S¹ signal from broken 
-baselines. The 7.07× may be a generic disorder effect, not geometry-specific.
-
-I'm running diagnostic investigations to determine:
-1. Is scrambling too weak (partial S³ structure preserved)?
-2. Why does disabling Wilson term ENHANCE the signal?
-3. Is IPR metric dimension-driven rather than geometry-driven?
-
-Once diagnostics complete (1–2 weeks), I'll know whether:
-- Controls need redesign (stronger scrambling/breaking), OR
-- Signal is genuinely non-specific (harness methodology lesson)
-
-Either way: honest negative result, still publishable, but delays S³×S² fork.
-
-I'll update you when diagnostics complete.
-
-Best,
-Sergey
-```
-
-**Timing:** After diagnostic experiments complete (1–2 weeks)
 
 ---
 

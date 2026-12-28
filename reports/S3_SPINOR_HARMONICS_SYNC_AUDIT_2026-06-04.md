@@ -46,7 +46,7 @@ Working tree:          DIRTY
 |---|---|---|---|---|
 | `SPINOR_HARMONICS_LITERATURE_AUDIT_2026-06-04.md` | `reports/` | ❌ untracked | 7463 B | 2026-06-05 13:51 |
 
-**Other artifacts referenced in the autonomous session** (`knowledge/physics/spinor-harmonics-s3-literature-2026-06-04.md`, `correspondence/tom-letter-enrichment-draft-2026-06-04.md`, `daily/2026-06-04-autonomous-research-summary.md`) are reported to live in the Obsidian vault under `C:\Users\serge\.claude\memory\`, NOT in the repo. They are out of scope for this repo-side audit. They are NOT verified here.
+**Other artifacts referenced in the autonomous session** (`knowledge/physics/spinor-harmonics-s3-literature-2026-06-04.md`, `daily/2026-06-04-autonomous-research-summary.md`) are reported to live in the Obsidian vault under `C:\Users\serge\.claude\memory\`, NOT in the repo. They are out of scope for this repo-side audit. They are NOT verified here.
 
 ---
 
@@ -124,7 +124,7 @@ The following must NOT be transmitted externally (e.g. to Tom) or written into `
 1. **"Tom's α-problem is fully solved in the literature."** (C1) — overclaim. Strongest defensible phrasing: "Two peer-reviewed references (Camporesi-Higuchi 1996; Ben Achour 2016) construct explicit S^N spinor / vector harmonics with Jacobi-polynomial angular dependence; whether they resolve Tom's specific question is for him to judge."
 2. **"Tom omitted the spin-connection term."** (C8) — speculative claim about another researcher's derivation. We have not read Tom's actual derivation step-by-step.
 3. **Camporesi-Higuchi equation numbers (3.9, 3.25, 3.26, 3.34) and formula quotations** (C5, C6) — cited from session memory, not from a local copy of the paper. Verify against the actual PDF before quoting in any external message.
-4. **"√sin(2α) is the measure factor `√g`."** (C7) — interpretive claim that requires Tom's confirmation. We can show algebraically what `√g` is in his coordinates, but cannot assert what Tom's ansatz "is essentially."
+4. **"√sin(2α) is the measure factor `√g`."** (C7) — interpretive claim that requires external confirmation. We can show algebraically what `√g` is in his coordinates, but cannot assert what Tom's ansatz "is essentially."
 5. **"ALL DISCRETIZATION_SENSITIVE variation comes from the S¹ family."** (C4) — too universal. Soften to "the S¹ factor is the only source of family-to-family variation in the current construction; the S³ factor enters only as a diagonal block scaling."
 
 ---

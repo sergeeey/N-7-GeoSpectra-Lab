@@ -31,7 +31,7 @@ from the fermion charge content and its geometric origin is left open; an intern
 member of a family of anomaly-free U(1) generators, not uniquely selected. With it, Q = T3L + T3R + (B-L)/2 holds
 and all 32 spinor states match one SM generation (representation content only).
 
-The gauge coupling ratio g2^2/g3^2 = 15/(16 pi) = 0.2984 at equal radii differs from the SM value at M_Z by 4.1%
+Not established (the volume rule behind it is assumed, not derived): the gauge coupling ratio g2^2/g3^2 = 15/(16 pi) = 0.2984 at equal radii differs from the SM value at M_Z by 4.1%
 (inputs alpha_em^-1 = 127.955, sin^2 theta_W = 0.23122, alpha_s = 0.1179). Running the ratio to the string scale
 of the construction gives a mismatch of about 3.4x, so the agreement at M_Z is a near-electroweak-scale
 coincidence, not a scale-consistent match.

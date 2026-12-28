@@ -88,7 +88,8 @@ from fermion charge content rather than from the isometry group directly, with i
 geometric origin left open (\S\ref{sec:open}). The full electric charge formula
 $Q = T_{3L} + T_{3R} + (B{-}L)/2$ then follows, with all 32 spinor states matching one SM
 generation (representation content only). The gauge coupling ratio
-$g_2^2/g_3^2 = 15/(16\pi)$ at equal radii agrees with the SM value at $M_Z$
+$g_2^2/g_3^2 = 15/(16\pi)$ at equal radii rests on a volume rule that is assumed, not derived, and is
+\emph{not established} (\S\ref{sec:coupling}); numerically it agrees with the SM value at $M_Z$
 within 4.1\% of its value at $M_Z$ (for $\alpha_s(M_Z)=0.1179$); running this ratio via one-loop SM RGE to the theory's own predicted
 scale $M_s$ instead gives a value $\approx 3.4\times$ away from the geometric
 prediction, stable to $0.2\%$ across current PDG uncertainty, indicating the
@@ -356,7 +357,7 @@ satisfies $6Y\in\ZZ$ with no denominators exceeding~6.
   k_Y = \frac{\Tr(Y^2)}{\Tr(T_{3L}^2)} = \frac{10/3}{2} = \frac{5}{3}.
 \end{equation}
 This is the canonical $\mathrm{SU}(5)$-GUT normalization. Combined with
-$g_2^2/g_3^2 = 15/(16\pi)$ (\S\ref{sec:coupling}):
+$g_2^2/g_3^2 = 15/(16\pi)$ (not established, \S\ref{sec:coupling}):
 \begin{equation}
   \frac{g_Y^2}{g_3^2} = \frac{3}{5}\cdot\frac{15}{16\pi} = \frac{9}{16\pi} \approx 0.179.
 \end{equation}
@@ -397,8 +398,13 @@ The Higgs field appears as a bidoublet $(2,2)_0$ under $\mathrm{SU}(2)_L\times\m
 from the $D_F$ Yukawa intertwiner. Its location in the $S^3$ factor explains why the Higgs
 couples to fermion generations but not to the color sector.
 
-\subsection{Gauge coupling ratio prediction}
+\subsection{Gauge coupling ratio (not established)}
 \label{sec:coupling}
+
+\textbf{Status (2026-12-25): not established.} The rule that each gauge coupling is weighted by the
+volume of the factor on which its fluctuation does not live is an input of the gate G28 computation,
+not a result of it, and the trace normalisation of $\mathrm{SU}(3)$ carries a factor-of-two ambiguity.
+The formulae below, and everything built on $15/(16\pi)$, are conditional on that rule.
 
 The spectral action $\Tr f(D^2/\Lambda^2)$ on $S^3\times S^6$ produces gauge kinetic terms
 with coupling squared proportional to the inverse volume of the \emph{spectator} factor (the
@@ -1784,8 +1790,7 @@ work.
   candidate mechanism for $\lambda$.
 
 \item \textbf{Gauge coupling unification / $\mathrm{U}(1)_{B-L}$ origin.} The base
-  coupling-ratio prediction $g_2^2/g_3^2=15/(16\pi)$ (\S\ref{sec:coupling}) is a solid,
-  separately-caveated geometric result and does not require correction. The downstream
+  coupling-ratio prediction $g_2^2/g_3^2=15/(16\pi)$ (\S\ref{sec:coupling}) is conditional on an assumed volume rule and is not established. The downstream
   Weinberg-angle estimate (\S\ref{sec:weinberg}), however, assumes
   $g_{\mathrm{SU}(4)}=g_3$; no $\mathrm{SU}(4)$ gauge sector acting on the fermion zero
   modes has been derived, so the Weinberg-angle estimate does not currently follow from

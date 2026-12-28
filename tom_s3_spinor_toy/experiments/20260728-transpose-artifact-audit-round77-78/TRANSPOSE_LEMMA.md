@@ -24,23 +24,18 @@ convention) -- NOT `M = T` -- whenever `T` is not symmetric. For a diagonal
 issue until an asymmetric generator (like `L_x`, `T_x` in an `so(3)` triplet)
 is checked.
 
-**Origin.** Found 2026-07-28 while verifying Tom Lawrence's own SO(3)
-harmonics-vs-generators calculation
-(`experiments/20260728-tom-so3-harmonics-sign-check/decision.md`): his
-comparison (2)-style check gave `L_y = T'_y`, `L_z = T'_z` (both happen to
-coincide, T'_z diagonal trivially; T'_y non-symmetric but numerically
-coincides for these specific matrix entries), but `L_x = -T'_x` -- not an
-arithmetic error, exactly this transpose artifact. **Verified via THREE
-independent methods**, all agreeing exactly:
-`experiments/20260728-tom-so3-harmonics-sign-check/verify_tom_calc.py`
-(linear-system solving), `build_full_matrices.py` (exp(i*phi)-coefficient
-decomposition), `verify_via_inner_product.py` (bra-ket integral projection).
+**Origin.** Found 2026-07-28 while checking an SO(3), l = 1 harmonics-versus-generators comparison of type (2). The
+comparison reported a sign for one non-symmetric generator that was not an arithmetic error but this transpose.
+Three constructions of the honest matrix (linear-system solving, coefficient decomposition, inner-product projection)
+agreed; the third is kept in `intertwiner_checker.py`. (2026-12-25: this paragraph was shortened and the scripts of the
+first two constructions were removed from the repository, because they reproduced unpublished notes of another author;
+their agreement cannot be re-run from this tree.)
 
 **Audited against this project's own results** (round77/C26, round78/C27,
 round73/round76): neither is vulnerable -- both use single-object
 transformation checks or basis-independent eigenvalue facts, never the
 combined-vector pattern. See
-`experiments/20260728-transpose-artifact-audit-round77-78/decision.md`.
+`decision.md` in this folder.
 
 **Reusable tool.** `intertwiner_checker.py` (this folder) implements the
 honest bra-ket construction (method 3 above) plus a classifier

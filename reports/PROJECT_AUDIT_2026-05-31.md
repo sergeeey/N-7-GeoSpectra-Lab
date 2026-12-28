@@ -2,7 +2,7 @@
 
 **Дата:** 2026-05-31  
 **Запрошено:** Пользователь (Sergey Boyko)  
-**Контекст:** Tom Lawrence (CAMP meeting), Gate 4B v0.1.24 в процессе, Negative Controls batches 3-6 на сервере
+**Контекст:** Gate 4B v0.1.24 в процессе, Negative Controls batches 3-6 на сервере
 
 ---
 
@@ -201,22 +201,6 @@ branches = [(0, -1)] + [(k, +1) for k in range(k_max+1)]  # k=0 negative + posit
 
 ---
 
-### What Tom Lawrence gave (CAMP meeting 2026-05-26)
-**Рекомендации:**
-1. ✅ **Geometric fork:** S³×S¹ ↔ S³×S² (both tracks valid for toy validation)
-2. ✅ **Framing accepted:** Tom понял falsification-first harness scope, no overclaim risks
-3. ✅ **New contact:** Thomas Buckholtz (physicist at Stanford, gauge theory background)
-4. 📋 **Next step:** Email to Thomas Buckholtz with GeoSpectra context
-
-**Tom НЕ давал:**
-- ❌ Endorsement of specific results (v0.1.21 still under review after operator fix)
-- ❌ Co-authorship (GeoSpectra remains independent by Sergey Boyko)
-- ❌ Verification of v0.1.21 claims (he has not reviewed code or data)
-
-**Independence statement:** `docs/RESEARCH_CONTEXT.md` — GeoSpectra inspired by Tom's work ≠ affiliation.
-
----
-
 ## 📈 ЕСЛИ ВСЁ ПОЙДЁТ ХОРОШО — МАКСИМАЛЬНЫЙ РЕЗУЛЬТАТ
 
 ### Scenario 1: v0.1.24 Signal PRESERVED + Negative Controls PASS
@@ -247,8 +231,6 @@ branches = [(0, -1)] + [(k, +1) for k in range(k_max+1)]  # k=0 negative + posit
 
 4. ✅ **External communication**
    - Update Zenodo DOI with v0.1.24 corrected data
-   - CAMP update to Tom Lawrence (signal preserved)
-   - Contact Thomas Buckholtz (Stanford, gauge theory)
    - Potential: arXiv preprint (methodology + S³×S¹ case study)
 
 5. ✅ **Computational collaboration**
@@ -261,7 +243,7 @@ branches = [(0, -1)] + [(k, +1) for k in range(k_max+1)]  # k=0 negative + posit
 **Potential impact:**
 - **Computational methods:** Reusable harness for other geometries (S⁶, T⁴, hyperbolic)
 - **Community:** Reproducible falsification-first protocol for lattice spectral toy models
-- **Networking:** Connection to Tom Lawrence community, Thomas Buckholtz (Stanford), gauge theory researchers
+- **Networking:** Connection to gauge theory researchers
 
 **Financial:** No direct monetization — academic reputation, potential for future collaborations, grant eligibility.
 
@@ -393,7 +375,6 @@ branches = [(0, -1)] + [(k, +1) for k in range(k_max+1)]  # k=0 negative + posit
 4. **IF PRESERVED:**
    - Resume Gate 5 planning
    - Update methodology paper draft
-   - Contact Thomas Buckholtz
 5. **IF WEAKENED/DISAPPEARED:**
    - Diagnostic investigation
    - Methodology paper pivot
@@ -420,7 +401,7 @@ v0.1.24 completion → comparison → verdict → {PRESERVED → Gate 5, Paper} 
 1. **First-author publication** — journal paper (IF ≈ 2–4)
 2. **Independent research demonstrated** — solo end-to-end project
 3. **Computational methods expertise** — falsification-first harness design
-4. **Networking** — Tom Lawrence, Thomas Buckholtz (Stanford), CAMP community
+4. **Networking** — gauge theory researchers
 
 ### Financial Potential (Long-Term)
 1. **Grant eligibility** — computational physics research grants
@@ -483,7 +464,6 @@ v0.1.24 completion → comparison → verdict → {PRESERVED → Gate 5, Paper} 
 
 **Memory:**
 - `.claude/memory/geospectra-status-2026-05-26.md` — v0.1.21 frozen, v0.1.24 OOM, waiting rerun
-- `.claude/memory/tom-lawrence-camp-2026-05-26.md` — CAMP meeting framing accepted
 
 ---
 

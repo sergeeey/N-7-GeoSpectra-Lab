@@ -2,7 +2,7 @@
 
 ## Question
 
-The 2026-07-28 sign-check on Tom Lawrence's PDF found a specific bug class:
+The 2026-07-28 sign check found a specific bug class:
 comparing a differential operator to an abstract Lie-algebra matrix via
 "matrix times a combined vector of several DIFFERENT basis functions"
 silently differs from the honest per-basis-function matrix decomposition,
@@ -47,7 +47,7 @@ distinct basis functions. No row/column choice is involved.
 ## Verdict
 
 **Hypotheses (a) and (b) from the 2026-07-28 goal-expansion are both
-CLOSED, negative-but-valuable.** The transpose artifact found in Tom's PDF
+CLOSED, negative-but-valuable.** The transpose artifact found by that check
 does not apply to round77 or round78's own methodology -- not because the
 underlying physics is different, but because this project's own
 verification style (direct operator diagonalization; single-spinor
@@ -98,5 +98,4 @@ Read-only structural review, no new computation:
 ```
 experiments/20260717-round78-e12-multiplicity-gate/e12_multiplicity_gate.py
 experiments/20260717-round77-su2lr-correspondence-test/e11_su2lr_representation_check.py
-experiments/20260728-tom-so3-harmonics-sign-check/decision.md (source of the bug-class definition)
 ```

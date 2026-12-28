@@ -1,5 +1,9 @@
 # G64 Decision — C=0.986 Origin: Structural Independence
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
+> **Withdrawn 2026-12-20 (W1):** ρ_min = 1.179 no longer stands as a zero-fit prediction (see `20261220-w1-einstein-frame-recheck/decision.md`). The text below is kept as written.
+
 **Date:** 2026-06-21
 **Verdict:** PROMOTE — ρ_min is independent of C; G62 is a zero-fit with no SM input
 

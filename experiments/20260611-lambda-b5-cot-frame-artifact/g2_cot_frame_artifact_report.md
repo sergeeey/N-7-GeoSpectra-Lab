@@ -13,7 +13,7 @@
 cot(2α) is a Hopf-coordinate spin-connection frame artifact.
 It disappears completely in the left-invariant (Maurer-Cartan) frame on S³.
 
-**Answer to Tom's Q2:**
+**Answer to open question Q2:**
 > *"cot(2α) — expected to vanish with correct SO(4) spinor basis?"*
 >
 > Yes — cot(2α) = (cotα − tanα)/2 is the Hopf-frame spin connection combination
@@ -129,4 +129,4 @@ Order: G2 (done) → G1 (cheap, uses existing E0 harness) → G3 (only if G1 cle
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
 promotion = NONE; safe_for_runtime = False.
-Nothing written to Tom until he replies to 2026-06-09 message.
+

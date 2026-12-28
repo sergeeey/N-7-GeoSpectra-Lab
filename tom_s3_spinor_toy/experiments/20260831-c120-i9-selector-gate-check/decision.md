@@ -3,6 +3,8 @@ as literally described, but the reasoning for that was wrong; skeptic
 reconstructed a likely real referent AND surfaced a genuinely
 promising, unexplored candidate this round's own criteria asked for
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 **Verdict:** `F6_NOT_SUPPLIED_UNCONDITIONAL__F4_INSUFFICIENT_INFORMATION__PROBABLE_REFERENT_RECONSTRUCTED_POINTS_TO_ROUND116_NOT_ROUND115__NEW_UNEXPLORED_CANDIDATE_SURFACED`
 (replaces the original `F4_GATE_FAIL__SAME_SHAPE_AS_ROUND115_CIRCULARITY__NO_NEW_ACTION_PRINCIPLE_CITED`
 -- corrected in place, FL Step 8a skeptic pass, same day)

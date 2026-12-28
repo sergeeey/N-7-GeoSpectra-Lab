@@ -10,7 +10,7 @@ under this measure, and the measure is equivalent to its sin(2α)/2 form.
 
 This gate runs autonomously — it does not depend on Tom Q4 (α-convention confirmation).
 It verifies that the measure used throughout the project is internally consistent,
-which holds regardless of whether Tom confirms or corrects the replacement basis.
+which holds regardless of whether the replacement basis is confirmed or corrected.
 
 **Kill target (Strong Inference):**
 - FAIL (volume wrong, bilinear non-integrable, or measure inconsistent) →
@@ -52,6 +52,6 @@ which holds regardless of whether Tom confirms or corrects the replacement basis
 **Separation of concerns (key insight):**
 Tom Q4 asks WHICH spinor modes are canonical in the replacement basis U(α,θ,θ̃).
 This gate shows the S³ measure itself is valid and consistent.
-These are independent questions — the measure passes regardless of Tom's answer.
+These are independent questions — the measure passes regardless of that choice.
 
 **Status:** CLOSED PASS_S3_MEASURE_SELF_CONSISTENT

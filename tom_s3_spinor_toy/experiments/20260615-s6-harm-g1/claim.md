@@ -1,7 +1,7 @@
 # S6-HARM-G1: S⁶ Coordinates and Cartan Phase Structure
 
 **Date:** 2026-06-15
-**Gate:** G1 — координаты на S⁶ и фазовая структура (аналог Tom rows 11-14)
+**Gate:** G1 — координаты на S⁶ и фазовая структура (аналог S³ rows 11-14)
 **Depends on:** G0 PASS (SO(6) Clifford + Cartan generators H₁,H₂,H₃ + weights ±½)
 
 ## Question type
@@ -9,7 +9,7 @@ Descriptive — зафиксировать координатную систем
 Картановы фазы.
 
 ## Physical motivation
-Tom rows 11-14 на S³:
+Rows 11-14 на S³:
 - Row 11: координаты x¹=ρsinαcosθ, x²=ρsinαsinθ, x³=ρcosαsinθ̃, x⁴=ρcosαcosθ̃  → мера sin(2α)dα
 - Row 13: ∂_θ + ∂_θ̃ = Î_{3L},  ∂_θ - ∂_θ̃ = Î_{3R}
 - Row 14: спинор имеет фазу exp(i[i_L(θ+θ̃)+i_R(θ-θ̃)])

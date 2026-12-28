@@ -354,13 +354,12 @@ eigenvalue_neg = -(n + 1.5) / radius  # λ = -(n + 3/2) / R
 
 **Status:** Day 3 COMPLETE ahead of schedule (night of 20 мая vs planned 21-22 мая).
 
-**Next:** Gate 2 checkpoint decision (22 мая) → Tom message (23 мая) → CAMP (27 мая).
+**Next:** Gate 2 checkpoint decision (22 мая) → CAMP (27 мая).
 
 ---
 
 **Status:** GATE 2 Day 3 COMPLETE (controls validated)  
 **Next milestone:** Gate 2 checkpoint decision (22 мая)  
-**Checkpoint:** Tom message 23 мая → CAMP 27 мая
 
 ---
 

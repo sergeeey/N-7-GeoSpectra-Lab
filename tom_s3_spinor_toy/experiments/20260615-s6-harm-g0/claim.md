@@ -2,7 +2,7 @@
 
 **Date:** 2026-06-15
 **Gate:** G0 — algebraic foundation (parallel to S³ construction)
-**Motivated by:** Tom Lawrence answer row 19: S⁶ is a PARALLEL harmonic analysis track,
+**Motivated by:** S⁶ is treated as a PARALLEL harmonic analysis track,
 not a deferred one. SO(6) fundamental spinor expressed as functions of 6 S⁶ coordinates.
 
 ## Question type

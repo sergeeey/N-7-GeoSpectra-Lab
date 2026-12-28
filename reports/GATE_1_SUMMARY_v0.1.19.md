@@ -182,12 +182,6 @@
 
 ## Recommendations
 
-### For Tom Lawrence (CAMP meeting)
-
-1. **Frame as feasibility proof:** "Gate 1 shows Track C viable in weeks, not months."
-2. **Honest prototype status:** "S³×S¹ Hermitian + shape correct, physical eigenvalues in progress."
-3. **Ask for feedback:** "What validation evidence would CAMP community find most convincing?"
-
 ### For External Reviewers (post-Gate 3)
 
 1. **Wait for Gate 3:** Do NOT contact reviewers with Gate 1 prototype.
@@ -238,7 +232,7 @@ S³×S¹ operators implemented in 2 hours (AI-accelerated). Hermiticity validate
 
 **Next:** Gate 2 smoke test (week of May 20-24) → CAMP meeting May 27 with N_geom=2 preliminary evidence.
 
-**Timeline impact:** Track C 3-4 weeks (NOT 12 weeks). Tom meeting 27 мая with stronger pitch (N_geom=2 in progress) validated as achievable.
+**Timeline impact:** Track C 3-4 weeks (NOT 12 weeks).
 
 ---
 

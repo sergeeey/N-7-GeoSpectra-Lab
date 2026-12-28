@@ -1,5 +1,7 @@
 # E21 (round90) — Decision
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 > **⚠️ CORRECTION (2026-07-17, added retroactively after user review — original
 > text below unchanged):** the specific claim in Section 3a/4 below that
 > **Witten's `SU(2)` global anomaly** requires "an even number of gauged

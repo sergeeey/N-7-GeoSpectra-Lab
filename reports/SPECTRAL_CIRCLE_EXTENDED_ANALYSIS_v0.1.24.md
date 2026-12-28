@@ -100,15 +100,6 @@
 
 ## Next Steps
 
-### Priority 1 — Email Tom Lawrence
-
-**Subject:** Gate 4B specificity update — discretization matters
-
-**Key points:**
-1. Spectral_circle (FFT-based S³×S¹) shows WEAKENING FSS (-0.48)
-2. Ring/wilson_ring (lattice S³⊗S¹) show STABLE FSS (+0.01)
-3. Question: Does S³×S² paper use FFT or lattice discretization?
-
 ### Priority 2 — Update OUTCOMES.md
 
 **Downgrade Gate 4B claim:**
@@ -154,4 +145,4 @@ R²: 0.9874
 
 **Last updated:** 2026-06-01  
 **Status:** ✅ COMPLETE  
-**Next action:** Email Tom + update docs + delete server
+**Next action:** update docs + delete server

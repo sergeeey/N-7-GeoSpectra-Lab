@@ -1,5 +1,7 @@
 # G54-A Decision — Freund-Rubin Flux on S³×S⁶
 
+> **2026-12-25:** this result uses the G28 coupling formula, which is not established (volume rule assumed).
+
 **Date:** 2026-06-21  
 **Verdict:** PROMOTE (F1-F4 PASS; F4 completed as G54-F — Dine-Seiberg runaway in EH frame, 2026-06-21)
 

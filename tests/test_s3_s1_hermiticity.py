@@ -6,7 +6,7 @@ GATE 1 CHECKPOINT:
 - Pass threshold: 100% (all tests pass)
 
 SUCCESS CRITERIA:
-- All 6 tests pass → Gate 1 PASS → proceed to Tom message + Gate 2
+- All 6 tests pass → Gate 1 PASS → proceed to Gate 2
 - Any failure → Gate 1 FAIL → fallback Option A (contact reviewers)
 """
 
@@ -147,7 +147,7 @@ def test_gate_1_summary():
 
     if passed_count == total_count:
         print("\n✓ GATE 1: PASS — All Hermiticity tests passed")
-        print("→ Next: Send Tom message + prepare Gate 2 (smoke test)")
+        print("→ Next: prepare Gate 2 (smoke test)")
     else:
         print(f"\n✗ GATE 1: FAIL — {total_count - passed_count} tests failed")
         print("→ Fallback: Contact reviewers (Option A)")

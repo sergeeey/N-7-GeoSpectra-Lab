@@ -86,7 +86,7 @@ Spin structure fork unresolved (m∈ℤ vs m∈ℤ+1/2); no selection made.
 Invariant one-forms ξ̃/ξ̃′ are NOT in span(E_i/E′_i).
 Dereli-style matching impossible by tuning c_i^I.
 Required form: V = λ_geom·V_ω + Σc_i·V_modes.
-λ total NOT fixed; λ_geom conditionally canonical (pending Tom Q3).
+λ total NOT fixed; λ_geom conditionally canonical (open question: is λ fixed at a later stage?).
 
 Full record: `experiments/20260611-lambda-b5-structural-split/`
 
@@ -95,7 +95,7 @@ Full record: `experiments/20260611-lambda-b5-structural-split/`
 **Result:** cot(2α) is a Hopf-frame spin-connection artifact; absent in left-invariant frame.
 Mechanism confirmed: tan α − cot α = −2cot(2α); Hopf ω₁₂=tanα·e², ω₁₃=−cotα·e³;
 invariant frame ω_ij=ε_ijk σ_k/ρ has constant integer structure constants only.
-Answer to Tom Q2: yes, vanishes with correct SO(4) spinor basis.
+Does cot(2α) vanish? Yes, it vanishes with correct SO(4) spinor basis.
 Evidence: 14/14 sympy checks PASS.
 Full record: `experiments/20260611-lambda-b5-cot-frame-artifact/`
 
@@ -110,31 +110,19 @@ Full record: `experiments/20260611-lambda-b5-g1-invariant-frame-dirac/`
 ### LAMBDA-B5 G3 — OPEN (gate decision required)
 
 [D_a, D_b] curvature kill-test; su(2)_L ⊂ su(4) embedding (Dereli eq 4.12).
-Requires separate pre-registration. May be skipped — G0+G2+G1 already answer Tom Q2.
+Requires separate pre-registration. May be skipped — G0+G2+G1 already answer the cot(2α) question.
 
 ---
 
 ## Pending Items
 
-### Tom Lawrence — awaiting reply
-
-4 questions sent 2026-06-09 (LinkedIn). Status: no reply yet.
-
-Questions:
-1. Is replacement basis U(α,θ,θ̃) the correct spinor frame for S³?
-2. cot(2α) — expected to vanish with correct SO(4) spinor basis?
-3. λ — expected free at S³ stage, or fixed by S³×S⁶/action/gauge?
-4. α convention and S³ measure sin(α)cos(α)dα correct?
-
-**Constraint:** do NOT write to Tom until he responds.
-
 ### BG-GATE §4 — Phase 3 entry
 
-Geometry discrimination. Awaiting Tom Lawrence reply.
+Geometry discrimination. Open.
 
 ### P14B — S³ normalization robustness
 
-After Tom confirms replacement basis.
+After the replacement basis is settled.
 
 ### preserve/tom-s3-p5-p14-scaffold
 
@@ -163,7 +151,6 @@ research_only = yes                   — no physical promotion
 S³×S¹_solved = no                     — KT-3 PASS ≠ old problem resolved
 tom_ansatz → "solved"                 — FORBIDDEN PHRASING
 preserve → main merge                 — only via explicit audit/cherry-pick
-write to Tom Lawrence                 — only after his reply to 4 questions
 ```
 
 ---

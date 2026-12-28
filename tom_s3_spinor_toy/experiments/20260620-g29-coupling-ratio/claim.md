@@ -1,5 +1,7 @@
 # Claim — G29: Geometric coupling ratio g₂/g₃ vs SM
 
+> **2026-12-25:** this claim uses the G28 coupling formula, which is not established (volume rule assumed).
+
 **Date:** 2026-06-20  
 **Question type:** Predictive  
 **FL tier:** Standard

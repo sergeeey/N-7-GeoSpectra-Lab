@@ -133,7 +133,6 @@ Tom Lawrence claim (2026-05-26):
 
 **Question:** If Gate 4B harness accepts scrambled Wilson, does it also accept S³×S²?
 
-**Action:** Email Tom Lawrence with updated verdict + ask about S³×S² test priority.
 
 ### Priority 3 — Gate 4B v0.2.x Rerun Decision
 
@@ -143,7 +142,7 @@ Tom Lawrence claim (2026-05-26):
 - IF goal = "energy-resolved diagnostics" → YES (Tier 1 saves eigenvalues)
 - IF goal = "validate S³×S¹ specificity" → NO (harness geometry-agnostic)
 
-**Recommendation:** Defer Gate 4B v0.2.x until Tom Lawrence S³×S² question resolved.
+**Recommendation:** Defer Gate 4B v0.2.x until the S³×S² question is resolved.
 
 ---
 
@@ -175,4 +174,4 @@ ELSE IF scrambled_slope ≤ -0.1 AND disabled_slope > -0.1:
 
 **Last updated:** 2026-06-01  
 **Status:** ✅ COMPLETE  
-**Next action:** Update documentation + email Tom Lawrence
+**Next action:** Update documentation
