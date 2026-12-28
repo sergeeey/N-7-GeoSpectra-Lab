@@ -1,7 +1,7 @@
 # N-7 GeoSpectra Lab — Research Status Report
 **Date:** 2026-07-07  
 **Branch:** main @ 60a11e4  
-**Test suite:** 2484 passed, 4 skipped  
+**Test suite:** 2529 passed, 4 skipped (`pytest tests/`, 2026-12-28)  
 **Author:** Sergey Boyko
 
 ---

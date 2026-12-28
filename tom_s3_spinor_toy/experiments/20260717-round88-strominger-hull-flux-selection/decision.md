@@ -28,7 +28,7 @@ round87 (E19)'s `FAIL`; both stand.
 All external PDFs were downloaded via `WebFetch`/`curl` and extracted with
 `pdftotext -layout` (the same tool round87/E19 used for its own PDF literature
 check), into
-`C:\Users\serge\AppData\Local\Temp\claude\...\scratchpad\round88\`. Every
+`<temp>/scratchpad/round88/`. Every
 quote below reproduces text found at the cited line number in that
 extraction, not from memory or from a WebSearch summary alone (WebSearch
 summaries are used only where explicitly flagged as such, and are treated as

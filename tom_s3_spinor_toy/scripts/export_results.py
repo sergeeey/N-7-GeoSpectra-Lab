@@ -1,16 +1,21 @@
-"""Export gates_tracker.md to Excel and/or PDF.
+"""Export gates_tracker.md to Excel, PDF and/or JSON.
 
 Usage:
     python scripts/export_results.py --excel
     python scripts/export_results.py --pdf
+    python scripts/export_results.py --json
     python scripts/export_results.py --all
 """
 
 from __future__ import annotations
 
 import argparse
+import html
+import json
 import re
 import sys
+from collections import Counter
+from datetime import date
 from pathlib import Path
 
 # ── paths ────────────────────────────────────────────────────────────────────
@@ -51,9 +56,23 @@ def _parse_table(md_text: str, anchor: str = "<!-- Parser anchor") -> list[dict]
         if not header:
             header = cells
         else:
+            if len(cells) != len(header):
+                raise ValueError(f"Expected {len(header)} cells, got {len(cells)}: {stripped[:80]}")
             rows.append(dict(zip(header, cells)))
 
     return rows
+
+
+def _correction_notice(md_text: str) -> str:
+    """Return the block quote at the top of the tracker as one plain line."""
+    quote: list[str] = []
+    for line in md_text.splitlines():
+        if not line.startswith(">"):
+            break
+        quote.append(line.lstrip("> ").strip())
+    if not quote:
+        raise ValueError("The correction notice at the top of the tracker is missing.")
+    return " ".join(quote).replace("**", "")
 
 
 # ── status → colour mapping ───────────────────────────────────────────────────
@@ -140,7 +159,80 @@ def export_excel(rows: list[dict], out_path: Path) -> None:
     print(f"[Excel] saved → {out_path}")
 
 
+# ── JSON export ───────────────────────────────────────────────────────────────
+
+
+# Dependencies between gates. The tracker table has no such column, so they are kept here.
+DEPENDS_ON = {
+    "G67": "G33, G50",
+    "G69": "G9, G24",
+    "G73": "G33, G50, G67, G69",
+    "G74A": "G73, G67, G9",
+    "G74B": "G73, G74A, G23",
+}
+
+
+def export_json(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
+    notice = _correction_notice(tracker_path.read_text(encoding="utf-8"))
+    data = {
+        "project": "N-7-GeoSpectra-Lab / tom_s3_spinor_toy",
+        "title": "Gates Tracker -- S3xS6 research pipeline, gate-by-gate status",
+        "source": "docs/gates_tracker.md",
+        "generated": date.today().isoformat(),
+        "correction_notice": notice,
+        "note": (
+            "Status labels are those recorded at the time. Dated notes and bracketed remarks in the "
+            "claim and key_result fields mark withdrawals and corrections; they may be incomplete. "
+            "Where a row disagrees with the README or RESEARCH_STATUS_REPORT.md, those two are current. "
+            "Read a row together with correction_notice."
+        ),
+        "status_counts": dict(Counter(r["Status"] for r in rows)),
+        "total_gates": len(rows),
+        "gates": [
+            {
+                "gate": r["Gate"],
+                "section": r["Section"],
+                "claim": r["Claim (one line)"],
+                "status": r["Status"],
+                "key_result": r["Key Result / Formula"],
+                "tests": r["Tests"],
+                "date": r["Date"],
+                "depends_on": DEPENDS_ON.get(r["Gate"]),
+            }
+            for r in rows
+        ],
+    }
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    out_path.write_text(text, encoding="utf-8", newline="\n")
+    print(f"[JSON]  saved → {out_path}")
+
+
 # ── PDF export ────────────────────────────────────────────────────────────────
+
+
+def _register_fonts() -> tuple[str, str]:
+    """Register DejaVu Sans (shipped with matplotlib): the built-in PDF fonts lack λ, ⁶, ≅ and so on."""
+    import matplotlib
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+
+    font_dir = Path(matplotlib.__file__).parent / "mpl-data" / "fonts" / "ttf"
+    pdfmetrics.registerFont(TTFont("DejaVuSans", str(font_dir / "DejaVuSans.ttf")))
+    pdfmetrics.registerFont(TTFont("DejaVuSans-Bold", str(font_dir / "DejaVuSans-Bold.ttf")))
+    pdfmetrics.registerFontFamily(
+        "DejaVuSans",
+        normal="DejaVuSans",
+        bold="DejaVuSans-Bold",
+        italic="DejaVuSans",
+        boldItalic="DejaVuSans-Bold",
+    )
+    return "DejaVuSans", "DejaVuSans-Bold"
+
+
+def _markup(text: str) -> str:
+    """Escape a table cell for reportlab and turn **x** into bold."""
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(text, quote=False)).replace("`", "")
 
 
 def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
@@ -158,6 +250,8 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
+    font, font_bold = _register_fonts()
+
     # read metadata from tracker header
     md_text = tracker_path.read_text(encoding="utf-8")
     last_updated = re.search(r"\*\*Last updated:\*\*\s*([^\|]+)", md_text)
@@ -172,14 +266,17 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
         rightMargin=10 * mm,
         topMargin=12 * mm,
         bottomMargin=12 * mm,
+        title="S3xS6 Research - Gates Tracker",
+        invariant=1,  # fixed dates and ids: the same tracker gives the same bytes
     )
 
     styles = getSampleStyleSheet()
     cell_style = ParagraphStyle(
         "cell",
         parent=styles["Normal"],
-        fontSize=6.5,
-        leading=8,
+        fontName=font,
+        fontSize=6,
+        leading=7.6,
         wordWrap="LTR",
     )
     header_style = ParagraphStyle(
@@ -188,19 +285,32 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
         fontSize=7,
         leading=9,
         textColor=colors.white,
-        fontName="Helvetica-Bold",
+        fontName=font_bold,
     )
     title_style = ParagraphStyle(
         "title",
         parent=styles["Heading1"],
+        fontName=font_bold,
         fontSize=13,
         spaceAfter=4,
     )
     sub_style = ParagraphStyle(
         "sub",
         parent=styles["Normal"],
+        fontName=font,
         fontSize=8,
         textColor=colors.grey,
+        spaceAfter=8,
+    )
+    notice_style = ParagraphStyle(
+        "notice",
+        parent=styles["Normal"],
+        fontName=font,
+        fontSize=8,
+        leading=10.5,
+        borderColor=colors.HexColor("#C00000"),
+        borderWidth=0.8,
+        borderPadding=4,
         spaceAfter=8,
     )
 
@@ -221,8 +331,16 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
         print("[export_pdf] No rows.")
         return
 
-    cols_to_show = ["Gate", "Section", "Claim (one line)", "Status", "Tests", "Date"]
-    col_widths_pt = [30, 48, 165, 38, 22, 30]  # points; A4 landscape ≈ 277mm usable
+    cols_to_show = [
+        "Gate",
+        "Section",
+        "Claim (one line)",
+        "Status",
+        "Key Result / Formula",
+        "Tests",
+        "Date",
+    ]
+    col_widths_pt = [44, 72, 230, 72, 278, 36, 48]  # points; A4 landscape has 785 usable
 
     header_row = [Paragraph(h, header_style) for h in cols_to_show]
     table_data = [header_row]
@@ -233,18 +351,15 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
         status = row.get("Status", "")
         if status in STATUS_FILL:
             status_fills[row_idx] = STATUS_FILL[status]
-        table_data.append([Paragraph(row.get(h, ""), cell_style) for h in cols_to_show])
+        table_data.append([Paragraph(_markup(row[h]), cell_style) for h in cols_to_show])
 
     t = Table(table_data, colWidths=col_widths_pt, repeatRows=1)
 
     base_style = [
         ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#203864")),
         ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-        ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
-        ("FONTSIZE", (0, 0), (-1, 0), 7),
         ("ALIGN", (0, 0), (-1, -1), "LEFT"),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("FONTSIZE", (0, 1), (-1, -1), 6.5),
         ("GRID", (0, 0), (-1, -1), 0.3, colors.HexColor("#B8B8B8")),
         ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F5F5F5")]),
         ("TOPPADDING", (0, 0), (-1, -1), 2),
@@ -262,9 +377,12 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
 
     story = [
         Paragraph("S³×S⁶ Research — Gates Tracker", title_style),
+        Paragraph(_markup(_correction_notice(md_text)), notice_style),
         Paragraph(
-            f"Updated: {updated_str} · Tests: {tests_str} · "
-            "Hard constraints: λ=FREE_COUPLING_PARAMETER · sm_derivation_claimed=False",
+            _markup(
+                f"Updated: {updated_str} · Tests: {tests_str} · "
+                "Hard constraints: λ=FREE_COUPLING_PARAMETER · sm_derivation_claimed=False"
+            ),
             sub_style,
         ),
         Spacer(1, 4 * mm),
@@ -279,14 +397,15 @@ def export_pdf(rows: list[dict], out_path: Path, tracker_path: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export gates_tracker.md to Excel/PDF")
+    parser = argparse.ArgumentParser(description="Export gates_tracker.md to Excel/PDF/JSON")
     parser.add_argument("--excel", action="store_true")
     parser.add_argument("--pdf", action="store_true")
+    parser.add_argument("--json", action="store_true")
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--tracker", default=str(TRACKER), help="Path to tracker MD file")
     args = parser.parse_args()
 
-    if not (args.excel or args.pdf or args.all):
+    if not (args.excel or args.pdf or args.json or args.all):
         parser.print_help()
         sys.exit(0)
 
@@ -306,6 +425,9 @@ def main() -> None:
 
     if args.pdf or args.all:
         export_pdf(rows, EXPORTS / f"{stem}.pdf", tracker_path)
+
+    if args.json or args.all:
+        export_json(rows, EXPORTS / f"{stem}.json", tracker_path)
 
 
 if __name__ == "__main__":

@@ -46,7 +46,7 @@ Working tree:          DIRTY
 |---|---|---|---|---|
 | `SPINOR_HARMONICS_LITERATURE_AUDIT_2026-06-04.md` | `reports/` | ❌ untracked | 7463 B | 2026-06-05 13:51 |
 
-**Other artifacts referenced in the autonomous session** (`knowledge/physics/spinor-harmonics-s3-literature-2026-06-04.md`, `daily/2026-06-04-autonomous-research-summary.md`) are reported to live in the Obsidian vault under `C:\Users\serge\.claude\memory\`, NOT in the repo. They are out of scope for this repo-side audit. They are NOT verified here.
+**Other artifacts referenced in the autonomous session** (`knowledge/physics/spinor-harmonics-s3-literature-2026-06-04.md`, `daily/2026-06-04-autonomous-research-summary.md`) are reported to live in the Obsidian vault under `~/.claude/memory/`, NOT in the repo. They are out of scope for this repo-side audit. They are NOT verified here.
 
 ---
 

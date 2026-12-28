@@ -11,7 +11,7 @@ methodology = **FL Full + EstimandOps** for every experiment (per global dispatc
 | | Track A — Numerical | Track B — Algebraic |
 |---|---|---|
 | Dir | `cc_toy_lab/`, `scripts/`, `tests/` | `tom_s3_spinor_toy/` |
-| Verdict | `DISCRETIZATION_SENSITIVE` | N_gen=3 via Atiyah-Singer |
+| Verdict | `DISCRETIZATION_SENSITIVE` | index 1 for the twisted Dirac operator on S⁶; N_gen=3 is not established |
 | Entry | `reports/GATE4B_SPECIFICITY_VERDICT_v0.1.24.md` | `tom_s3_spinor_toy/RESEARCH_STATUS_REPORT.md` |
 
 Third, independent track (frozen 2026-06-30): `paper/WHEN_GEOMETRY_BECOMES_UNRECOVERABLE.md`

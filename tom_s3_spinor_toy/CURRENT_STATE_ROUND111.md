@@ -121,5 +121,5 @@ Audit, Global Recomposition Audit, independent-reconstruction packages, the
 13D→4D spinor audit, frame-to-gauge audit, torsion-stability audit, triality-
 distinguishability gate, or the RDR 2.2 methodology/pilot track. Those are
 explicitly out of scope for this pass — see the Phase 0 plan
-(`C:\Users\serge\.claude\plans\dazzling-painting-quail.md`) for the full
+(`~/.claude/plans/dazzling-painting-quail.md`) for the full
 rationale and the recommended Phase 1 next step.
