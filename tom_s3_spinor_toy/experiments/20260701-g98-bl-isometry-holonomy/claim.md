@@ -1,5 +1,7 @@
 # G98 — B-L as isometry vs. holonomy charge
 
+> **2026-12-25:** `TOM_RECONSTRUCTION_ACH_MATRIX.md`, referred to below, is no longer part of the public tree.
+
 **Question type:** [x] descriptive  [ ] predictive  [ ] causal
 
 **Claim:**

@@ -1,0 +1,2 @@
+Q7 J=80: <1e-3 P=4 P+=0 diff=4 (formula 4) between 1e-3 and 0.15: {'P': [], 'Pdag': []}
+Q7 J=96: <1e-3 P=4 P+=0 diff=4 (formula 4) between 1e-3 and 0.15: {'P': [], 'Pdag': []}

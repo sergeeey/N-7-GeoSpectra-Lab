@@ -1,13 +1,13 @@
 # S6-HARM-G2: Root Generators in Coordinates — cotβ_k Structure
 
 **Date:** 2026-06-15
-**Gate:** G2 — root generators SO(6) в координатах (аналог Tom row 13+15)
+**Gate:** G2 — root generators SO(6) в координатах (аналог S³ row 13+15)
 **Depends on:** G1 PASS (nested sphere, diagonal metric, g^{kk} known)
 
 ## Physical motivation
-Tom rows 13, 15 на S³:
+Rows 13, 15 на S³:
 - Row 13: ∂_θ + ∂_θ̃ = Î_{3L} (Cartan = чистый азимутальный оператор)
-- Row 15: "Sounds right" — cot(2α) = Hopf-frame артефакт, не физический
+- Row 15: cot(2α) = Hopf-frame артефакт, не физический
 
 Вопрос для S⁶: какова форма корневых (лестничных) генераторов SO(6)
 в координатах вложенной сферы? Предсказание: появятся члены с cotβ_k.
@@ -41,7 +41,7 @@ c_k^{ij} = g^{kk} × [ x^i × (∂x^j/∂q^k) − x^j × (∂x^i/∂q^k) ]
 - L_{3j}, L_{4j} для j=5,6: cotβ₂ в φ₂-коэффициенте
 - Нет дальних связей: L₁₃ не содержит φ₃, β₃ членов
 
-Аналог Tom row 15: cot(2α) на S³ → cotβ_k на S⁶
+Аналог S³ row 15: cot(2α) на S³ → cotβ_k на S⁶
 (координатный артефакт, не физический)
 
 ## What this does NOT mean

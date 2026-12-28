@@ -1,5 +1,7 @@
 # G66 Decision — Analytic KKLT Gap: κ² = (n+1)/n
 
+> **Withdrawn 2026-12-20 (W1):** the verdict below no longer stands as a zero-fit prediction; see the note at the end.
+
 **Date:** 2026-06-21
 **Verdict:** PROMOTE — KKLT gap has closed-form analytic origin; 25/25 tests
 
@@ -87,3 +89,11 @@ All three inputs (λ, ρ*, κ) now have geometric/spectral derivations from the 
 ## Verdict: PROMOTE
 
 The KKLT gap κ ≈ √(7/6) emerges from the compact geometry of S³×S⁶ via the volume-scaling competition in dV/dρ=0. It is determined by n = dim(S⁶), not by the gauge coupling or moduli details.
+
+---
+
+## Note 2026-12-20 (W1 recheck; the text above is kept as written)
+
+kappa^2 = 7/6 is (p+2)/p with p = 12 the power of rho6 in the V^-1 potential along the path; it is not
+a property of dim S^6. With V^-2 the same formula gives 13/12.
+Details: `experiments/20261220-w1-einstein-frame-recheck/decision.md`.

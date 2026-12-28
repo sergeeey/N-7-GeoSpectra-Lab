@@ -20,7 +20,7 @@ multiplicities (quarks×3 colors, leptons×1).
 **Key formula:** `Y = T3R + (B-L)/2`  (standard Pati-Salam hypercharge)
 
 **Inputs from prior gates:**
-- S³: SO(4)≅SU(2)_L×SU(2)_R splitting — from P5/P6 (Tom rows 5-6)
+- S³: SO(4)≅SU(2)_L×SU(2)_R splitting — from P5/P6 (S³ rows 5-6)
 - S⁶ G0: 8 spinor weights (±½,±½,±½) — VERIFIED-sympy 7/7
 - S⁶ S6-BRANCH-G0: SU(4)→SU(3)×U(1), rational charges — VERIFIED-sympy 7/7
 - Pati-Salam formula — standard (Pati-Salam 1974)

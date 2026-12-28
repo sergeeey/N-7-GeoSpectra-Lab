@@ -64,7 +64,7 @@ Build an **Artifact Zoo** and **Control Zoo**:
 - fake geometries (parameter-matched but structurally wrong)
 - parameter-matched nulls
 - alternative discretizations
-- S³×S² port (per Tom Lawrence redirect, CAMP 2026-05-26 — minimum 2 extra dimensions for covariant compactification framework)
+- S³×S² port (minimum 2 extra dimensions for covariant compactification framework)
 - per-family divergence audit (ring stable vs spectral_circle weakening)
 
 ## 9. Why it matters

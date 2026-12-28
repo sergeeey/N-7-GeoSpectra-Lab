@@ -260,7 +260,6 @@ N-7-GeoSpectra-Lab/
     │   └── test_overclaim_guards.py       # Assert no physical interpretation creeps in
     └── reports/
         ├── ALPHA_COMPARISON_NOTE.md       # Key result: what changes with spin connection
-        └── NOTE_FOR_TOM.md               # Phase 3 deliverable (after Phase 2 complete)
 ```
 
 ---
@@ -328,7 +327,6 @@ Format:
 
 ### Scientific non-claim guards (must run before Phase 3)
 
-6. **No overclaim on Tom** — `NOTE_FOR_TOM.md` must not contain "Tom's problem is solved"
 7. **No ansatz equation** — `√sin(2α)` is explicitly shown to NOT be an eigenmode
 8. **No physical theory claim** — no statement connecting this to compactification
 9. **No modification to Gate 4B** — assert `dirac_s3.py` is unchanged
@@ -342,7 +340,7 @@ Format:
 | Wrong Γ-matrix convention → wrong commutators | HIGH | Fix convention in Phase 1; document source explicitly |
 | Confusing scalar / vector / spinor harmonics | HIGH | Each function has explicit docstring on which harmonic type |
 | Overclaiming Tom's α-problem is "solved" | HIGH | Overclaim guard test; softened language protocol (Sync Audit C1) |
-| Mismatch with Tom's coordinate notation | MEDIUM | Present our coordinates explicitly; invite Tom to map to his |
+| Mismatch with Tom's coordinate notation | MEDIUM | Present our coordinates explicitly; record any difference |
 | Using literature formula without source verification | MEDIUM | Phase 1 PDF verification is blocking for Phase 2 |
 | Contaminating current GeoSpectra pipeline | LOW | Separate directory; no imports from `cc_toy_lab` |
 | Reuse of `dirac_s3.py` (diagonal mockup) in this tester | LOW | `reference_spinor_harmonics.py` built fresh from Camporesi-Higuchi, not from mockup |
@@ -356,7 +354,6 @@ Format:
 | 0 | `reports/TOM_S3_SPINOR_TOY_DESIGN_SPEC.md` | ✅ This document |
 | 1 | Verified equation list in `tom_s3_spinor_toy/README.md` | All 5 literature checks have PDF page+line citation |
 | 2 | All 9 tests in `tom_s3_spinor_toy/tests/` pass, plots in `reports/` | `pytest tom_s3_spinor_toy/tests/ -v` → 9 passed, 0 failed |
-| 3 | `tom_s3_spinor_toy/reports/NOTE_FOR_TOM.md` | Sergey review + explicit send approval |
 
 ---
 
@@ -371,7 +368,6 @@ Questions to answer before Phase 1:
 2. Is Phase 1 (PDF verification) blocked by server access, or can it run locally?
 3. Does Tom's α-problem in Part 3 slide 95 use geodesic-polar or Hopf coordinates?
    (determines which literature source is primary)
-4. Is the `NOTE_FOR_TOM.md` Phase 3 output intended for email or LinkedIn?
 
 **Do NOT start Phase 1 code or any literature fetch without answers to the above.**
 
@@ -384,7 +380,6 @@ Questions to answer before Phase 1:
 - ❌ No existing files modified
 - ❌ No `dirac_s3.py` changes
 - ❌ No Gate 4B / Negative Controls touched
-- ❌ No Tom message drafted
 - ❌ No git add, no commit, no push
 - ❌ No physical theory claim
 

@@ -29,7 +29,7 @@ This was WRONG. The product Dirac operator formula gives M² = λ₃² + λ₆²
 The "crossover at ρ₆/ρ₃ = √(7/4)" is about which KK excitation (S³ or S⁶) is lighter, not about zero modes.
 
 **Inputs from prior gates:**
-- S³ spectrum: from Tom's work (rows 5-6), verified P5/G2
+- S³ spectrum: from the published construction (rows 5-6), verified P5/G2
 - S⁶ spectrum: ±(n+3)/ρ₆ — G4 PASS [VERIFIED-sympy]
 - SM state content: G6 PASS [VERIFIED-sympy 32/32]
 

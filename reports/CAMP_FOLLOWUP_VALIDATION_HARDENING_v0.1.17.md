@@ -212,7 +212,6 @@ Check: Hermiticity, spectral symmetry, lattice-size stability, no false localiza
 4. **Reproducible:** Test suite + scripts provided (`tests/test_artifact_injection_v0_1_17.py`, `scripts/run_s1_calibration_pilot_v0_1_17.py`)
 
 **Tom Lawrence context:**
-- Tom invited to CAMP meeting (Tuesday 2026-05-20, 21:30 Almaty)
 - Validation-hardening strengthens FL credibility BEFORE Track C discussions
 - Honest limitations show scientific rigor (not defensive)
 

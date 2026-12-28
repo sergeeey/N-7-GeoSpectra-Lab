@@ -5,7 +5,7 @@ ACTION_R(h,psi)(G):=h.psi(Gh) at h=identity to get INFINITESIMAL (Lie
 algebra) generators as actual differential operators, then check directly
 whether psi^(0), psi^(1) are annihilated (singlet) or transform as the full
 fundamental representation (doublet) under these generators -- structurally
-the same TYPE of check Tom Lawrence's PDF did (compare a differential
+the same TYPE of check that pitfall concerns (compare a differential
 operator's action to an abstract Lie-algebra generator), applied honestly
 here rather than by re-testing finite group elements (round77's own method).
 

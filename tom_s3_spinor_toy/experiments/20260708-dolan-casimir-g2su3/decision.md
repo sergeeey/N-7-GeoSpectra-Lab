@@ -4,6 +4,8 @@ date: 2026-07-08
 status: IN_PROGRESS (unparked same session — concrete 5-step plan below)
 ---
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 ## Third resource found: Charbonneau-Harland 2016 ("Deformations of nearly Kahler instantons")
 
 Directly relevant precedent: this paper explicitly computes kernels of twisted
@@ -6577,8 +6579,8 @@ text-only, no-new-math patch. Feature branch
 **Scope discipline check:** none of the standing exclusions were
 touched — `8/45 vs ~1.03` norm-bound tension itself not resolved, no
 new `Z_i` construction, no new L4A round started, "Theorem Boyko" not
-generalized, L4B higher-rep work not started, no contact initiated
-with Tom Lawrence. Confirmed by the diff itself: every one of the 9
+generalized, L4B higher-rep work not started, no external contact
+initiated. Confirmed by the diff itself: every one of the 9
 edits is a citation/status-label change over existing evidence, zero
 new equations, zero new claims not already backed by an existing
 `decision.md`.

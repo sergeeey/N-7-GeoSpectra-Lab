@@ -190,6 +190,6 @@ G74A_RESULT = {
     "caveat": (
         "Lemma B (G₂-Schur) relies on the identification of S⁻ as a G₂-equivariant "
         "bundle. This is established geometrically for S⁶=G₂/SU(3) but requires "
-        "Tom's confirmation of the E_v bundle realization (G72) for the 8_v channel."
+        "external confirmation of the E_v bundle realization (G72) for the 8_v channel."
     ),
 }

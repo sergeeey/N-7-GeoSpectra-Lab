@@ -18,7 +18,6 @@ Verified I_{3L} and I_{3R} act as angular derivatives. | Spin(4) = SU(2)_L x SU(
 **R7:** 5 | From Lawrence video frames: Hopf coordinates (alpha, theta, theta-tilde). | 0.88 | Reconstructed coordinate map and angle conventions; checked that rotations become simple angular shifts in theta and theta-tilde. | x1 = rho sinA cosT,   x2 = rho sinA sinT
 x3 = rho cosA sinT~,  x4 = rho cosA cosT~
 
-[TOM CONFIRMED 2026-06-15]
 Ben Achour theta = pi/2 - Tom_theta_current
 rho^3/2 orthonormality factor VERIFIED
 (integral sinA cosA dA = 1/2).
@@ -58,13 +57,13 @@ B = -2 xi~,  C = +4 xi~  =>  E = (L+2)B + C = 0  (identically)
 
 => STRUCTURAL SPLIT REQUIRED:
 V = lambda_geom * V_omega  +  Sum c_i * V_modes(E_i, E'_i) | Architectural lesson: background/spin-connection sector and Ben Achour mode sector are structurally different layers -- cannot be merged by tuning c_i^I.
-lambda_total NOT fixed;  lambda_geom conditionally canonical (Tom Q3 pending).
+lambda_total NOT fixed;  lambda_geom conditionally canonical (open question).
 **R20:** 18 | Old blocker: cot(2a). Check whether physical problem or frame artifact. | 0.97 | G2 gate COMPLETE [VERIFIED-sympy 14/14, exit 0, commit 5d5ce8e, 2026-06-11].
 Hopf coframe computed symbolically:
   w12 = tan(a)*e2,  w13 = -cot(a)*e3,  w23 = 0
 Invariant S3 frame (left-invariant vielbeins):
   w_ij = eps_ijk * sigma_k / rho  (constant, NO alpha-dependence)
-PASS_FRAME_ARTIFACT_CONFIRMED. Candidate answer to Tom Q2. | tan(a) - cot(a) = -2 cot(2a)   (exact identity) [T1, VERIFIED-sympy]
+PASS_FRAME_ARTIFACT_CONFIRMED. Candidate answer to the cot(2a) question. | tan(a) - cot(a) = -2 cot(2a)   (exact identity) [T1, VERIFIED-sympy]
 
 Hopf coframe:
   w12 = tan(a)*e2,  w13 = -cot(a)*e3,  w23 = 0
@@ -73,7 +72,7 @@ Invariant frame:
   w_ij = eps_ijk * sigma_k / rho
   (constant -> no alpha-dependent obstruction)
 
-[VERIFIED-sympy 14/14, PASS_FRAME_ARTIFACT_CONFIRMED, 2026-06-11] | G2 CONFIRMED (2026-06-11): cot(2a) is a Hopf-frame artefact -- vanishes in the left-invariant S3 frame. NOT a physical singularity. Candidate answer to Tom Q2. Physical promotion BLOCKED (lambda still free).
+[VERIFIED-sympy 14/14, PASS_FRAME_ARTIFACT_CONFIRMED, 2026-06-11] | G2 CONFIRMED (2026-06-11): cot(2a) is a Hopf-frame artefact -- vanishes in the left-invariant S3 frame. NOT a physical singularity. Candidate answer to the cot(2a) question. Physical promotion BLOCKED (lambda still free).
 **R21:** 19 | S6 part of the video: SO(6), Spin(6) = SU(4), path to color/hypercharge. | 0.65 | S6-BRANCH-G0 [VERIFIED-sympy 7/7, commit a814a19, 2026-06-11]:
 SU(4) -> SU(3)*U(1) branching verified algebraically.
 All charges in Q. T = diag(1/3,1/3,1/3,-1) consistent with Pati-Salam.
@@ -140,7 +139,7 @@ Does NOT: fix lambda; select physical compactification; prove SM from S6.
 phi_{00} * g_{00} = cos a * sin a = (1/2) sin(2a)
 **R30:** 2 | The background/spin-connection sector is separated from the Ben Achour (E_i, E'_i) mode sector. | 0.97 | Architectural finding (G0, VERIFIED-sympy 12/12): a Dereli-style spin-connection route cannot be obtained by tuning c_i in E/E' modes. A separate geometric background layer is required. lambda_total NOT fixed. | For Phi=1, L=0:  E = (L+2)B + C = 0  (identically)
 =>  V = lambda_geom * V_omega  +  Sum c_i * V_modes(E_i, E'_i)
-**R31:** 3 | [VERIFIED 2026-06-11] The cot(2a) obstruction is a Hopf-frame artifact. | 0.97 | G2 CONFIRMED (PASS_FRAME_ARTIFACT_CONFIRMED, 14/14 sympy): the singular-looking term comes from the Hopf-frame vielbein. In the left-invariant S3 frame the connection is CONSTANT (eps_ijk*sigma_k/rho) -- no alpha-dependent cot(2a). Candidate answer to Tom Q2. | tan(a) - cot(a) = -2 cot(2a)   (exact identity)
+**R31:** 3 | [VERIFIED 2026-06-11] The cot(2a) obstruction is a Hopf-frame artifact. | 0.97 | G2 CONFIRMED (PASS_FRAME_ARTIFACT_CONFIRMED, 14/14 sympy): the singular-looking term comes from the Hopf-frame vielbein. In the left-invariant S3 frame the connection is CONSTANT (eps_ijk*sigma_k/rho) -- no alpha-dependent cot(2a). Candidate answer to the cot(2a) question. | tan(a) - cot(a) = -2 cot(2a)   (exact identity)
 Hopf coframe:  w12 = tan(a)*e2,  w13 = -cot(a)*e3
 Invariant frame:  w_ij = eps_ijk*sigma_k/rho  (constant)
 
@@ -154,17 +153,3 @@ K2(x) > 0 -> V minimized at lambda=0
 delta(0,0,lambda=0) = 0  (BG-H1 zero mode)
 Hosotani min = zero mode: CONSISTENT
 lambda = FREE (Hosotani selects spin structure, NOT lambda_V)
-**R35:** QUESTIONS FOR TOM LAWRENCE   --   What we ask, why, and what each answer gives us
-**R36:** Q# | Question to Tom | Why we ask | What the answer gives us
-**R37:** Q1 | Does replacing the naive separable ansatz with the standard S3 spinor frame (SU(2)_L x SU(2)_R basis) make sense in your framework? | We made a major architectural choice: replaced Tom's original separable ansatz with the standard SU(2)_L x SU(2)_R spinor-harmonic basis. This is the foundation of the entire lambda-B5 thread. | YES -> G2 gate and all lambda-B5 results stand.
-NO -> need to understand Tom's basis and potentially rebuild the scaffold.
-**R38:** Q2 | Should cot(2a) disappear precisely when using the correct spinor basis (not in the naive separable ansatz)? | We proved (G2 gate, 14/14 sympy checks) that cot(2a) is a Hopf-frame artifact, not a physical singularity. Tom can confirm or falsify this independently. | YES -> G2 PASS confirmed by external expert.
-NO -> cot(2a) points to something deeper in Tom's theory we haven't captured yet.
-**R39:** Q3 | Should lambda remain free at the S3 stage, or is it fixed later -- via S3 x S6, action principle, gauge normalization, or Higgs / Forgacs-Manton mechanism? | The most important question. Items 15-17 show lambda enters only as an overall multiplier and could not be fixed from S3 geometry alone (all routes tested: Weinberg, Dereli, spectral action, Casimir, Freund-Rubin). Tom may know the fixing mechanism. | Mechanism named -> next major gate identified.
-lambda stays free -> confirms the no-go; shifts focus to S3 x S6 or dynamics layer.
-This determines the entire next phase.
-**R40:** Q4 | Are we using the correct alpha convention and S3 measure? (geodesic polar vs Hopf angle; sin(2a)da vs sin^2(a) sin(theta) da dtheta dphi) | [ANSWERED 2026-06-15 by Tom]
-
-Critical technical alignment. If Tom uses geodesic polar alpha (Camporesi-Higuchi) while we use Hopf angle alpha, all integrals shift systematically. | [RESOLVED]
-Tom confirmed: same Hopf alpha; his theta = our phi (azimuthal x1x2); Ben Achour theta = pi/2 - Tom theta_current (theta=0 on x4-axis). rho^3/2 = rho^3 * 1/2 confirmed numerically. All our integrals directly comparable to Tom's work.
-**R41:** Together these 4 answers determine:  (1) whether our basis is correct  .  (2) whether the cot(2a) conclusion holds  .  (3) the next research direction for lambda  .  (4) whether all computed integrals are comparable to Tom's work

@@ -1,0 +1,30 @@
+=== h1.py
+13 anticommuting gammas OK; product of 9 internal ~ g5 x 1 : True
+dim ker 12  N_L,N_R 6 6
+rank 1 Gamma^(mu a..): 4D structure types {('v',)}
+rank 2 Gamma^(mu a..): 4D structure types {('a',)}
+rank 3 Gamma^(mu a..): 4D structure types {('v',)}
+rank 4 Gamma^(mu a..): 4D structure types {('a',)}
+rank 5 Gamma^(mu a..): 4D structure types {('v',)}
+Gamma^{012}: ['a3']
+Gamma^{01 a}: ['t23']
+Gamma^{abc}: ['g5']
+max |A_LR|, ||gL-gR|| over 200 random X, vertex Gamma^mu x X: 0
+rank1+rank3 one-mu terms, max |A_LR|, ||gL-gR||: 0
+CONTROL Gamma^mu + 0.7*Gamma^{mu a}: A_LR, ||gL-gR||: 0.0891638471331358 1.4371903618768862
+exit 0
+=== h2b.py
+ker D6 1 index 1.0
+D3 gapped (round-like), mult 6: 13D-Dirac N_L,N_R=(0,0) | 10D-Weyl+S3 multiplicity N_L,N_R=(0,12)
+D3 with 3-dim kernel: 13D-Dirac N_L,N_R=(6,6) | 10D-Weyl+S3 multiplicity N_L,N_R=(0,12)
+spinor mult (n+1)(n+2): [2, 6, 12, 20, 30, 42]  scalar (n+1)^2: [1, 4, 9, 16, 25, 36]
+exit 0
+=== h3.py
+Pauli term 4D structures: ['t23']
+||L-L block||,||R-R block||,||L-R block||: 21.421463897285633 21.421463897285633 0.0
+on ker: ||P t P||= 15.14726238471348
+exit 0
+=== h4.py
+ker D6 1 index 1.0
+10D DIRAC (no Weyl), S3 as pure multiplicity 6: components N_L,N_R= 12 12
+exit 0

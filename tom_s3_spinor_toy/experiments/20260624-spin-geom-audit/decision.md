@@ -37,7 +37,6 @@ ind=1 per channel is mathematically sound. The jump from ind=1 to N_gen=3 requir
 
 ### Option C — Подождать Тома (Practical)
 **Action:** Submit as-is with explicit open problems note, then:
-- Email Tom with the three gaps
 - Let him propose the bundle construction (his territory)
 - Version 2 on arXiv with full proof
 

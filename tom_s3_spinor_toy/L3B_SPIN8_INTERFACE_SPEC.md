@@ -212,7 +212,7 @@ argument.**
 *Setup.* Part 5 is unpublished (per this project's own standing rule, not
 solicited), so the only thing that can be checked is: does *this project's
 own already-established* $S^3$ spin-connection $\cong \mathrm{SU}(2)_L\times
-\mathrm{SU}(2)_R$ result (Tom-confirmed, G6–G9), combined with the
+\mathrm{SU}(2)_R$ result (G6–G9), combined with the
 Spin(6)$\cong$SU(4) structure Part 5 is expected to relate to (per this
 project's own G10/G10b $\mathrm{SO}(6)\cong\mathrm{SU}(4)\to
 \mathrm{SU}(3)\times\mathrm{U}(1)$ embedding, and already used explicitly in

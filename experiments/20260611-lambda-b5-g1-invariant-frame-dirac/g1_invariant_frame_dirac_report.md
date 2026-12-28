@@ -126,4 +126,4 @@ invariant-frame/Hopf-frame equivalence is sufficient for Tom Q2 answer.
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
 promotion = NONE; safe_for_runtime = False.
-Nothing written to Tom until he replies to 2026-06-09 message.
+

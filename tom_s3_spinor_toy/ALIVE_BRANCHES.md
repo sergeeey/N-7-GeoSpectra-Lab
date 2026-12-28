@@ -31,7 +31,7 @@
 
 | ID | Claim (1 строка) | Статус | Limited by | Next falsifier | Revival condition | Связанный null |
 |----|-----------------|--------|------------|----------------|------------------|----------------|
-| TOM-BRIDGE | S³ spin connection → локальные SU(2)×SU(2) трансформации совпадают с операторами Тома на гармониках | PAUSED | Явная форма diff. операторов Тома неизвестна | Прямое сравнение с его ур. (84) TSSv9 | Tom Part 5/6 — он сам придёт с вопросами | — |
+| TOM-BRIDGE | S³ spin connection → локальные SU(2)×SU(2) трансформации совпадают с операторами Тома на гармониках | PAUSED | Явная форма diff. операторов Тома неизвестна | Прямое сравнение с его ур. (84) TSSv9 | внешний вход | — |
 | ~~G85B~~ | ~~Spectral saddle даёт мост к exp(−λ/ρ₆²)~~ | **NULL** | — | Closed 2026-06-22: t*=ρ₆²/3 exists, K(t*)>0, but exp factor = exp(−3)=const → no bridge | — | G85A, G85B |
 | ~~G86A~~ | ~~Dual-modulus T∝ρ₆^α → exp(−λ/ρ₆²)~~ | **NULL** | — | Closed 2026-06-22: I=Γ(3)/T³~ρ₆^{−3α} for ALL α; structural theorem, 0/25 alpha give exp | — | G84A, G86A |
 | ~~G86B~~ | ~~Warp factor Ω(y) → exp(−λ/ρ₆²)~~ | **NULL** | — | Closed 2026-06-22: uniform flux→trivial A=const; localized→polynomial+free Q; postulated→circular; ALL fail PASS | — | G84A, G86B |

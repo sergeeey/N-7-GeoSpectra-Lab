@@ -74,7 +74,6 @@ tool-проверили **карту Тома** (размерности стык
 - [VERIFIED-tool] λ₁(S^d)=d: U(1)→2→S²(λ₁=2), SU(2)→3→S³(λ₁=3), SU(3)→6→S⁶(λ₁=6) —
   **размерности стыкуются точно**.
 - [VERIFIED-tool] Нюанс: изометрия S^d = SO(d+1) ≠ SO(d) маршрута Тома.
-- Документ + черновик ответа Тому. Научное подтверждение: 0/10 (коммуникация/roadmap).
 
 ---
 
@@ -107,7 +106,6 @@ tool-проверили **карту Тома** (размерности стык
 | Zenodo релиз | токен (дома) |
 | Gate 5 / W-sweep / cross-geom запуск | сервер (пользователь запустит дома) |
 | s1≥320 | нужна sparse СБОРКА оператора (op всё ещё dense) |
-| Письмо Тому | черновик готов, ждём прошлый ответ |
 
 ---
 
@@ -126,7 +124,6 @@ tool-проверили **карту Тома** (размерности стык
 **Опционально / отложено:**
 7. Sparse сборка оператора → разблокирует s1=512
 8. Geometry-sensitivity харнесса → предусловие для Tom-aligned лестницы (S²/S³/S⁶)
-9. Отправить ответ Тому (с нюансом SO(d+1))
 
 ---
 
@@ -142,7 +139,6 @@ reports/DIMENSION_DISCREPANCY_AUDIT_v0.1.25.md
 reports/GATE5_FSS_PREREGISTRATION_v0.1.25.md
 reports/W_SWEEP_PREREGISTRATION_v0.1.25.md
 reports/CROSS_GEOMETRY_S2S1_PREREGISTRATION_v0.1.25.md
-reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md
 cc_toy_lab/spectral/block_ipr_solver.py
 cc_toy_lab/controls/negative_controls.py  (Control D added)
 scripts/run_gate5_fss_v0.1.25.py  (block solver)

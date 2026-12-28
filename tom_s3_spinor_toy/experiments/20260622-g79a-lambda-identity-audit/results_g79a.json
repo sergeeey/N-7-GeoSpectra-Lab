@@ -177,149 +177,149 @@
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 47,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- \"sin(2α) exact therefore λ fixed\" — λ multiplies V-coefficient separately (see Case 3)"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 71,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- \"frame artifact therefore geometry fully resolved\" — λ and spin structure still open"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 77,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "## Case 3 — λ_V: Is the coupling parameter fixed by the S³ geometry?"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 79,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "**Node:** P13H / V-operator coefficient / physical promotion gate"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 83,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| H1: λ fixed by S³ alone | S³ Dirac + V-operator uniquely fixes λ | `KILLED` | G4 (dce2156): rank(J_phys)=2, λ-column=[0,0]ᵀ → structural non-identifiability proved [VERIFIED-sympy 7/7] |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 84,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| H2: λ fixed by background connection | spin connection sector determines λ independently | `OPEN` | G0 (ae05133): V = λ_geom·V_ω + Σcᵢ·Vmodes; λ_geom conditionally canonical (Tom Q3); G4 shows λ non-identifiable from S³-only observables |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 85,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| H3: λ free until external principle (S⁶, gauge, action) | S³-only invariants insufficient to fix λ | `VERIFIED_FORMAL_THEOREM` | G4 (dce2156) 7/7: rank(J_phys)=2 < 3 = \\|θ\\| — λ structurally non-identifiable. Identifiable IFF V promoted (rank(J_full)=3). λ=FREE_COUPLING_PARAMETER is a proved theorem. |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 90,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- `rank(J_phys) = 2`, `dim(θ) = 3` → λ-column of Jacobian identically zero — structural non-identifiability"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 91,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- `rank(J_full) = 3` → λ identifiable IFF V observable promoted"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 93,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- Recovery formula: `λ = 15·V_obs / (16π²ρ³)` — linear, requires V promotion"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 94,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- Corollary: V promotion is NECESSARY AND SUFFICIENT for λ identifiability"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 100,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "## Case 4 — V-sector: Where do the V-operator modes come from?"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 102,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "**Node:** LAMBDA-B5 / E/E′ tower / background spin connection / mode decomposition"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 107,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| H2: V = background + modes (structural split) | V = λ_geom·V_ω + Σcᵢ·Vmodes; two independent sectors | `LIVE` | G0 STRUCTURAL_SPLIT_REQUIRED: consistent with evidence, not yet fully parameterized |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 114,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- \"STRUCTURAL_SPLIT_REQUIRED therefore λ is geometric\" — λ_geom is conditionally canonical (Tom Q3 open)"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 129,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| H4: S³ Dirac core is sound and frame-independent | Γ_a=(i/2)γ^a, spectrum ±(n+3/2), su(2) curvature | `VERIFIED` | G1+G2+G3 combined; λ₀=3/2 matches k0_disc=1.4999999561 (BG-H1-E1) |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 139,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "→ BG-H1: λ²=(n+3/2)²+(m/R)² (S³×S¹ bridge)"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 144,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "- \"λ₀=3/2 matches numerics therefore geometry selected\" — matching descriptive only (BG-H1 GEOMETRY_AGNOSTIC)"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 182,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| 3 | λ_V | H3: free until external | VERIFIED_FORMAL_THEOREM | Await Tom Q3; then V-promotion |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 193,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| \"λ is fixed\" | Case 3 H1 formally killed by G4 (rank proof); Tom Q3 open; V-promotion BLOCKED |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
       "line": 194,
-      "path": "TOM_RECONSTRUCTION_ACH_MATRIX.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "V-sector path provenance",
-      "text": "| \"physical V promoted\" | λ=FREE_COUPLING_PARAMETER; safe_for_runtime=False |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
@@ -1208,7 +1208,7 @@
       "line": 155,
       "path": "docs/ROADMAP.md",
       "reason": "spectral project documentation",
-      "text": "- Dimensional consistency VERIFIED: λ₁(S^d)=d (see `reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md`)"
+      "text": "- Dimensional consistency VERIFIED: λ₁(S^d)=d (see `[removed from the public tree 2026-12-25]`)"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
@@ -5091,58 +5091,58 @@
     {
       "classification": "UNRELATED",
       "line": 29,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "| Group | S^d | dim(S^d) | λ₁ (Laplacian) | deg(ℓ=1) | scalar curvature |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 37,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "> λ₁(S^d) = 1·(1 + d − 1) = **d** = (extra dimensions in Tom's count)."
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 40,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "count d reappears as a clean spectral invariant λ₁ = d on the matched sphere S^d."
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 74,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "| λ₁(S^d)=d, deg(ℓ=1)=d+1, curvature=d(d−1) — exact analytic spectra | Derive U(1)/SU(2)/SU(3) from any spectrum |"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 94,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "├─ S²  — U(1) sector   (extra dims 2, λ₁=2)   [analytic spectrum exists: exp_01]"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 95,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "├─ S³  — SU(2) sector  (extra dims 3, λ₁=3)   [analytic spectrum exists: exp_02]"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 96,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "├─ S⁶  — SU(3) sector  (extra dims 6, λ₁=6)   [analytic spectrum exists: exp_03]"
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "UNRELATED",
       "line": 111,
-      "path": "reports/TOM_MAPPING_DIMENSIONAL_CONSISTENCY_v0.1.25.md",
+      "path": "[removed from the public tree 2026-12-25]",
       "reason": "legacy report/test lambda denotes spectral or local numerical quantity",
-      "text": "> SU(3)→6→S⁶ lines up with λ₁ = 2, 3, 6 on each sphere."
+      "text": "[withheld 2026-12-25: quoted from a file removed from the public tree]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",
@@ -5282,14 +5282,14 @@
       "line": 159,
       "path": "reports/TOM_S3_SPINOR_RESULTS_EN_v8b_SUMMARY.md",
       "reason": "spectral/operator path provenance",
-      "text": "**R37:** Q1 | Does replacing the naive separable ansatz with the standard S3 spinor frame (SU(2)_L x SU(2)_R basis) make sense in your framework? | We made a major architectural choice: replaced Tom's original separable ansatz with the standard SU(2)_L x SU(2)_R spinor-harmonic basis. This is the foundation of the entire lambda-B5 thread. | YES -> G2 gate and all lambda-B5 results stand."
+      "text": "[withheld 2026-12-25: this line was removed from its source file]"
     },
     {
       "classification": "NUMERICAL_PLACEHOLDER",
       "line": 163,
       "path": "reports/TOM_S3_SPINOR_RESULTS_EN_v8b_SUMMARY.md",
       "reason": "Python anonymous-function syntax",
-      "text": "**R39:** Q3 | Should lambda remain free at the S3 stage, or is it fixed later -- via S3 x S6, action principle, gauge normalization, or Higgs / Forgacs-Manton mechanism? | The most important question. Items 15-17 show lambda enters only as an overall multiplier and could not be fixed from S3 geometry alone (all routes tested: Weinberg, Dereli, spectral action, Casimir, Freund-Rubin). Tom may know the fixing mechanism. | Mechanism named -> next major gate identified."
+      "text": "[withheld 2026-12-25: this line was removed from its source file]"
     },
     {
       "classification": "UNRELATED",
@@ -5303,7 +5303,7 @@
       "line": 170,
       "path": "reports/TOM_S3_SPINOR_RESULTS_EN_v8b_SUMMARY.md",
       "reason": "spectral/operator path provenance",
-      "text": "**R41:** Together these 4 answers determine:  (1) whether our basis is correct  .  (2) whether the cot(2a) conclusion holds  .  (3) the next research direction for lambda  .  (4) whether all computed integrals are comparable to Tom's work"
+      "text": "[withheld 2026-12-25: this line was removed from its source file]"
     },
     {
       "classification": "UNRELATED",
@@ -9811,7 +9811,7 @@
       "line": 11,
       "path": "tom_s3_spinor_toy/pearl_registry/INDEX.md",
       "reason": "toy-project coupling statement",
-      "text": "| 2026-06-21 | H1 | ρ_min ≈ 1.179 is near-universal across the Sᵃ×Sᵇ family (λ=a/(a+b)): spread only 0.20% over 5× range of λ. V_min ∝ λ (linear), m_mod/m_KK ∝ √λ. The compactification SCALE is fixed by UV-selection (ρ*), not by the dimensional split. | If UV-selection ρ* is re-derived per (a,b) (not fixed from S³×S⁶), ρ* should remain ≈1.090 for all sphere products. If ρ* shifts by >5% between geometries, universality is geometry-specific, not a law. | When a per-geometry derivation of ρ* is av"
+      "text": "[withheld 2026-12-25: this line was removed from its source file]"
     },
     {
       "classification": "V_OPERATOR_COUPLING",

@@ -128,7 +128,7 @@ This **does not invalidate v0.1.24** — the verdict `DISCRETIZATION_SENSITIVE /
 
 **B2.** Compare diagonal-mockup eigenvalues with `dirac_s3_full.py` eigenvalues as a positive control on the full implementation.
 
-**B3.** Once `dirac_s3_full.py` works, the S³ factor in the product operator stops being passive, and the cascade can be re-run to see whether L4/L5 sensitivity emerges — this would be a real test of S³×S¹ physics, addressing Tom's framework redirect from CAMP 2026-05-26.
+**B3.** Once `dirac_s3_full.py` works, the S³ factor in the product operator stops being passive, and the cascade can be re-run to see whether L4/L5 sensitivity emerges — this would be a real test of S³×S¹ physics.
 
 ### C. NOT recommended
 
@@ -141,7 +141,6 @@ This **does not invalidate v0.1.24** — the verdict `DISCRETIZATION_SENSITIVE /
 ## Status
 
 - **Commits:** none (this report is created in the working tree only; awaiting operator approval before `git add`)
-- **Tom letter:** evening review with Sergey before sending
 - **Other projects (GeoScan):** untouched
 - **Compute used:** zero (pure literature work)
 

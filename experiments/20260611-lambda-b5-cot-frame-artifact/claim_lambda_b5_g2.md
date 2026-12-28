@@ -37,7 +37,7 @@ Specifically:
    No cot(2α) appears. The Dirac operator in the invariant frame contains no
    frame-dependent trigonometric singularities.
 
-**Candidate answer to Tom's Q2** (from 2026-06-09 message):
+**Candidate answer to open question Q2:**
 > *"cot(2α) — expected to vanish with correct SO(4) spinor basis?"*
 
 ---
@@ -53,7 +53,7 @@ explicitly comparing the two frame representations.
 
 This is falsifiable and decisive:
 - PASS → cot(2α) is a frame artifact; invariant Dirac is "clean"
-- FAIL → cot(2α) is coordinate-independent; Tom's Q2 has no clean answer here
+- FAIL → cot(2α) is coordinate-independent; open question Q2 has no clean answer here
 
 ---
 
@@ -212,4 +212,4 @@ is violated.
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
 selection_rules = smoke_only; safe_for_runtime = False.
-Nothing here is written to Tom until he replies to the 2026-06-09 message.
+

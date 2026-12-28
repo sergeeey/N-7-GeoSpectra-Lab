@@ -123,5 +123,4 @@ Order: G0 (this) → G2 → G1/G3 only if G0/G2 clean.
 ---
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
-selection_rules = smoke_only; safe_for_runtime = False. Nothing here is written to Tom
-until he replies to the 2026-06-09 four-question message.
+selection_rules = smoke_only; safe_for_runtime = False.

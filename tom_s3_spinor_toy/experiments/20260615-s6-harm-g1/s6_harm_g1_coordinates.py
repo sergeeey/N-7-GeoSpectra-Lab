@@ -1,6 +1,6 @@
 """S6-HARM-G1: S⁶ coordinate system and Cartan phase structure.
 
-Parallel to Tom Lawrence S³ rows 11-14:
+Parallel to S³ rows 11-14:
   Row 11: x^α coordinates confirmed (sin(2α)dα measure)
   Row 13: ∂_θ + ∂_θ̃ = Î_{3L},  ∂_θ - ∂_θ̃ = Î_{3R}
   Row 14: spinor phase exp(i[i_L(θ+θ̃)+i_R(θ-θ̃)])

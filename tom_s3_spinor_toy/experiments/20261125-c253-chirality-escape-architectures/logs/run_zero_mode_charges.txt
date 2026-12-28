@@ -1,0 +1,6 @@
+P3 J=72: index +1; net charges {0.5: 1}; sum Q = +0.5; sum Q^3 = +0.125
+Q7 J=96: index +4; net charges {-1.5: 1, -0.5: 1, 0.5: 1, 1.5: 1}; sum Q = +0; sum Q^3 = +0
+Q8 J=72: index +4; net charges {-0.5: 2, 0.5: 2}; sum Q = +0; sum Q^3 = +0
+Q1 J=72: index +2; net charges {0.5: 1, 1.5: 1}; sum Q = +2; sum Q^3 = +3.5
+Q6b J=72: index +0; net charges {}; sum Q = +0; sum Q^3 = +0
+Q9 J=72: index +0; net charges {}; sum Q = +0; sum Q^3 = +0

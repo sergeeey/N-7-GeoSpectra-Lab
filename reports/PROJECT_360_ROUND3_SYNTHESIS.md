@@ -289,9 +289,9 @@ a different section's open-problems list).
 ### KT-3 — F4/J₃(𝕆) route condition 1: BLOCKED-EXTERNAL, run anyway on request
 
 Executed at the user's explicit instruction ("run KT-3 anyway, without new
-input from Tom") after confirming via the correspondence log that nothing new
+input") after confirming that nothing new
 relevant to L3b/Spin(8) has arrived since 2026-06-22 (the most recent update,
-2026-07-13, is a public Part-4 video post, not a reply to this project).
+2026-07-13, is a public Part-4 video post).
 
 **What was newly tool-verified, not just re-read from the spec document:**
 built the diagonal g₂ (14-dim) embedded in 𝕆³ and the S₃ cyclic slot-
@@ -3531,7 +3531,7 @@ open status (unchanged either way).
 **Gauge/Hilbert/Triality closure program, item 5.** Built
 `GAUGE_HILBERT_RECOMPOSITION.md`: a consolidated table naming the exact
 geometric mechanism behind each gauge factor this project claims
-(`SU(2)_L×SU(2)_R` — isometry-derived, Tom-confirmed; `SU(3)_c` — holonomy-
+(`SU(2)_L×SU(2)_R` — isometry-derived; `SU(3)_c` — holonomy-
 derived, `G₂/SU(3)` coset; `U(1)_{B-L}` — open, not an isometry generator;
 full `SU(4)_{PS}` — blocked, gate G97). Found and fixed a genuine registry
 staleness: `docs/gates_tracker.md` (its own header: "Source of truth") had

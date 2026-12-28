@@ -40,7 +40,7 @@ The 1/cos²β_k "centrifugal" terms in ODE₂ and ODE₁ are the G2 cotβ_k fram
 appearing in their natural role: they are NOT physical singularities, they are
 the eigenvalue contributions from the nested inner spheres.
 
-### Tom Lawrence analog
+### S³ analogue
 
 | S³ (Tom) | S⁶ (G3) |
 |---|---|
@@ -56,4 +56,4 @@ the eigenvalue contributions from the nested inner spheres.
 
 ## Next gates
 - G4: Spinor Dirac operator on S⁶ — how do γ-matrices modify the separated ODEs?
-  (spinor connection terms will couple the chiral components, analog of Tom rows 16-19)
+  (spinor connection terms will couple the chiral components, analog of S³ rows 16-19)

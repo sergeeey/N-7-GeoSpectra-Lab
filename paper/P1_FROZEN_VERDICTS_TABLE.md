@@ -1,5 +1,7 @@
 # P1 — Frozen Verdicts Table (triality-distinguishability / physical-realization line)
 
+> **Note (2026-12-24).** Where this document refers to a separate `N_gen=3` result of the project: that claim is not established (C252, C253; G102).
+
 **Frozen 2026-07-19.** This table is the fixed evidentiary base for the P1
 no-go manuscript (`P1_NOGO_MANUSCRIPT_OUTLINE.md`). Every cell below was
 re-verified by direct read of the cited `decision.md` during this freeze —

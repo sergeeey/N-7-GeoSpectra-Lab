@@ -48,7 +48,7 @@ Spectrum: λ_l = ±(l + n/2)/ρ = ±(l+3)/ρ,  l = 0, 1, 2, ...
 
 → The 8 lowest Dirac eigenstates on S⁶ ARE the G0 spinor weight states.
 
-### Tom Lawrence analog table
+### S³ analogue table
 
 | Quantity | S³ (Tom) | S⁶ (G4) |
 |---|---|---|

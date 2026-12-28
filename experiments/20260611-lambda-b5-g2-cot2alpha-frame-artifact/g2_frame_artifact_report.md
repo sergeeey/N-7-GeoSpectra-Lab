@@ -114,11 +114,11 @@ G2 confirms the geometric spin connection structure but does NOT change:
 
 ---
 
-## 5. Candidate Answer to Tom's Q2
+## 5. Candidate Answer to open question Q2
 
-Tom asked: "Does cot(2α) vanish with the correct SO(4) spinor basis?"
+Open question Q2: "Does cot(2α) vanish with the correct SO(4) spinor basis?"
 
-G2 answer (scoped, pending Tom's reply):
+G2 answer (scoped):
 
 > The cot(2α) factor appears in the Dirac spin connection in the Hopf coframe
 > (ω¹₂ = tanα e², ω¹₃ = −cotα e³, and tanα−cotα = −2cot(2α)).
@@ -138,7 +138,6 @@ Status: HYPOTHESIS → [VERIFIED/scoped, pending Tom's identification of "correc
 3. NOT proof that Tom's specific operator term is purely frame-artifact — the
    identification requires knowing the precise source of cot(2α) in his construction
 4. NOT geometry selection — S³×S¹ vs S³×S² still open (BG-GATE §4)
-5. NOT a write to Tom — awaiting his reply to the 2026-06-09 message
 
 ---
 
@@ -148,7 +147,7 @@ Status: HYPOTHESIS → [VERIFIED/scoped, pending Tom's identification of "correc
 |---|---|---|
 | G1 | Canonical Dirac in invariant frame → ±(n+3/2) spectrum | after G2, if relevant |
 | G3 | [D_a,D_b] curvature, su(2)_L ⊂ su(4) | after G2, if relevant |
-| BG-GATE §4 | Geometry discrimination | await Tom reply |
+| BG-GATE §4 | Geometry discrimination | open |
 
 ---
 
@@ -160,5 +159,4 @@ Status: HYPOTHESIS → [VERIFIED/scoped, pending Tom's identification of "correc
   σ₃ = ξ̃ verified in G0 with *d eigenvalue −2 [VERIFIED-sympy G0 session].
 
 **Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only;
-GEOMETRY_AGNOSTIC intact; safe_for_runtime = False; nothing written to Tom
-until he replies to the 2026-06-09 message.
+GEOMETRY_AGNOSTIC intact; safe_for_runtime = False.

@@ -1,5 +1,7 @@
 # Decision — G87: Coupling ratio at physical vacuum
 
+> **2026-12-25:** this record refers to the G28 coupling formula or the ratio 15/(16π). That formula is **not established** (the volume rule is assumed, not derived).
+
 **Date:** 2026-06-22  
 **Verdict:** NULL  
 **Go/no-go:** STOP (no improvement over G29)

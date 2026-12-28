@@ -488,7 +488,7 @@ Decision Node 4: Does anti_wilson PASS?
 
 **Timing:** Update AFTER WP2 (code audit) completes, BEFORE any external communication
 
-**Priority:** 🔴 **CRITICAL** — blocks Tom Lawrence email, CAMP update, Zenodo upload
+**Priority:** 🔴 **CRITICAL** — blocks external updates and Zenodo upload
 
 **Requires compute:** ❌ **NO**
 
@@ -575,8 +575,6 @@ If slope_diff < 2.26 → Specificity < 0 → HARNESS_NONSPECIFIC
 ### ❌ DO NOT make external success claims
 
 **Forbidden:**
-- Email to Tom Lawrence: "Signal validated"
-- Email to Thomas Buckholtz: "S³×S¹ localization confirmed"
 - Zenodo upload: "Gate 4B PASS"
 - LinkedIn post: "Compactification signal detected"
 - CAMP Discord: "Geometric localization proven"

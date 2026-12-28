@@ -26,8 +26,8 @@ The single most important action is unverifiable from here and must be done by h
 
 | # | Severity | Finding | Action |
 |---|----------|---------|--------|
-| N1 | 🔴 HIGH (privacy) | `.claude/memory/activeContext.md` is **tracked** — it contains the full live research strategy incl. Tom-handling notes ("do NOT present G9 coset to Tom as his", parked-artifact plans). Also tracked: `.claude/settings.local.json`, `.claude/verification_plan.md`. | `git rm --cached .claude/memory/activeContext.md .claude/settings.local.json .claude/verification_plan.md`; add `.claude/` to `.gitignore`; if repo was ever public, rewrite history (git-filter-repo). |
-| N2 | 🔴 HIGH (collaboration/ethics) | `reports/` tracks **drafts of messages to Tom + reconstructions of his UNPUBLISHED theory**: `NOTE_FOR_TOM_SENT_*`, `TOM_MESSAGE_GATE_1_DRAFT`, `TOM_RESPONSE_TRIAGE_PLAN`, `TOM_MAPPING_*`, `TOM_RECONSTRUCTION_ACH_MATRIX`, `TOM_S3_SPINOR_TOY_DESIGN_SPEC`. Publishing a collaborator's unpublished work / your private handling of them could damage the relationship and raises consent issues. | Move Tom-specific drafts/reconstructions out of the public surface (private dir or untrack) OR get Tom's explicit OK. This is the biggest ethical blocker, not just a hygiene one. |
+| N1 | 🔴 HIGH (privacy) | `.claude/memory/activeContext.md` is **tracked** — it contains the full live research strategy. Also tracked: `.claude/settings.local.json`, `.claude/verification_plan.md`. | `git rm --cached .claude/memory/activeContext.md .claude/settings.local.json .claude/verification_plan.md`; add `.claude/` to `.gitignore`; if repo was ever public, rewrite history (git-filter-repo). |
+| N2 | — | Entry removed from this public copy on 2026-12-25 (it listed private working files). | — |
 | N3 | 🟠 MEDIUM (truth/drift) | **Count-drift:** README badge `tests-60 files` but real tracked test files = **74** (Stage 10.1 FAIL). | Update badge to 74, or switch to a CI-generated count. NB: there is still **no CI** (`.github/workflows/` absent) — do not add a CI badge without a workflow. |
 | N4 | 🟠 MEDIUM (staleness) | README describes only the **old S³×S¹ IPR/disorder** work (v0.1.24). It says nothing about the current focus: **G6–G10 (S³×S⁶ → SM rep content, KK spectrum, chirality obstruction, equal-rank, S⁶→SO(6) gauge), λ-free ratio family, and the Tom spin-connection result.** A reader sees a frozen 2026-06-03 snapshot, not the live work. | If/when public: add a "Current work (S³×S⁶ / Tom Lawrence collaboration)" section with honest scope (representation-level, λ free, SU(3) is an OPEN orthogonal→unitary gap per Tom). |
 
@@ -81,7 +81,7 @@ This is a **live collaboration on Tom Lawrence's unpublished theory**, mid-fligh
 | Time | What they should see |
 |---|---|
 | **30 sec** | (a) "validation harness, not physics proof" framing; (b) current verdict status banner (frozen v0.1.21 → corrected v0.1.24 = `DISCRETIZATION_SENSITIVE / GEOMETRY_AGNOSTIC`); (c) DOI + non-claims; (d) one-line value prop |
-| **3 min** | Methodology summary (Falsification Ladder, controls, pre-registration); current geometric ladder (S³×S¹ Klein style → S³×S² Tom Lawrence redirect → S³×6D target); link to `CLAIMS_AND_CAVEATS.md`; honest "what failed" |
+| **3 min** | Methodology summary (Falsification Ladder, controls, pre-registration); current geometric ladder (S³×S¹ Klein style → S³×S² → S³×6D target); link to `CLAIMS_AND_CAVEATS.md`; honest "what failed" |
 | **10 min** | Run `pytest -q tests/` cleanly; reproduce one figure from `reports/RUNS/`; read `docs/RESEARCH_CONTEXT.md` and `docs/OUTCOMES.md`; verify CITATION.cff matches latest tag |
 
 ---
@@ -97,7 +97,7 @@ This is a **live collaboration on Tom Lawrence's unpublished theory**, mid-fligh
 |---|---|
 | **Gate 4B v0.1.21** | `PASS_WITH_CAVEATS` — **interpretation FROZEN** (S³ Dirac operator bug, fix `093573b`) |
 | **Gate 4B v0.1.24** (corrected rerun) | **`DISCRETIZATION_SENSITIVE / GEOMETRY_AGNOSTIC (FINAL)`** — signal does not survive on corrected operator |
-| **Active direction** | Port harness to S³×S² (per Tom Lawrence CAMP redirect, 2026-05-26) |
+| **Active direction** | Port harness to S³×S² |
 
 This repository is a **methodology project**. The S³×S¹ case study produced a
 null/limiting result on the corrected operator. The harness itself remains the
@@ -150,7 +150,7 @@ Required:
   - `203 tests · 9-batch pre-registered grid · Zenodo DOI`
   - `Caught its own operator bug (v0.1.21 → v0.1.24)`
   - `Honest negative result · methodology > metric`
-- Footer: `S³×S¹ → S³×S² · per Tom Lawrence redirect, CAMP 2026-05-26`
+- Footer: `S³×S¹ → S³×S²`
 
 Save spec at `docs/assets/social_preview_spec.md`.
 
@@ -309,7 +309,7 @@ Claim-by-claim review of current README and CITATION.cff:
 
 ---
 
-## 10. 30-minute fixes (do these tonight before LinkedIn DM Tom)
+## 10. 30-minute fixes (do these tonight before outreach)
 
 1. **(5 min)** `git rm --cached SERVER_INFO.md scripts/download_v0.1.24_results.sh` + strengthen `.gitignore` (commands in §8.4) + commit
 2. **(5 min)** Add `LICENSE` file in root with CC-BY-4.0 text (the version that matches `CITATION.cff`)
@@ -317,7 +317,7 @@ Claim-by-claim review of current README and CITATION.cff:
 4. **(5 min)** Replace the misleading "Gate 4B Update (2026-05-22): ... PASS_WITH_CAVEATS ... 7.15× ... STRENGTHENING" with the corrected verdict table
 5. **(5 min)** Fix the wrong line `| Git | The folder is not currently a git repository. |` — remove or correct to `| Git | https://github.com/sergeeey/N-7-GeoSpectra-Lab |`
 
-**After these 5 fixes:** safe to share repo link with Tom Lawrence / Buckholtz / LinkedIn audience. **Not** yet at full showcase quality, but no longer publishes false claims and no longer exposes infrastructure.
+**After these 5 fixes:** safe to share the repository link. **Not** yet at full showcase quality, but no longer publishes false claims and no longer exposes infrastructure.
 
 ---
 

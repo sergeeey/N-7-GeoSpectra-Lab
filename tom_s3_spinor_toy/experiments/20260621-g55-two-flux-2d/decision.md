@@ -83,3 +83,12 @@ Minimum required: |V_np| > V_flux_const ≈ 0.286 (large — comparable to unit 
 **G57** (UV-selection principle):
 ρ₆* is uniquely UV-finite (c_{1/2}=0). Formalize as a compactification selection principle.
 New question: is c_{1/2}(ρ₃, ρ₆) = 0 a 1D or 2D locus in full moduli space?
+
+---
+
+## Note 2026-12-20 (W1 recheck; the text above is kept as written)
+
+The verdict is withdrawn: the potential omits the internal curvature and uses the wrong frame factor.
+With both restored there is one stationary point for every Q3, Q6 > 0 (AdS4, no scale separation,
+stability beyond homogeneous modes not checked).
+Details: `experiments/20261220-w1-einstein-frame-recheck/decision.md`.

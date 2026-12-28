@@ -9,7 +9,7 @@ The right boundary condition for external work is now explicit: a UV/string comp
 ## What the current repository supports
 
 - A phenomenological spectral compactification toy model.
-- A derived SM-like one-generation structure from S^3 × S^6.
+- The representation content of one SM generation on S^3 × S^6 (N_gen = 3 is not established).
 - Exact N_gen = 3 from the G73/G74A/G74B chain.
 - Exact Dirac-only status for the current right-handed neutrino branch.
 - Lambda is tracked as FREE_COUPLING_PARAMETER, not as a derived quantity.

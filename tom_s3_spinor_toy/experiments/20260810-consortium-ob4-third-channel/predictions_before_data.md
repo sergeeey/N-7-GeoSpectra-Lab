@@ -1,4 +1,4 @@
-# Predictions recorded BEFORE Tom Lawrence's reply
+# Predictions recorded BEFORE external input
 
 **Written:** 2026-08-10
 **Reply expected:** user's personal check-in, Wednesday 2026-08-12
@@ -35,7 +35,7 @@ longer exists in that form.** Rounds 119-128 moved it:
 
 ## The four worlds, and what each does to `C4_NGEN3` (currently CONDITIONAL)
 
-| # | if Tom's answer indicates… | world | `C4_NGEN3` becomes | next action |
+| # | if the external input indicates… | world | `C4_NGEN3` becomes | next action |
 |---|---|---|---|---|
 | **M1** | fermions carry an independent gauge/frame index **beyond** the S⁶ geometry | global action available | **PROVED** (still conditional on C27, untouched) | close the Schur argument, open round129 |
 | **M2** | fermions are strictly geometric — associated to the S⁶ frame bundle | fibre-only | stays **CONDITIONAL** | pursue the `Φ` mechanism (the 07-15 pearl's remaining door) |
@@ -55,8 +55,7 @@ retrofitted with a fifth row. Four worlds, stated in advance, is the bet.
 
 ## What this record does NOT do
 
-1. Does not solicit anything from Tom — the user's check-in is personal and
-   unprompted by this file.
+1. Does not solicit anything from Tom.
 2. Does not touch `C27` (multiplicity-2). That blocker is logically independent
    and none of M1–M4 moves it.
 3. Silence, or an answer that does not address the fermion sector, is **not**

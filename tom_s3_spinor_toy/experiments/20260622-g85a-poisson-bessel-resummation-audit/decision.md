@@ -1,5 +1,8 @@
 ﻿# G85A Decision вЂ” Poisson/theta resummation audit
 
+> **2026-12-25:** in the saved results file, paths and quoted lines of documents removed from the public tree
+> are replaced by a placeholder. Counts, classifications and the verdict are unchanged; the audit was not rerun.
+
 **Date:** 2026-06-22
 **Verdict:** `POISSON_THETA_FORM_ONLY`
 

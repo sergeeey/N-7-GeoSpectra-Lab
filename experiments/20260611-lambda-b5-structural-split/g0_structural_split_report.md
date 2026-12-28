@@ -79,7 +79,7 @@ was ill-posed until now.
 ω₂₃ = 0, and tan α − cot α = −2cot(2α) (exact identity). If the cot(2α) obstruction
 in Tom's S³ operator is the Hopf-frame connection term, it is a frame artifact that
 disappears in the invariant frame (constant coefficients ω_ij = ε_ijk σ_k/ρ).
-Candidate answer to Tom's Q2. **Status: needs G2 verification.**
+Candidate answer to open question Q2. **Status: needs G2 verification.**
 
 ## 6. What This Does NOT Mean
 
@@ -106,5 +106,4 @@ Candidate answer to Tom's Q2. **Status: needs G2 verification.**
   λ-B-concepts verification, 2026-06-11); local PDF copy retained in session artifacts.
 - Adversarial review: independent skeptic agent, claims C1–C6.
 
-**Fence:** lambda = FREE_COUPLING_PARAMETER; runtime = research_only; nothing written
-to Tom until he replies to the 2026-06-09 message.
+

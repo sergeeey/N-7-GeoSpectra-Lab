@@ -92,3 +92,11 @@ No addition to pearl_registry/INDEX.md needed.
 - λ = FREE_COUPLING_PARAMETER (G4 Fisher rank theorem) — unchanged
 - sm_derivation_claimed = False — unchanged
 - No Tom Lawrence endorsement claim
+
+---
+
+## Note 2026-12-20 (W1 recheck; the text above is kept as written)
+
+The Einstein-frame factor used here is wrong: V_E is proportional to X / V_int^2, not X / V_int.
+The absence of a minimum on the constrained path in 0.7..1.5 survives; the potential formulas do not.
+Details: `experiments/20261220-w1-einstein-frame-recheck/decision.md`.

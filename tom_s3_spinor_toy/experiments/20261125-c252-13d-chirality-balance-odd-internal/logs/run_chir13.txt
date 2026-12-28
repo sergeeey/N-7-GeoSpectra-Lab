@@ -1,0 +1,5 @@
+13 gammas, size (64, 64) Clifford: True
+rank PL, PR: 32 32
+internal gammas commute with 4D chirality: True
+kernel dim 12  left components 6  right components 6  -> per internal zero mode L, R = 2.0 2.0
+chirality is (g5 x 1_16): commutes with every internal operator 1 x A: True

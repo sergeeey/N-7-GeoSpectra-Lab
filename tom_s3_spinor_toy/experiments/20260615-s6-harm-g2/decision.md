@@ -46,12 +46,12 @@ L₃₅: c_{φ₂} = cotβ₂ · sinβ₃ cosφ₃ sinφ₂
 **Crucially:** the cotβ_k factors arise only because the coordinates are adapted
 to SO(6) Cartan planes (nested sphere), not because of any physical singularity.
 
-## Tom Lawrence analog (confirmed)
+## S³ analogue
 
-| S³ (Tom row) | S⁶ (G2 result) |
+| S³ (row) | S⁶ (G2 result) |
 |---|---|
 | Row 13: ∂_θ + ∂_θ̃ = Î_{3L} (Cartan = pure azimuthal) | L₁₂ = ∂_{φ₁}, L₃₄ = ∂_{φ₂}, L₅₆ = ∂_{φ₃} |
-| Row 15: cot(2α) = Hopf-frame artifact ("Sounds right") | cotβ_k = nested-sphere-frame artifact |
+| Row 15: cot(2α) = Hopf-frame artifact | cotβ_k = nested-sphere-frame artifact |
 
 The cotβ_k structure is the S⁶ analog of Tom's cot(2α): a coordinate artifact
 of choosing Cartan-adapted frames, not a physical singularity.

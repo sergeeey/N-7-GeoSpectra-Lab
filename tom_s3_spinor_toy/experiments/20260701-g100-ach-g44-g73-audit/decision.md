@@ -1,5 +1,7 @@
 # Decision — G100: ACH matrix / docs coverage of G44 vs G73
 
+> **2026-12-25:** `TOM_RECONSTRUCTION_ACH_MATRIX.md`, referred to below, is no longer part of the public tree.
+
 **Date:** 2026-07-01
 **Verdict:** PASS — real documentation-completeness gap, confirmed and fixed
 **Go/no-go:** GO on documentation fix; NO-GO on any change to N_gen=3 math

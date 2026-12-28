@@ -1,5 +1,7 @@
 # G62 decision — PROMOTE (zero-fit observables)
 
+> **Withdrawn 2026-12-20 (W1):** the verdict below no longer stands as a zero-fit prediction; see the note at the end.
+
 **Date:** 2026-06-21
 **Verdict:** PROMOTE — concrete physical predictions from geometry alone
 
@@ -53,6 +55,14 @@ No numerical tuning at any step.
 
 ## Next steps
 
-1. **Tom ping** — this is the first clean prediction table. Send to Tom Lawrence.
 2. **G63** (optional): Add Casimir correction to ρ₆_min and m_mod/m_KK
 3. **Preprint** — G62 completes the prediction chain; enough for arXiv section
+
+---
+
+## Note 2026-12-20 (W1 recheck; the text above is kept as written)
+
+rho6_min = 1.179 and the observables evaluated at it are not supported: with the V^-2 factor the
+minimum of this ansatz is at 1.135, and with the curvature term (project normalisation, as in G58)
+there is no minimum in that region. "Zero-fit" does not apply: A_np is chosen so that f(rho*) = 0.
+Details: `experiments/20261220-w1-einstein-frame-recheck/decision.md`.
